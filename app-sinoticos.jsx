@@ -238,15 +238,15 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
   return (
     <div className="reader fade-in">
       <div className="reader-topline">
+        <button className={`read-status ${isRead ? 'is-read' : ''}`} onClick={onToggleRead}>
+          <span className="dot" />
+          {isRead ? 'Lido' : 'Marcar como lido'}
+        </button>
         <div className="day-nav">
           <button className="day-nav-btn" onClick={onPrev} disabled={day.day <= 1} title="Dia anterior">{Icon.chevLeft}</button>
           <span className="day-label">DIA {dayStr} / {String(total).padStart(2,'0')}</span>
           <button className="day-nav-btn" onClick={onNext} disabled={day.day >= total} title="Próximo dia">{Icon.chevRight}</button>
         </div>
-        <button className={`read-status ${isRead ? 'is-read' : ''}`} onClick={onToggleRead}>
-          <span className="dot" />
-          {isRead ? 'Lido' : 'Marcar como lido'}
-        </button>
       </div>
 
       <div className="day-header">
@@ -343,6 +343,11 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
             <span className="dot" />
             {isRead ? 'Lido' : 'Marcar como lido'}
           </button>
+        </div>
+        <div className="day-nav day-nav-end">
+          <button className="day-nav-btn" onClick={onPrev} disabled={day.day <= 1} title="Dia anterior">{Icon.chevLeft}</button>
+          <span className="day-label">DIA {dayStr} / {String(total).padStart(2,'0')}</span>
+          <button className="day-nav-btn" onClick={onNext} disabled={day.day >= total} title="Próximo dia">{Icon.chevRight}</button>
         </div>
       </section>
 
