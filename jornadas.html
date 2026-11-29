@@ -389,7 +389,7 @@
       });
     }
     if (myRun !== runId) return;
-    statsEl.innerHTML = `Achei importante no meu devocional <strong>${totalHighlighted}</strong> de ${plural(totalVersesRead, 'versículo', 'versículos')}, no total de ${plural(totalChaptersRead, 'capítulo', 'capítulos')} já lidos.`;
+    statsEl.innerHTML = `Achei importante no meu devocional <strong>${totalHighlighted}</strong> de <strong>${totalVersesRead}</strong> ${totalVersesRead === 1 ? 'versículo' : 'versículos'}, no total de <strong>${totalChaptersRead}</strong> ${totalChaptersRead === 1 ? 'capítulo' : 'capítulos'} já lidos.`;
   })();
   };
   window.__lectioRenderBibleStats = renderAll;
