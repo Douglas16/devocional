@@ -1559,3 +1559,20 @@ body::before {
 @keyframes bwCalInPrev { from { opacity: 0; transform: translateX(-24px); } to { opacity: 1; transform: none; } }
 @media (prefers-reduced-motion: reduce) { .bw-cal-in-next, .bw-cal-in-prev { animation: none; } }
 .bw-cal-summary { color: var(--ink-2); font-size: 0.8125rem; text-align: center; margin: 14px 0 20px; }
+
+/* Modo Teológico — doutrinas na passagem (mode-menu.jsx · LectioDoctrines) */
+.mode-notice { background: var(--bg-sunk); border-left: 2px solid var(--accent); padding: 10px 14px; border-radius: 4px; font-size: 0.8125rem; color: var(--ink-2); margin-bottom: 24px; }
+.doctrine-topics { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; }
+.doctrine-tag { display: inline-block; font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: 0.04em; color: var(--accent); background: var(--accent-soft); padding: 3px 9px; border-radius: 999px; }
+.doctrine-list { display: flex; flex-direction: column; gap: 14px; }
+.doctrine-card { background: var(--bg-sunk); border-radius: 4px; padding: 20px 22px; }
+.doctrine-card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+.doctrine-area { font-size: 0.625rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-3); }
+.doctrine-title { font-size: 1.0625rem; font-weight: 500; line-height: 1.35; color: var(--ink); margin: 0 0 4px; }
+.doctrine-verses { font-size: 0.75rem; color: var(--accent); margin-bottom: 10px; }
+.doctrine-text { font-size: 0.9375rem; line-height: 1.65; color: var(--ink-2); margin: 0; }
+.doctrine-refs { list-style: none; padding: 0; margin: 14px 0 0; display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--line); padding-top: 12px; }
+.doctrine-refs li { display: flex; flex-direction: column; gap: 3px; }
+.doctrine-ref-text { font-size: 0.875rem; line-height: 1.55; color: var(--ink-2); font-style: italic; }
+.doctrine-ref-ref { font-size: 0.6875rem; color: var(--ink-3); letter-spacing: 0.04em; }
+@media (max-width: 480px) { .doctrine-card { padding: 16px 16px; } }
