@@ -124,7 +124,8 @@
 
   // Calendário mensal: pinta os dias em que houve ao menos uma leitura marcada.
   const WEEKDAYS = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
-  const renderCalendar = (year, month) => {
+  // dir: 1 = veio do mês anterior (avançou), -1 = voltou; anima a entrada do mês.
+  const renderCalendar = (year, month, dir = 0) => {
     const dates = collectStats().dates;
     const readDays = new Set(dates.map(dayKey));
     const today = new Date();
@@ -156,16 +157,36 @@
         <h2 class="reset-modal-title bw-cal-title" id="bibleWordTitle">${esc(title.charAt(0).toUpperCase() + title.slice(1))}</h2>
         <button type="button" class="icon-btn bw-cal-nav" id="bwCalNext" aria-label="Próximo mês"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg></button>
       </div>
-      <div class="bw-cal-grid bw-cal-weekdays" aria-hidden="true">${WEEKDAYS.map(w => `<span>${w}</span>`).join('')}</div>
-      <div class="bw-cal-grid">${cells.join('')}</div>
+      <div class="bw-cal-swipe" id="bwCalSwipe">
+        <div class="bw-cal-grid bw-cal-weekdays" aria-hidden="true">${WEEKDAYS.map(w => `<span>${w}</span>`).join('')}</div>
+        <div class="bw-cal-grid${dir > 0 ? ' bw-cal-in-next' : dir < 0 ? ' bw-cal-in-prev' : ''}">${cells.join('')}</div>
+      </div>
       <p class="bw-cal-summary">${monthCount ? `${plural(monthCount, 'dia', 'dias')} com leitura neste mês` : 'Nenhuma leitura marcada neste mês'}</p>
       <div class="reset-modal-actions">
         <button type="button" class="reset-btn" id="bwCalBack">Voltar</button>
         <button type="button" class="reset-btn reset-btn-danger" id="bibleWordClose">Fechar</button>
       </div>`;
-    const go = (delta) => { const d = new Date(year, month + delta, 1); renderCalendar(d.getFullYear(), d.getMonth()); };
-    body.querySelector('#bwCalPrev').addEventListener('click', () => { if (canPrev) go(-1); });
-    body.querySelector('#bwCalNext').addEventListener('click', () => go(1));
+    const go = (delta) => { const d = new Date(year, month + delta, 1); renderCalendar(d.getFullYear(), d.getMonth(), delta); };
+    const prev = () => { if (canPrev) go(-1); };
+    const next = () => go(1);
+    body.querySelector('#bwCalPrev').addEventListener('click', prev);
+    body.querySelector('#bwCalNext').addEventListener('click', next);
+    // Deslizar o dedo: para a esquerda avança, para a direita volta.
+    const swipe = body.querySelector('#bwCalSwipe');
+    let sx = null, sy = 0;
+    swipe.addEventListener('touchstart', (e) => {
+      if (e.touches.length !== 1) { sx = null; return; }
+      sx = e.touches[0].clientX; sy = e.touches[0].clientY;
+    }, { passive: true });
+    swipe.addEventListener('touchend', (e) => {
+      if (sx === null) return;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - sx, dy = t.clientY - sy;
+      sx = null;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      if (dx < 0) next(); else prev();
+    }, { passive: true });
+    swipe.addEventListener('touchcancel', () => { sx = null; }, { passive: true });
     body.querySelector('#bwCalBack').addEventListener('click', render);
     body.querySelector('#bibleWordClose').addEventListener('click', close);
   };

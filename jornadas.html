@@ -215,7 +215,7 @@
           <label class="reset-row">
             <input type="checkbox" data-href="${e.href}" ${selected.has(e.href) ? 'checked' : ''}>
             <span class="reset-row-label">${e.title}</span>
-            <span class="reset-row-meta">${e.read}/${e.total}</span>
+            <span class="reset-row-meta${e.total > 0 && e.read >= e.total ? ' is-complete' : ''}"${e.total > 0 && e.read >= e.total ? ' title="Leitura concluída"' : ''}>${e.read}/${e.total}</span>
           </label>
         `).join('')}
       </div>
