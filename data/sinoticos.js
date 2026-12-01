@@ -15,11 +15,17 @@
     return m ? [ORDER[m[1]], +m[2]] : [99, 99];
   }
 
+  // Numera cada parte pela posição (1, 2, 3...) para casar com data/teologico/*,
+  // cujos itens usam day = posição dentro do mesmo arquivo de origem.
+  function numbered(arr) {
+    return (arr || []).map(function (d, i) { return Object.assign({}, d, { day: i + 1 }); });
+  }
+
   function build(mode) {
-    const C1 = window.LectioMode.resolveDays(window.SINOTICOS_COMUNS_1 || [], window.SINOTICOS_COMUNS_1_CARTA, mode);
-    const C2 = window.LectioMode.resolveDays(window.SINOTICOS_COMUNS_2 || [], window.SINOTICOS_COMUNS_2_CARTA, mode);
-    const EX = window.LectioMode.resolveDays(window.SINOTICOS_EXCLUSIVOS || [], window.SINOTICOS_EXCLUSIVOS_CARTA, mode);
-    const RE = window.LectioMode.resolveDays(window.SINOTICOS_RESTANTES || [], window.SINOTICOS_RESTANTES_CARTA, mode);
+    const C1 = window.LectioMode.resolveDays(numbered(window.SINOTICOS_COMUNS_1), window.SINOTICOS_COMUNS_1_CARTA, mode, window.SINOTICOS_COMUNS_1_TEOLOGICO);
+    const C2 = window.LectioMode.resolveDays(numbered(window.SINOTICOS_COMUNS_2), window.SINOTICOS_COMUNS_2_CARTA, mode, window.SINOTICOS_COMUNS_2_TEOLOGICO);
+    const EX = window.LectioMode.resolveDays(numbered(window.SINOTICOS_EXCLUSIVOS), window.SINOTICOS_EXCLUSIVOS_CARTA, mode, window.SINOTICOS_EXCLUSIVOS_TEOLOGICO);
+    const RE = window.LectioMode.resolveDays(numbered(window.SINOTICOS_RESTANTES), window.SINOTICOS_RESTANTES_CARTA, mode, window.SINOTICOS_RESTANTES_TEOLOGICO);
 
     // Ordem canônica; empates (dois dias no mesmo capítulo) mantêm a ordem de origem.
     const sequence = [...C1, ...C2, ...EX, ...RE]

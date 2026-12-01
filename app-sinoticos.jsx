@@ -145,6 +145,7 @@ function App() {
           key={currentDay}
           day={dayData}
           total={total}
+          teoMissing={mode === 'teologico' && !dayData.doctrines}
           isRead={isRead(currentDay)}
           onToggleRead={() => toggleRead(currentDay)}
           note={getNote(currentDay)}
@@ -187,7 +188,7 @@ function Header({ theme, onSetTheme, mode, onSetMode, fontSize, onSetFontSize })
         <span className="brand-sub">Sinóticos · 70 dias · NVI</span>
       </div>
       <div className="header-actions">
-        <window.LectioModeMenu mode={mode} onSetMode={onSetMode} available={true} />
+        <window.LectioModeMenu mode={mode} onSetMode={onSetMode} available={true} teologico={true} />
         <window.LectioFontSizeMenu size={fontSize} onSetSize={onSetFontSize} />
         <window.LectioThemeMenu theme={theme} onSetTheme={onSetTheme} />
       </div>
@@ -215,7 +216,7 @@ function Tabs({ tab, onTabChange, readCount, notesCount, total }) {
 }
 
 // ============ READER ============
-function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highlights, onToggleHighlight, onPrev, onNext }) {
+function Reader({ day, total, teoMissing, isRead, onToggleRead, note, onNoteChange, highlights, onToggleHighlight, onPrev, onNext }) {
   const [localNote, setLocalNote] = useState(note);
   const [saved, setSaved] = useState(true);
   const saveTimer = useRef(null);
@@ -234,6 +235,8 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
   };
 
   const dayStr = String(day.day).padStart(2, '0');
+  // Modo Teológico: o dia traz doctrines e alguns títulos mudam.
+  const teo = !!day.doctrines;
 
   return (
     <div className="reader fade-in">
@@ -248,6 +251,10 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
           <button className="day-nav-btn" onClick={onNext} disabled={day.day >= total} title="Próximo dia">{Icon.chevRight}</button>
         </div>
       </div>
+
+      {teoMissing && (
+        <div className="mode-notice">O estudo Teológico ainda não está disponível para este dia — exibindo o Clássico.</div>
+      )}
 
       <div className="day-header">
         <div className="day-theme">{day.theme}</div>
@@ -282,7 +289,7 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
 
       {/* Contexto */}
       <section className="section">
-        <div className="section-title">Contexto histórico</div>
+        <div className="section-title">{teo ? 'Contexto teológico' : 'Contexto histórico'}</div>
         <p className="context-text">{renderBold(day.context)}</p>
       </section>
 
@@ -306,9 +313,11 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
         </div>
       </section>
 
+      {teo && <window.LectioDoctrines items={day.doctrines} />}
+
       {/* Meditação */}
       <section className="section">
-        <div className="section-title">Meditação</div>
+        <div className="section-title">{teo ? 'Síntese doutrinária' : 'Meditação'}</div>
         <div className="meditation-text">
           {day.meditation.map((p, i) => <p key={i}>{renderBold(p)}</p>)}
         </div>
@@ -316,7 +325,7 @@ function Reader({ day, total, isRead, onToggleRead, note, onNoteChange, highligh
 
       {/* Perguntas */}
       <section className="section">
-        <div className="section-title">Para refletir</div>
+        <div className="section-title">{teo ? 'Para estudar' : 'Para refletir'}</div>
         <ol className="questions-list">
           {day.questions.map((q, i) => <li key={i}>{q}</li>)}
         </ol>
