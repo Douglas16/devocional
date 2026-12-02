@@ -2887,5 +2887,1447 @@ window.JO_TEOLOGICO = [
     ],
     "application": "Antes de uma decisão importante nesta semana, peça sabedoria a Deus (Tiago 1.5) em vez de confiar só na sua capacidade. Identifique um mal concreto que você precisa evitar e afaste-se dele.",
     "prayer": "Senhor, só tu conheces o caminho da sabedoria. Não posso comprá-la nem descobri-la sozinho. Ensina-me a temer-te e a evitar o mal. Obrigado por Cristo, em quem estão todos os tesouros da sabedoria. Amém."
+  },
+  {
+    "day": 29,
+    "theme": "A bênção vista de trás · A justiça que serve ao pobre",
+    "verse": {
+      "text": "\"Como tenho saudade dos meses que se passaram, dos dias em que Deus cuidava de mim,",
+      "ref": "Jó 29.2"
+    },
+    "context": "Depois do poema sobre a sabedoria, Jó retoma a palavra para a sua defesa final (Jó 29—31). No capítulo 29 ele olha para trás com saudade: \"Como tenho saudade dos meses que se passaram, dos dias em que Deus cuidava de mim\". Lembra a lâmpada de Deus sobre a sua cabeça, a amizade de Deus na sua casa, os filhos ao redor. Lembra também o respeito na porta da cidade, onde os jovens saíam do caminho, os idosos ficavam de pé e os líderes se calavam. Mas o centro da lembrança não é o prestígio, é o serviço: \"Eu era os olhos do cego e os pés do aleijado. Eu era o pai dos necessitados\". Jó vestia a justiça como roupa e quebrava as presas dos ímpios. O capítulo mostra o que ele perdeu e prepara o contraste doloroso do capítulo seguinte.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "A amizade de Deus é o maior bem",
+        "verses": "Jó 29.2-5",
+        "text": "Antes de citar riquezas ou honra, Jó lembra que Deus cuidava dele, que a lâmpada divina brilhava sobre a sua cabeça e que a amizade de Deus abençoava a sua casa. O que ele mais sente falta é da comunhão com Deus. Os bens são dons, mas o Doador é o tesouro. A Escritura chama de amigos de Deus os que andam em intimidade com ele.",
+        "refs": [
+          {
+            "ref": "Salmos 25.14",
+            "text": "O Senhor confia os seus segredos aos que o temem, e os leva a conhecer a sua aliança."
+          },
+          {
+            "ref": "Salmos 73.25-26",
+            "text": "A quem tenho nos céus senão a ti? E na terra, nada mais desejo além de estar junto a ti. O meu corpo e o meu coração poderão fraquejar, mas Deus é a força do meu coração e a minha herança para sempre."
+          },
+          {
+            "ref": "João 15.15",
+            "text": "Já não os chamo servos, porque o servo não sabe o que o seu senhor faz. Em vez disso, eu os tenho chamado amigos, porque tudo o que ouvi de meu Pai eu lhes tornei conhecido."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A justiça que se veste e se pratica",
+        "verses": "Jó 29.12-17",
+        "text": "A justiça de Jó não era só ausência de crimes, mas cuidado ativo com o pobre, o órfão, a viúva, o cego e o aleijado. A fé verdadeira se mostra em obras de misericórdia. O Antigo Testamento chama isso de religião que agrada a Deus, e Tiago repete o mesmo no Novo Testamento.",
+        "refs": [
+          {
+            "ref": "Isaías 58.6-7",
+            "text": "\"O jejum que desejo não é este: soltar as correntes da injustiça, desatar as cordas do jugo, pôr em liberdade os oprimidos e romper todo jugo? Não é partilhar sua comida com o faminto, abrigar o pobre desamparado, vestir o nu que você encontrou, e não recusar ajuda ao próximo?"
+          },
+          {
+            "ref": "Miqueias 6.8",
+            "text": "Ele mostrou a você, ó homem, o que é bom e o que o Senhor exige: Pratique a justiça, ame a fidelidade e ande humildemente com o seu Deus."
+          },
+          {
+            "ref": "Tiago 1.27",
+            "text": "A religião que Deus, o nosso Pai aceita como pura e imaculada é esta: cuidar dos órfãos e das viúvas em suas dificuldades e não se deixar corromper pelo mundo."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "O Justo que foi olhos do cego",
+        "verses": "Jó 29.15-16",
+        "text": "Jó descreve a sua vida como olhos para o cego e pés para o aleijado. Jesus cumpriu isso de modo pleno: abriu os olhos dos cegos, fez andar os coxos e anunciou boas-novas aos pobres. O que Jó fez em parte como homem justo, Cristo fez com perfeição como o Messias prometido.",
+        "refs": [
+          {
+            "ref": "Isaías 35.5-6",
+            "text": "Então se abrirão os olhos dos cegos e se destaparão os ouvidos dos surdos. Então os coxos saltarão como o cervo, e a língua do mudo cantará de alegria. Águas irromperão no ermo e riachos no deserto."
+          },
+          {
+            "ref": "Lucas 4.18",
+            "text": "\"O Espírito do Senhor está sobre mim, porque ele me ungiu para pregar boas novas aos pobres. Ele me enviou para proclamar liberdade aos presos e recuperação da vista aos cegos, para libertar os oprimidos"
+          },
+          {
+            "ref": "Mateus 11.5",
+            "text": "os cegos vêem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos são ressuscitados, e as boas novas são pregadas aos pobres;"
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "A memória que dói e a lição que fica",
+        "verses": "Jó 29.18-25",
+        "text": "Jó pensava que morreria em casa, com dias numerosos como os grãos de areia. A memória do bem perdido aumenta a dor do presente. A Escritura não proíbe lembrar o passado, mas ensina a não fazer dele o nosso descanso. A esperança do crente está no que Deus ainda fará, não só no que já fez.",
+        "refs": [
+          {
+            "ref": "Eclesiastes 7.10",
+            "text": "Não diga: \"Por que os dias do passado foram melhores que os de hoje? \" Pois não é sábio fazer tais perguntas."
+          },
+          {
+            "ref": "Filipenses 3.13-14",
+            "text": "Irmãos, não penso que eu mesmo já o tenha alcançado, mas uma coisa faço: esquecendo-me das coisas que ficaram para trás e avançando para as que estão adiante, prossigo para o alvo, a fim de ganhar o prêmio do chamado celestial de Deus em Cristo Jesus."
+          },
+          {
+            "ref": "Lamentações 3.19-23",
+            "text": "Lembro-me da minha aflição e do meu delírio, da minha amargura e do meu pesar. Lembro-me bem disso tudo, e a minha alma desfalece dentro de mim. Todavia, lembro-me também do que pode dar-me esperança: Graças ao grande amor do Senhor é que não somos consumidos, pois as suas misericórdias são inesgotáveis. Renovam-se cada manhã; grande é a tua fidelidade!"
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Jó não sente falta primeiro dos camelos, mas dos dias em que Deus cuidava dele. Quando tudo vai bem, é fácil esquecer que a bênção maior é a presença de Deus.",
+      "A grandeza de Jó era servir. Ele era olhos para o cego e pai para o necessitado. A honra verdadeira vem de amar quem não pode retribuir.",
+      "A saudade pode ser oração. Jó leva a Deus a lembrança dos dias bons e, mesmo sem entender, continua falando com ele."
+    ],
+    "questions": [
+      "O que Jó lembra com mais saudade em Jó 29.2-5? O que isso revela sobre o que ele mais valorizava?",
+      "Como Jó 29.12-17 descreve a justiça? Que relação há com Tiago 1.27 e Miqueias 6.8?",
+      "Como Lucas 4.18 mostra Jesus cumprindo plenamente o que Jó fez em parte?"
+    ],
+    "application": "Escolha uma pessoa necessitada perto de você (um idoso sozinho, uma família em dificuldade, alguém doente) e seja, nesta semana, \"olhos\" ou \"pés\" para ela com uma ajuda concreta.",
+    "prayer": "Senhor, obrigado pelos dias em que senti claramente o teu cuidado. Ensina-me a valorizar a tua amizade mais do que os teus dons. Faz de mim alguém que serve o pobre e o fraco, como Cristo fez. Amém."
+  },
+  {
+    "day": 30,
+    "theme": "Da honra ao escárnio · O clamor que parece não ter resposta",
+    "verse": {
+      "text": "\"Mas agora eles zombam de mim, homens mais jovens que eu, homens cujos pais eu teria rejeitado, não lhes permitindo sequer estar com os cães de guarda do rebanho.",
+      "ref": "Jó 30.1"
+    },
+    "context": "O capítulo 30 é o reverso do 29. Começa com um duro \"Mas agora\": \"Mas agora eles zombam de mim, homens mais jovens que eu\". Os marginalizados da sociedade, que antes ele nem aceitaria entre os cães do rebanho, cantam canções de zombaria sobre ele: \"tornei-me um provérbio entre eles\". A dor física também o consome: a pele escurece, os ossos queimam, as noites não dão descanso. O pior, porém, é o silêncio de Deus: \"Clamo a ti, ó Deus, mas não respondes; fico de pé, mas apenas olhas para mim\". Jó resume a sua confusão: \"quando eu esperava o bem, veio o mal; quando eu procurava luz, vieram trevas\". A harpa dele virou lamento.",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "A dor de ser desprezado",
+        "verses": "Jó 30.1-15",
+        "text": "Jó, que tinha sido honrado na porta da cidade, agora é zombado por gente que vive à margem. A humilhação social é uma das formas mais pesadas de sofrimento. A Bíblia leva a sério essa dor: os salmistas a descrevem, e o Servo do Senhor a carregou de modo único, desprezado e rejeitado pelos homens.",
+        "refs": [
+          {
+            "ref": "Salmos 22.6-7",
+            "text": "Mas eu sou verme, e não homem, motivo de zombaria e objeto de desprezo do povo. Caçoam de mim todos os que me vêem; balançando a cabeça, lançam insultos contra mim, dizendo:"
+          },
+          {
+            "ref": "Salmos 69.11-12",
+            "text": "quando ponho vestes de lamento, sou motivo de piada. Os que se ajuntam na praça falam de mim, e sou a canção dos bêbados."
+          },
+          {
+            "ref": "Isaías 53.3",
+            "text": "Foi desprezado e rejeitado pelos homens, um homem de tristeza e familiarizado com o sofrimento. Como alguém de quem os homens escondem o rosto, foi desprezado, e nós não o tínhamos em estima."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "O silêncio de Deus não é a ausência de Deus",
+        "verses": "Jó 30.20-23",
+        "text": "Jó clama e sente que Deus não responde, que apenas o observa e até se volta contra ele com dureza. A Escritura não esconde essa experiência: muitos salmos começam com a pergunta \"até quando?\". Mas o próprio fato de Jó continuar falando com Deus mostra que a fé dele não morreu. O livro vai mostrar que Deus estava ouvindo o tempo todo.",
+        "refs": [
+          {
+            "ref": "Salmos 13.1-2",
+            "text": "Até quando, Senhor? Para sempre te esquecerás de mim? Até quando esconderás de mim o teu rosto? Até quando terei inquietações e tristeza no coração dia após dia? Até quando o meu inimigo triunfará sobre mim?"
+          },
+          {
+            "ref": "Salmos 88.13-14",
+            "text": "Mas eu, Senhor, a ti clamo por socorro; já de manhã a minha oração chega à tua presença. Por que, Senhor, me rejeitas e escondes de mim o teu rosto?"
+          },
+          {
+            "ref": "Isaías 49.14-15",
+            "text": "Sião, porém, disse: \"O Senhor me abandonou, o Senhor me desamparou\". \"Será que uma mãe pode esquecer do seu bebê que ainda mama e não ter compaixão do filho que gerou? Embora ela possa se esquecer, eu não me esquecerei de você!"
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "O justo zombado e abandonado",
+        "verses": "Jó 30.9-10",
+        "text": "Jó virou canção de escárnio e alvo de cusparadas. Séculos depois, o Filho de Deus foi cuspido, zombado e alvo de canções de bêbados, e clamou na cruz: \"Meu Deus, meu Deus, por que me abandonaste?\". Em Jó vemos uma sombra do que Cristo sofreu plenamente para que os seus nunca sejam abandonados por Deus.",
+        "refs": [
+          {
+            "ref": "Mateus 26.67-68",
+            "text": "Então alguns lhe cuspiram no rosto e lhe deram murros. Outros lhe davam tapas e diziam: \"Profetize-nos, Cristo. Quem foi que lhe bateu? \""
+          },
+          {
+            "ref": "Mateus 27.39-46",
+            "text": "Os que passavam lançavam-lhe insultos, balançando a cabeça e dizendo: \"Você que destrói o templo e o reedifica em três dias, salve-se! Desça da cruz, se é Filho de Deus! \" Da mesma forma, os chefes dos sacerdotes, os mestres da lei e os líderes religiosos zombavam dele, dizendo: \"Salvou os outros, mas não é capaz de salvar a si mesmo! E é o rei de Israel! Desça agora da cruz, e creremos nele. Ele confiou em Deus. Que Deus o salve agora, se dele tem compaixão, pois disse: ‘Sou o Filho de Deus! ’ \" Igualmente o insultavam os ladrões que haviam sido crucificados com ele. E houve trevas sobre toda a terra, do meio dia às três horas da tarde. Por volta das três horas da tarde, Jesus bradou em alta voz: \"Eloí, Eloí, lamá sabactâni? \" que significa: \"Meu Deus! Meu Deus! Por que me abandonaste? \""
+          },
+          {
+            "ref": "Hebreus 4.15",
+            "text": "pois não temos um sumo sacerdote que não possa compadecer-se das nossas fraquezas, mas sim alguém que, como nós, passou por todo tipo de tentação, porém, sem pecado."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Lamentar diante de Deus é um ato de fé",
+        "verses": "Jó 30.26-31",
+        "text": "Jó termina o capítulo com lamento: esperava o bem e veio o mal, a harpa virou pranto. O lamento bíblico não é rebeldia, é levar a dor diretamente a Deus em vez de se afastar dele. Livros inteiros, como Lamentações, e um terço dos salmos ensinam o povo de Deus a chorar diante dele com honestidade e esperança.",
+        "refs": [
+          {
+            "ref": "Salmos 42.9-11",
+            "text": "Direi a Deus, minha Rocha: \"Por que te esqueceste de mim? Por que devo sair vagueando e pranteando, oprimido pelo inimigo? \" Até os meus ossos sofrem agonia mortal quando os meus adversários zombam de mim, perguntando-me o tempo todo: \"Onde está o seu Deus? \" Por que você está assim tão triste, ó minha alma? Por que está assim tão perturbada dentro de mim? Ponha a sua esperança em Deus! Pois ainda o louvarei; ele é o meu Salvador e o meu Deus."
+          },
+          {
+            "ref": "Lamentações 3.31-33",
+            "text": "Porque o Senhor não o desprezará para sempre. Embora ele traga tristeza, mostrará compaixão, tão grande é o seu amor infalível. Porque não é do seu agrado trazer aflição e tristeza aos filhos dos homens."
+          },
+          {
+            "ref": "Romanos 8.26",
+            "text": "Da mesma forma o Espírito nos ajuda em nossa fraqueza, pois não sabemos como orar, mas o próprio Espírito intercede por nós com gemidos inexprimíveis."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Mas agora\" são duas palavras que muitos já disseram. Ontem havia saúde, honra e alegria; hoje há dor e vergonha. Jó dá voz a essa experiência sem maquiagem.",
+      "O silêncio de Deus é uma das provas mais difíceis da fé. Jó não finge que ouve resposta, mas continua clamando. Continuar orando no silêncio já é confiar.",
+      "Cristo também foi zombado e sentiu o abandono. Por isso ele entende o nosso \"mas agora\" e se compadece de nós."
+    ],
+    "questions": [
+      "Que contraste Jó 30.1 faz com Jó 29.7-11? Que tipo de dor está sendo descrita?",
+      "Como Jó 30.20 se compara com Salmos 13.1-2 e 88.13-14? O que esses textos ensinam sobre orar no silêncio de Deus?",
+      "Que paralelos você vê entre Jó 30.9-10 e o sofrimento de Jesus em Mateus 27.39-46?"
+    ],
+    "application": "Se você vive um tempo de \"mas agora\", escreva um lamento honesto a Deus, como Jó e os salmistas fizeram. Termine-o com uma promessa bíblica, como Lamentações 3.31-33.",
+    "prayer": "Senhor, às vezes clamo e parece que não respondes. Ensina-me a não me afastar de ti na dor, mas a lamentar diante de ti. Obrigado porque Cristo foi abandonado para que eu nunca seja. Amém."
+  },
+  {
+    "day": 31,
+    "theme": "Uma aliança com os olhos · O juramento de integridade",
+    "verse": {
+      "text": "( \"Ah, se alguém me ouvisse! Agora assino a minha defesa. Que o Todo-poderoso me responda; que o meu acusador faça a acusação por escrito.",
+      "ref": "Jó 31.35"
+    },
+    "context": "Jó encerra a sua defesa com um longo juramento de inocência, como num tribunal. Ele repassa áreas da vida e invoca maldições sobre si caso tenha pecado nelas. Começa pelo coração: \"Fiz acordo com os meus olhos de não olhar com cobiça para as moças\". Passa pela honestidade nos negócios, pela fidelidade no casamento, pelo trato justo com os servos, porque \"Aquele que me fez no ventre materno não fez também a eles?\". Fala da generosidade com o pobre, da recusa em confiar no ouro e de não adorar o sol e a lua. Diz que não se alegrou com a desgraça do inimigo e que não escondeu o seu pecado. Por fim, assina a sua defesa: \"Que o Todo-poderoso me responda\". \"Aqui terminam as palavras de Jó.\"",
+    "doctrines": [
+      {
+        "topic": "pecado",
+        "title": "O pecado começa no coração e nos olhos",
+        "verses": "Jó 31.1, 7, 9",
+        "text": "Jó entende que a pureza começa antes do ato, no olhar e no desejo. Por isso faz uma aliança com os próprios olhos. Jesus ensina o mesmo no Sermão do Monte: quem olha com cobiça já adulterou no coração. A santidade bíblica alcança o interior, não só o comportamento.",
+        "refs": [
+          {
+            "ref": "Mateus 5.27-28",
+            "text": "\"Vocês ouviram o que foi dito: ‘Não adulterarás’. Mas eu lhes digo: qualquer que olhar para uma mulher para desejá-la, já cometeu adultério com ela no seu coração."
+          },
+          {
+            "ref": "Provérbios 4.23",
+            "text": "Acima de tudo, guarde o seu coração, pois dele depende toda a sua vida."
+          },
+          {
+            "ref": "Tiago 1.14-15",
+            "text": "Cada um, porém, é tentado pela própria cobiça, sendo por esta arrastado e seduzido. Então a cobiça, tendo engravidado, dá à luz o pecado; e o pecado, após ter-se consumado, gera a morte."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "O mesmo Criador, a mesma dignidade",
+        "verses": "Jó 31.13-15",
+        "text": "Jó tratava os seus servos com justiça porque reconhecia que o mesmo Deus os formou no ventre. Essa é uma das afirmações mais fortes do Antigo Testamento sobre a igualdade de valor de todo ser humano. A dignidade não vem da posição social, mas de sermos criados por Deus.",
+        "refs": [
+          {
+            "ref": "Provérbios 22.2",
+            "text": "O rico e o pobre têm isto em comum: O Senhor é o Criador de ambos."
+          },
+          {
+            "ref": "Efésios 6.9",
+            "text": "Vocês, senhores, tratem seus escravos da mesma forma. Não os ameacem, uma vez que vocês sabem que o Senhor deles e de vocês está nos céus, e ele não faz diferença entre as pessoas."
+          },
+          {
+            "ref": "Gálatas 3.28",
+            "text": "Não há judeu nem grego, escravo nem livre, homem nem mulher; pois todos são um em Cristo Jesus."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Deus vê cada passo",
+        "verses": "Jó 31.4, 14",
+        "text": "Toda a integridade de Jó nasce de uma convicção: Deus vê os seus caminhos e conta cada passo. Um dia todos prestarão contas a ele. Viver diante de Deus muda o modo como tratamos o dinheiro, o sexo, os servos e os inimigos, mesmo quando ninguém mais está olhando.",
+        "refs": [
+          {
+            "ref": "Salmos 139.1-4",
+            "text": "Senhor, tu me sondas e me conheces. Sabes quando me sento e quando me levanto; de longe percebes os meus pensamentos. Sabes muito bem quando trabalho e quando descanso; todos os meus caminhos te são bem conhecidos. Antes mesmo que a palavra me chegue à língua, tu já a conheces inteiramente, Senhor."
+          },
+          {
+            "ref": "Hebreus 4.13",
+            "text": "Nada, em toda a criação, está oculto aos olhos de Deus. Tudo está descoberto e exposto diante dos olhos daquele a quem havemos de prestar contas."
+          },
+          {
+            "ref": "2 Coríntios 5.10",
+            "text": "Pois todos nós devemos comparecer perante o tribunal de Cristo, para que cada um receba de acordo com as obras praticadas por meio do corpo, quer sejam boas quer sejam más."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A integridade não é autossalvação",
+        "verses": "Jó 31.33-37",
+        "text": "A vida de Jó era realmente íntegra, e Deus mesmo o tinha dito (1.8). Mas nesse capítulo ele se aproxima perigosamente de exigir que Deus se justifique diante dele. A integridade é fruto da fé, não um crédito para cobrar de Deus. Diante do Senhor, até o mais justo precisa de graça, como Jó vai reconhecer em 42.6.",
+        "refs": [
+          {
+            "ref": "Salmos 143.2",
+            "text": "Mas não leves o teu servo a julgamento, pois ninguém é justo diante de ti."
+          },
+          {
+            "ref": "Lucas 17.10",
+            "text": "Assim também vocês, quando tiverem feito tudo o que lhes for ordenado, devem dizer: ‘Somos servos inúteis; apenas cumprimos o nosso dever’ \"."
+          },
+          {
+            "ref": "Romanos 3.23-24",
+            "text": "pois todos pecaram e estão destituídos da glória de Deus, sendo justificados gratuitamente por sua graça, por meio da redenção que há em Cristo Jesus."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Jó fez uma aliança com os próprios olhos. A pureza não acontece por acaso, ela é decidida antes da tentação chegar.",
+      "Jó tratava o servo como igual porque via nele a obra das mãos de Deus. Como trato quem está abaixo de mim na escala social?",
+      "Mesmo o homem mais íntegro da terra precisou, no fim, se humilhar diante de Deus. Integridade e humildade andam juntas."
+    ],
+    "questions": [
+      "Que áreas da vida Jó examina no capítulo 31? Qual delas mais desafia você hoje?",
+      "Como Jó 31.1 antecipa o ensino de Jesus em Mateus 5.27-28?",
+      "Que fundamento Jó dá em 31.15 para tratar bem os seus servos? Como isso se aplica às relações de trabalho hoje?"
+    ],
+    "application": "Faça uma \"aliança com os olhos\" concreta nesta semana: identifique um conteúdo, um lugar ou um hábito que alimenta cobiça e tome uma decisão prática de se afastar dele.",
+    "prayer": "Senhor, tu vês os meus caminhos e contas os meus passos. Guarda os meus olhos e o meu coração. Ajuda-me a tratar cada pessoa como obra tua. E livra-me de achar que a minha integridade me dá direito de cobrar algo de ti. Amém."
+  },
+  {
+    "day": 32,
+    "theme": "Eliú, o jovem indignado · O sopro do Todo-poderoso dá entendimento",
+    "verse": {
+      "text": "Mas Eliú, filho de Baraquel, de Buz, da família de Rão, indignou-se muito contra Jó, porque este se justificava a si mesmo diante de Deus.",
+      "ref": "Jó 32.2"
+    },
+    "context": "Os três amigos se calam e entra em cena uma nova voz: Eliú, filho de Baraquel. Ele tinha esperado por ser mais jovem, mas agora está cheio de indignação. Irrita-se com Jó, \"porque este se justificava a si mesmo diante de Deus\", e com os amigos, que \"não encontraram meios de refutar a Jó, e mesmo assim o tinham condenado\". Eliú diz que a idade não garante sabedoria: \"é o espírito dentro do homem que lhe dá entendimento, o sopro do Todo-poderoso\". Ele se diz cheio de palavras, como vinho que precisa de saída, e promete não bajular ninguém. Os discursos de Eliú (Jó 32—37) preparam o caminho para a voz do próprio Deus.",
+    "doctrines": [
+      {
+        "topic": "espirito",
+        "title": "A sabedoria vem do sopro de Deus",
+        "verses": "Jó 32.8",
+        "text": "Eliú afirma que o entendimento não vem só da idade ou da experiência, mas do sopro do Todo-poderoso. É Deus quem dá sabedoria ao ser humano. O Novo Testamento ensina que o Espírito Santo é quem nos leva a compreender as coisas de Deus.",
+        "refs": [
+          {
+            "ref": "Gênesis 2.7",
+            "text": "Então o Senhor Deus formou o homem do pó da terra e soprou em suas narinas o fôlego de vida, e o homem se tornou um ser vivente."
+          },
+          {
+            "ref": "1 Coríntios 2.10-12",
+            "text": "mas Deus o revelou a nós por meio do Espírito. O Espírito sonda todas as coisas, até mesmo as coisas mais profundas de Deus. Pois, quem dentre os homens conhece as coisas do homem, a não ser o espírito do homem que nele está? Da mesma forma, ninguém conhece as coisas de Deus, a não ser o Espírito de Deus. Nós, porém, não recebemos o espírito do mundo, mas o Espírito procedente de Deus, para que entendamos as coisas que Deus nos tem dado gratuitamente."
+          },
+          {
+            "ref": "Tiago 1.5",
+            "text": "Se algum de vocês tem falta de sabedoria, peça-a a Deus, que a todos dá livremente, de boa vontade; e lhe será concedida."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Idade não é garantia de sabedoria",
+        "verses": "Jó 32.6-9",
+        "text": "Eliú respeitou os mais velhos e esperou a vez de falar, mas percebeu que \"Não são só os mais velhos, os sábios\". A Bíblia honra a velhice, mas reconhece que Deus pode dar sabedoria aos jovens. Ao mesmo tempo, o jovem que fala precisa vigiar o orgulho, um risco que Eliú corre.",
+        "refs": [
+          {
+            "ref": "Salmos 119.99-100",
+            "text": "Tenho mais discernimento que todos os meus mestres, pois medito nos teus testemunhos. Tenho mais entendimento que os anciãos, pois obedeço aos teus preceitos."
+          },
+          {
+            "ref": "1 Timóteo 4.12",
+            "text": "Ninguém o despreze pelo fato de você ser jovem, mas seja um exemplo para os fiéis na palavra, no procedimento, no amor, na fé e na pureza."
+          },
+          {
+            "ref": "Provérbios 16.31",
+            "text": "O cabelo grisalho é uma coroa de esplendor, e se obtém mediante uma vida justa."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "A ira justa e o perigo da ira",
+        "verses": "Jó 32.2-5",
+        "text": "O texto repete quatro vezes que Eliú se indignou. Parte da indignação era justa: Jó se justificava mais do que a Deus, e os amigos condenaram sem provar. Mas a ira humana é perigosa e raramente produz a justiça de Deus. Até a indignação certa precisa de mansidão.",
+        "refs": [
+          {
+            "ref": "Tiago 1.19-20",
+            "text": "Meus amados irmãos, tenham isto em mente: Sejam todos prontos para ouvir, tardios para falar e tardios para irar-se, pois a ira do homem não produz a justiça de Deus."
+          },
+          {
+            "ref": "Efésios 4.26",
+            "text": "\"Quando vocês ficarem irados, não pequem\". Apazigüem a sua ira antes que o sol se ponha,"
+          },
+          {
+            "ref": "Provérbios 15.1",
+            "text": "A resposta calma desvia a fúria, mas a palavra ríspida desperta a ira."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Falar sem bajular",
+        "verses": "Jó 32.21-22",
+        "text": "Eliú promete não ser parcial nem bajular ninguém, porque teme o seu Criador. Quem fala em nome de Deus precisa falar a verdade, mesmo quando incomoda. Paulo diz que o servo de Cristo não busca agradar a homens, mas a Deus.",
+        "refs": [
+          {
+            "ref": "Gálatas 1.10",
+            "text": "Acaso busco eu agora a aprovação dos homens ou a de Deus? Ou estou tentando agradar a homens? Se eu ainda estivesse procurando agradar a homens, não seria servo de Cristo."
+          },
+          {
+            "ref": "1 Tessalonicenses 2.4-5",
+            "text": "pelo contrário, como homens aprovados por Deus, a ponto de nos ter sido confiado por ele o evangelho, não falamos para agradar a pessoas, mas a Deus, que prova os nossos corações. Vocês bem sabem a nossa linguagem nunca foi de bajulação nem de pretexto para ganância; Deus é testemunha."
+          },
+          {
+            "ref": "Provérbios 28.23",
+            "text": "Quem repreende o próximo obterá por fim mais favor do que aquele que só sabe bajular."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Eliú esperou antes de falar. Saber ouvir é o primeiro passo da sabedoria, especialmente diante da dor de alguém.",
+      "A verdadeira sabedoria é dom do Espírito, não produto automático da idade. Isso humilha os velhos orgulhosos e os jovens orgulhosos.",
+      "Indignação pode ser justa, mas precisa ser examinada. Muitas vezes o que chamo de zelo é só impaciência."
+    ],
+    "questions": [
+      "Com quem e por que Eliú se indignou (Jó 32.2-3)? Você acha que as razões dele eram justas?",
+      "O que Jó 32.8 ensina sobre a origem do entendimento? Como 1 Coríntios 2.10-12 aprofunda isso?",
+      "Como Tiago 1.19-20 ajuda a avaliar a indignação de Eliú e a sua própria?"
+    ],
+    "application": "Na próxima conversa difícil desta semana, pratique Tiago 1.19: ouça até o fim antes de responder e peça a Deus sabedoria antes de dar a sua opinião.",
+    "prayer": "Espírito Santo, é o teu sopro que dá entendimento. Dá-me sabedoria que não venha do orgulho. Ensina-me a ouvir antes de falar e a dizer a verdade sem bajular, com mansidão. Amém."
+  },
+  {
+    "day": 33,
+    "theme": "Deus fala de muitas maneiras · O mediador que encontra resgate",
+    "verse": {
+      "text": "\"Havendo, porém, um anjo ao seu lado, como mediador dentre mil, que diga ao homem o que é certo a seu respeito,",
+      "ref": "Jó 33.23"
+    },
+    "context": "Eliú fala diretamente a Jó, como igual: \"eu também fui feito do barro\". Ele corrige a queixa de Jó de que Deus não responde: \"Deus fala, ora de um modo, ora de outro, mesmo que o homem não o perceba\". Fala em sonhos e visões, para afastar o homem do mal e do orgulho, e fala também pela dor, quando o corpo definha na cama. Então Eliú descreve uma cena surpreendente: \"Havendo, porém, um anjo ao seu lado, como mediador dentre mil\", que interceda e diga: \"Poupa-o de descer à cova; encontrei resgate para ele\". O homem restaurado ora, vê o rosto de Deus com alegria e confessa: \"Pequei e torci o que era certo, mas ele não me deu o que eu merecia\".",
+    "doctrines": [
+      {
+        "topic": "escrituras",
+        "title": "Deus fala, mesmo quando não percebemos",
+        "verses": "Jó 33.13-18",
+        "text": "Jó reclamava que Deus não responde. Eliú mostra que Deus fala de várias maneiras, ainda que o homem não perceba: em sonhos, visões e advertências. Hebreus diz que Deus falou muitas vezes e de muitas maneiras pelos profetas e, por último, pelo Filho. Hoje ele nos fala de modo suficiente pela sua Palavra.",
+        "refs": [
+          {
+            "ref": "Hebreus 1.1-2",
+            "text": "Há muito tempo Deus falou muitas vezes e de várias maneiras aos nossos antepassados por meio dos profetas, mas nestes últimos dias falou-nos por meio do Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem fez o universo."
+          },
+          {
+            "ref": "2 Timóteo 3.16-17",
+            "text": "Toda a Escritura é inspirada por Deus e útil para o ensino, para a repreensão, para a correção e para a instrução na justiça, para que o homem de Deus seja apto e plenamente preparado para toda boa obra."
+          },
+          {
+            "ref": "Salmos 19.1-4",
+            "text": "Os céus declaram a glória de Deus; o firmamento proclama a obra das suas mãos. Um dia fala disso a outro dia; uma noite o revela a outra noite. Sem discurso nem palavras, não se ouve a sua voz. Mas a sua voz ressoa por toda a terra, e as suas palavras, até os confins do mundo. Nos céus ele armou uma tenda para o sol,"
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A dor como voz de Deus",
+        "verses": "Jó 33.19-22",
+        "text": "Eliú ensina que Deus também fala pela dor, quando o homem é castigado na cama e a sua vida se aproxima da cova. Diferente dos amigos, ele não diz que o sofrimento é sempre castigo, mas que pode ser disciplina para salvar. O sofrimento pode ser um instrumento da graça para nos trazer de volta.",
+        "refs": [
+          {
+            "ref": "Salmos 119.67,71",
+            "text": "Antes de ser castigado, eu andava desviado, mas agora obedeço à tua palavra. Foi bom para mim ter sido castigado, para que aprendesse os teus decretos."
+          },
+          {
+            "ref": "Hebreus 12.10-11",
+            "text": "Nossos pais nos disciplinavam por curto período, segundo lhes parecia melhor; mas Deus nos disciplina para o nosso bem, para que participemos da sua santidade. Nenhuma disciplina parece ser motivo de alegria no momento, mas sim de tristeza. Mais tarde, porém, produz fruto de justiça e paz para aqueles que por ela foram exercitados."
+          },
+          {
+            "ref": "2 Coríntios 4.17",
+            "text": "pois os nossos sofrimentos leves e momentâneos estão produzindo para nós uma glória eterna que pesa mais do que todos eles."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "O mediador que diz: encontrei resgate",
+        "verses": "Jó 33.23-24",
+        "text": "Eliú imagina um mediador ao lado do homem, que interceda por ele e diga a Deus: \"encontrei resgate para ele\". Jó já tinha desejado um árbitro e uma testemunha no céu (9.33; 16.19). Esse anseio aponta para Cristo, o único mediador entre Deus e os homens, que deu a sua vida em resgate por muitos.",
+        "refs": [
+          {
+            "ref": "1 Timóteo 2.5-6",
+            "text": "Pois há um só Deus e um só mediador entre Deus e os homens: o homem Cristo Jesus, o qual se entregou a si mesmo como resgate por todos. Esse foi o testemunho dado em seu próprio tempo."
+          },
+          {
+            "ref": "Marcos 10.45",
+            "text": "Pois nem mesmo o Filho do homem veio para ser servido, mas para servir e dar a sua vida em resgate por muitos\"."
+          },
+          {
+            "ref": "Hebreus 7.25",
+            "text": "Portanto ele é capaz de salvar definitivamente aqueles que, por meio dele, aproximam-se de Deus, pois vive sempre para interceder por eles."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Confessar e ser restaurado",
+        "verses": "Jó 33.26-28",
+        "text": "O homem resgatado não fica se justificando, mas confessa: \"Pequei e torci o que era certo, mas ele não me deu o que eu merecia\". A restauração vem pela confissão humilde e pela graça que não dá o que merecemos. É o caminho do Salmo 32 e da promessa de 1 João.",
+        "refs": [
+          {
+            "ref": "Salmos 32.3-5",
+            "text": "Enquanto escondi os meus pecados, o meu corpo definhava de tanto gemer. Pois de dia e de noite a tua mão pesava sobre mim; minha força foi se esgotando como em tempo de seca. Pausa Então reconheci diante de ti o meu pecado e não encobri as minhas culpas. Eu disse: \"Confessarei as minhas transgressões ao Senhor\", e tu perdoaste a culpa do meu pecado. Pausa"
+          },
+          {
+            "ref": "1 João 1.9",
+            "text": "Se confessarmos os nossos pecados, ele é fiel e justo para perdoar os nossos pecados e nos purificar de toda injustiça."
+          },
+          {
+            "ref": "Salmos 103.10-12",
+            "text": "não nos trata conforme os nossos pecados nem nos retribui conforme as nossas iniqüidades. Pois como os céus se elevam acima da terra, assim é grande o seu amor para com os que o temem; e como o Oriente está longe do Ocidente, assim ele afasta para longe de nós as nossas transgressões."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Muitas vezes digo que Deus não fala, quando na verdade não estou ouvindo. A Bíblia aberta é Deus falando hoje.",
+      "A dor pode ser uma voz de Deus chamando de volta. Não toda dor é castigo, mas toda dor pode ser usada por ele para o bem.",
+      "\"Encontrei resgate para ele.\" Essas palavras de Eliú se cumprem na cruz. Cristo é o mediador que pagou o meu resgate."
+    ],
+    "questions": [
+      "Que formas de Deus falar Eliú cita em Jó 33.14-22? Como Hebreus 1.1-2 completa essa lista?",
+      "O que o mediador de Jó 33.23-24 faz? Como 1 Timóteo 2.5-6 e Marcos 10.45 mostram Cristo nesse papel?",
+      "O que a confissão de Jó 33.27 ensina sobre a atitude certa diante de Deus?"
+    ],
+    "application": "Separe um tempo diário fixo nesta semana para ler a Bíblia com a oração \"Fala, Senhor, que o teu servo ouve\". Anote uma coisa concreta que Deus mostrou em cada leitura.",
+    "prayer": "Senhor, tu falas, mesmo quando não percebo. Abre os meus ouvidos para a tua Palavra. Obrigado por Jesus, o mediador que encontrou resgate para mim. Pequei, mas tu não me deste o que eu merecia. Amém."
+  },
+  {
+    "day": 34,
+    "theme": "Deus não perverte a justiça · O Juiz imparcial que vê tudo",
+    "verse": {
+      "text": "Não se pode nem pensar que Deus faça o mal, que o Todo-poderoso perverta a justiça.",
+      "ref": "Jó 34.12"
+    },
+    "context": "No segundo discurso, Eliú se dirige aos sábios e defende a justiça de Deus. Jó tinha dito que é inocente e que Deus lhe negou justiça; Eliú responde com firmeza: \"Longe de Deus esteja o fazer o mal\", e \"Não se pode nem pensar que Deus faça o mal, que o Todo-poderoso perverta a justiça\". Deus governa o mundo; se retirasse o seu sopro, toda carne pereceria. Ele não favorece príncipes nem ricos, \"uma vez que todos são obra de suas mãos\". Deus vê o caminho dos homens e não precisa de investigação para julgar. Mesmo quando permanece calado, governa sobre homens e nações. Eliú conclui duramente que Jó, ao pecado, acrescenta revolta.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O Juiz de toda a terra faz o que é certo",
+        "verses": "Jó 34.10-12",
+        "text": "Eliú afirma que é impensável Deus fazer o mal ou perverter a justiça. Essa é uma verdade central da fé: Deus é perfeitamente justo em tudo o que faz, mesmo quando não entendemos os seus caminhos. Abraão perguntou: \"Não agirá com justiça o Juiz de toda a terra?\".",
+        "refs": [
+          {
+            "ref": "Gênesis 18.25",
+            "text": "Longe de ti fazer tal coisa: matar o justo com o ímpio, tratando o justo e o ímpio da mesma maneira. Longe de ti! Não agirá com justiça o Juiz de toda a terra? \""
+          },
+          {
+            "ref": "Deuteronômio 32.4",
+            "text": "Ele é a Rocha, as suas obras são perfeitas, e todos os seus caminhos são justos. É Deus fiel, que não comete erros; justo e reto ele é."
+          },
+          {
+            "ref": "Romanos 9.14",
+            "text": "E então, que diremos? Acaso Deus é injusto? De maneira nenhuma!"
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Deus julga sem parcialidade",
+        "verses": "Jó 34.17-20",
+        "text": "Deus não favorece o príncipe nem o rico, porque todos são obra das suas mãos. Ele pode derrubar os poderosos num instante. O juízo divino não depende de posição social, fama ou dinheiro. Todos estarão diante do mesmo tribunal.",
+        "refs": [
+          {
+            "ref": "Atos 10.34-35",
+            "text": "Então Pedro começou a falar: \"Agora percebo verdadeiramente que Deus não trata as pessoas com parcialidade, mas de todas as nações aceita todo aquele que o teme e faz o que é justo."
+          },
+          {
+            "ref": "Romanos 2.6-11",
+            "text": "Deus \"retribuirá a cada um conforme o seu procedimento\". Ele dará vida eterna aos que, persistindo em fazer o bem, buscam glória, honra e imortalidade. Mas haverá ira e indignação para os que são egoístas, que rejeitam a verdade e seguem a injustiça. Haverá tribulação e angústia para todo ser humano que pratica o mal: primeiro para o judeu, depois para o grego; mas glória, honra e paz para todo o que pratica o bem: primeiro para o judeu, depois para o grego. Pois em Deus não há parcialidade."
+          },
+          {
+            "ref": "1 Pedro 1.17",
+            "text": "Uma vez que vocês chamam Pai aquele que julga imparcialmente as obras de cada um, portem-se com temor durante a jornada terrena de vocês."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Deus sustenta a vida a cada instante",
+        "verses": "Jó 34.13-15",
+        "text": "Se Deus retirasse o seu espírito e o seu sopro, toda a humanidade voltaria ao pó. Nada existe por si mesmo. A providência de Deus sustenta cada respiração, e por isso ninguém pode tratá-lo como um devedor ou um subordinado.",
+        "refs": [
+          {
+            "ref": "Salmos 104.29-30",
+            "text": "Quando escondes o rosto, entram em pânico; quando lhes retiras o fôlego, morrem e voltam ao pó. Quando sopras o teu fôlego, eles são criados, e renovas a face da terra."
+          },
+          {
+            "ref": "Atos 17.25,28",
+            "text": "Ele não é servido por mãos de homens, como se necessitasse de algo, porque ele mesmo dá a todos a vida, o fôlego e as demais coisas. ‘Pois nele vivemos, nos movemos e existimos’, como disseram alguns dos poetas de vocês: ‘Também somos descendência dele’."
+          },
+          {
+            "ref": "Colossenses 1.17",
+            "text": "Ele é antes de todas as coisas, e nele tudo subsiste."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "O perigo de acusar a Deus",
+        "verses": "Jó 34.35-37",
+        "text": "Eliú repreende Jó por falar sem conhecimento e por multiplicar palavras contra Deus. Ele exagera ao chamar Jó de rebelde, mas aponta um perigo real: no sofrimento, podemos passar da queixa honesta para a acusação contra o caráter de Deus. O próprio Deus vai corrigir Jó nesse ponto (38.2; 40.8).",
+        "refs": [
+          {
+            "ref": "Romanos 9.20",
+            "text": "Mas quem é você, ó homem, para questionar a Deus? \"Acaso aquilo que é formado pode dizer ao que o formou: ‘Por que me fizeste assim? ’ \""
+          },
+          {
+            "ref": "Isaías 45.9",
+            "text": "\"Ai daquele que contende com seu Criador, daquele que não passa de um caco entre os cacos no chão. Acaso o barro pode dizer ao oleiro: ‘O que você está fazendo? ’ Será que a obra que você faz pode dizer: ‘Ele não tem mãos? ’"
+          },
+          {
+            "ref": "Lamentações 3.39-40",
+            "text": "Como pode um homem reclamar quando é punido por seus pecados? Examinemos e submetamos à prova os nossos caminhos, e depois voltemos ao Senhor."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Não entender o que Deus faz não significa que ele esteja errado. A justiça de Deus é maior do que a minha capacidade de explicá-la.",
+      "Diante de Deus não há cartão VIP. O rico e o pobre respiram pelo mesmo sopro e serão julgados pelo mesmo Juiz.",
+      "Posso levar a Deus todas as minhas perguntas, mas não posso me colocar como juiz dele."
+    ],
+    "questions": [
+      "Que argumentos Eliú usa em Jó 34.10-15 para defender a justiça de Deus?",
+      "Como Jó 34.19 se relaciona com Atos 10.34-35? Que consequência prática isso tem na igreja?",
+      "Onde está a linha entre o lamento honesto e a acusação contra Deus? Use Jó 34.37 e Romanos 9.20."
+    ],
+    "application": "Pense numa situação que você considera injusta e não entende. Escreva-a e, ao lado, Gênesis 18.25. Entregue a questão a Deus em oração, afirmando que ele é justo mesmo sem você ter todas as respostas.",
+    "prayer": "Senhor, tu nunca fazes o mal nem perverte a justiça. Quando eu não entender os teus caminhos, guarda-me de acusar-te. Obrigado porque o meu fôlego vem de ti e porque julgas a todos com justiça. Amém."
+  },
+  {
+    "day": 35,
+    "theme": "Deus não precisa de nós · Onde está Deus, que dá canções à noite?",
+    "verse": {
+      "text": "Se você pecar, em que isso o afetará? Se os seus pecados forem muitos, que é que isso lhe fará?",
+      "ref": "Jó 35.6"
+    },
+    "context": "No terceiro discurso, Eliú responde a uma ideia de Jó: \"Que vantagem tenho eu, e o que ganho, se não pecar?\". Ele manda Jó olhar para os céus e as nuvens, muito acima dele. Se o homem peca, isso não fere Deus; se é justo, não lhe dá nada: \"Se você for justo, o que lhe dará?\". O pecado e a justiça afetam os outros homens, não acrescentam nem tiram de Deus. Eliú observa que muitos clamam na opressão, mas ninguém pergunta: \"Onde está Deus, o meu Criador, que de noite faz surgirem cânticos?\". Querem alívio, não Deus. Por isso as súplicas vazias ficam sem resposta.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Deus não depende de nada",
+        "verses": "Jó 35.5-8",
+        "text": "Eliú ensina que Deus não ganha nada com a nossa justiça nem perde nada com o nosso pecado. É a doutrina da independência ou autossuficiência de Deus: ele é pleno em si mesmo. Isso não significa que Deus seja indiferente, mas que nos ama sem precisar de nós, por pura graça.",
+        "refs": [
+          {
+            "ref": "Atos 17.24-25",
+            "text": "\"O Deus que fez o mundo e tudo o que nele há é o Senhor do céu e da terra, e não habita em santuários feitos por mãos humanas. Ele não é servido por mãos de homens, como se necessitasse de algo, porque ele mesmo dá a todos a vida, o fôlego e as demais coisas."
+          },
+          {
+            "ref": "Salmos 50.10-12",
+            "text": "pois todos os animais da floresta são meus, como são as cabeças de gado aos milhares nas colinas. Conheço todas as aves dos montes, e cuido das criaturas do campo. Se eu tivesse fome, precisaria dizer a você? Pois o mundo é meu, e tudo o que nele existe."
+          },
+          {
+            "ref": "Romanos 11.35-36",
+            "text": "\"Quem primeiro lhe deu, para que ele o recompense? \" Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A fé que busca a Deus, não só alívio",
+        "verses": "Jó 35.9-10",
+        "text": "Muitos gritam por causa da opressão, mas ninguém pergunta onde está Deus, o Criador. É possível querer só o fim da dor sem querer o próprio Deus. A fé verdadeira busca a face do Senhor, não apenas as suas mãos.",
+        "refs": [
+          {
+            "ref": "Oseias 7.14",
+            "text": "Eles não clamam a mim do fundo do coração quando gemem orando em suas camas. Ajuntam-se por causa do trigo e do vinho, mas se afastam de mim."
+          },
+          {
+            "ref": "Salmos 27.8",
+            "text": "A teu respeito diz o meu coração: \"Busque a minha face! \" A tua face, Senhor, buscarei."
+          },
+          {
+            "ref": "Jeremias 29.13",
+            "text": "Vocês me procurarão e me acharão quando me procurarem de todo o coração."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Cânticos na noite",
+        "verses": "Jó 35.10-11",
+        "text": "Deus é aquele que dá canções à noite e ensina o ser humano mais do que aos animais. A capacidade de cantar na escuridão é dom de Deus. Paulo e Silas cantaram na prisão à meia-noite, e o salmista fala da canção do Senhor durante a noite.",
+        "refs": [
+          {
+            "ref": "Salmos 42.8",
+            "text": "Conceda-me o Senhor o seu fiel amor de dia; de noite esteja comigo a sua canção. É a minha oração ao Deus que me dá vida."
+          },
+          {
+            "ref": "Atos 16.25",
+            "text": "Por volta da meia-noite, Paulo e Silas estavam orando e cantando hinos a Deus; os outros presos os ouviam."
+          },
+          {
+            "ref": "Salmos 77.6",
+            "text": "de noite recordo minhas canções. O meu coração medita, e o meu espírito pergunta:"
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "A oração vazia que Deus não ouve",
+        "verses": "Jó 35.12-13",
+        "text": "Eliú diz que Deus não dá atenção à súplica vã dos orgulhosos. A Escritura ensina que Deus ouve o humilde e o contrito, mas resiste aos soberbos. A oração que é só um grito por alívio, sem fé nem arrependimento, não é a oração que agrada a Deus.",
+        "refs": [
+          {
+            "ref": "Tiago 4.3,6",
+            "text": "Quando pedem, não recebem, pois pedem por motivos errados, para gastar em seus prazeres. Mas ele nos concede graça maior. Por isso diz a Escritura: \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\"."
+          },
+          {
+            "ref": "Isaías 1.15-17",
+            "text": "Quando vocês estenderem as mãos em oração, esconderei de vocês os meus olhos; mesmo que multipliquem as suas orações, não as escutarei! As suas mãos estão cheias de sangue! Lavem-se! Limpem-se! Removam suas más obras para longe da minha vista! Parem de fazer o mal, aprendam a fazer o bem! Busquem a justiça, acabem com a opressão. Lutem pelos direitos do órfão, defendam a causa da viúva."
+          },
+          {
+            "ref": "Salmos 51.17",
+            "text": "Os sacrifícios que agradam a Deus são um espírito quebrantado; um coração quebrantado e contrito, ó Deus, não desprezarás."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Deus não precisa de mim. Isso me humilha e, ao mesmo tempo, me consola: se ele me ama, é por graça, não por interesse.",
+      "Na dor, quero alívio. Mas a pergunta mais importante é: \"Onde está Deus, o meu Criador?\". Busco o Doador ou só os dons?",
+      "Deus dá canções na noite. Há louvores que só aprendemos na escuridão."
+    ],
+    "questions": [
+      "Que argumento Eliú usa em Jó 35.5-8 para mostrar que Deus não depende do homem?",
+      "Qual a diferença entre o grito de Jó 35.9 e a pergunta de 35.10? Como você se vê nessas duas atitudes?",
+      "Que exemplos bíblicos de \"cânticos à noite\" você conhece (Atos 16.25; Salmos 42.8)?"
+    ],
+    "application": "Nesta semana, numa situação difícil, cante ou leia em voz alta um salmo de louvor antes de pedir alívio. Pratique buscar a face de Deus antes das suas mãos.",
+    "prayer": "Deus Criador, tu não precisas de mim, e mesmo assim me amas. Perdoa-me quando quero só alívio e não a ti. Dá-me cânticos na noite e ensina-me a buscar a tua face. Amém."
+  },
+  {
+    "day": 36,
+    "theme": "Deus fala na aflição · Como Deus é grande!",
+    "verse": {
+      "text": "Mas aos que sofrem ele os livra em meio ao sofrimento; em sua aflição ele lhes fala.",
+      "ref": "Jó 36.15"
+    },
+    "context": "No último discurso, Eliú diz que falará em favor de Deus. Ele afirma: \"Deus é poderoso, mas não despreza os homens\". Deus não poupa o ímpio, mas garante o direito do aflito e não tira os olhos do justo. Quando os homens são presos pelas cordas da aflição, Deus lhes mostra o que fizeram e os chama ao arrependimento. Se ouvirem, terminam os dias em prosperidade; se não, perecem. E então a frase central: \"aos que sofrem ele os livra em meio ao sofrimento; em sua aflição ele lhes fala\". Eliú adverte Jó a não preferir o mal à aflição. Depois começa a celebrar a grandeza de Deus na chuva e nas nuvens: \"Como Deus é grande! Ultrapassa o nosso entendimento!\".",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "Deus fala no sofrimento para livrar",
+        "verses": "Jó 36.8-15",
+        "text": "Eliú dá ao sofrimento um propósito que os amigos não viram: Deus usa a aflição para abrir os ouvidos, corrigir e livrar. O sofrimento pode ser escola de Deus. Os salmos e Hebreus dizem que a disciplina do Senhor, embora dolorosa, produz fruto de justiça e paz.",
+        "refs": [
+          {
+            "ref": "Salmos 119.71",
+            "text": "Foi bom para mim ter sido castigado, para que aprendesse os teus decretos."
+          },
+          {
+            "ref": "Hebreus 12.5-11",
+            "text": "Vocês se esqueceram da palavra de ânimo que ele lhes dirige como a filhos: \"Meu filho, não despreze a disciplina do Senhor, nem se magoe com a sua repreensão, pois o Senhor disciplina a quem ama, e castiga todo aquele a quem aceita como filho\". Suportem as dificuldades, recebendo-as como disciplina; Deus os trata como filhos. Pois, qual o filho que não é disciplinado por seu pai? Se vocês não são disciplinados, e a disciplina é para todos os filhos, então vocês não são filhos legítimos, mas sim ilegítimos. Além disso, tínhamos pais humanos que nos disciplinavam, e nós os respeitávamos. Quanto mais devemos submeter-nos ao Pai dos espíritos, para assim vivermos! Nossos pais nos disciplinavam por curto período, segundo lhes parecia melhor; mas Deus nos disciplina para o nosso bem, para que participemos da sua santidade. Nenhuma disciplina parece ser motivo de alegria no momento, mas sim de tristeza. Mais tarde, porém, produz fruto de justiça e paz para aqueles que por ela foram exercitados."
+          },
+          {
+            "ref": "Romanos 5.3-5",
+            "text": "Não só isso, mas também nos gloriamos nas tribulações, porque sabemos que a tribulação produz perseverança; a perseverança, um caráter aprovado; e o caráter aprovado, esperança. E a esperança não nos decepciona, porque Deus derramou seu amor em nossos corações, por meio do Espírito Santo que ele nos concedeu."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Poderoso, mas não despreza ninguém",
+        "verses": "Jó 36.5-7",
+        "text": "Deus é grande em poder, mas isso não o faz desprezar os pequenos. Ele garante os direitos dos aflitos e não tira os olhos do justo. O poder de Deus está a serviço do seu amor e da sua justiça. O Altíssimo habita com o humilde e contrito.",
+        "refs": [
+          {
+            "ref": "Isaías 57.15",
+            "text": "Pois assim diz o Alto e Sublime, que vive para sempre, e cujo nome é santo: \"Habito num lugar alto e santo, mas habito também com o contrito e humilde de espírito, para dar novo ânimo ao espírito do humilde e novo alento ao coração do contrito."
+          },
+          {
+            "ref": "Salmos 113.5-8",
+            "text": "Quem é como o Senhor, o nosso Deus, que reina em seu trono nas alturas, mas se inclina para contemplar o que acontece nos céus e na terra? Ele levanta do pó o necessitado e ergue do lixo o pobre, para fazê-los sentar-se com príncipes, com os príncipes do seu povo."
+          },
+          {
+            "ref": "Salmos 34.15",
+            "text": "Os olhos do Senhor voltam-se para os justos e os seus ouvidos estão atentos ao seu grito de socorro;"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Um Deus que ultrapassa o nosso entendimento",
+        "verses": "Jó 36.22-33",
+        "text": "Eliú exalta Deus como mestre sem igual, eterno e grande demais para a nossa compreensão. Ele forma as gotas de chuva, espalha as nuvens e governa os relâmpagos. A grandeza de Deus deve nos levar ao louvor e à humildade, não à queixa.",
+        "refs": [
+          {
+            "ref": "Salmos 145.3",
+            "text": "Grande é o Senhor e digno de ser louvado; sua grandeza não tem limites."
+          },
+          {
+            "ref": "Isaías 40.28",
+            "text": "Será que você não sabe? Nunca ouviu falar? O Senhor é o Deus eterno, o Criador de toda a terra. Ele não se cansa nem fica exausto, sua sabedoria é insondável."
+          },
+          {
+            "ref": "Romanos 11.33",
+            "text": "Ó profundidade da riqueza da sabedoria e do conhecimento de Deus! Quão insondáveis são os seus juízos, e inescrutáveis os seus caminhos!"
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "O perigo de preferir o mal à aflição",
+        "verses": "Jó 36.17-21",
+        "text": "Eliú adverte Jó a não se deixar seduzir nem se voltar para a iniquidade, que ele parece preferir à aflição. Na dor, há a tentação de buscar alívio no pecado ou de endurecer o coração contra Deus. A aflição deve nos aproximar de Deus, não empurrar para o mal.",
+        "refs": [
+          {
+            "ref": "Hebreus 3.12-13",
+            "text": "Cuidado, irmãos, para que nenhum de vocês tenha coração perverso e incrédulo, que se afaste do Deus vivo. Pelo contrário, encorajem-se uns aos outros todos os dias, durante o tempo que se chama \"hoje\", de modo que nenhum de vocês seja endurecido pelo engano do pecado,"
+          },
+          {
+            "ref": "1 Pedro 4.1-2",
+            "text": "Portanto, uma vez que Cristo sofreu corporalmente, armem-se também do mesmo pensamento, pois aquele que sofreu em seu corpo rompeu com o pecado, para que, no tempo que lhe resta, não viva mais para satisfazer os maus desejos humanos, mas sim para fazer a vontade de Deus."
+          },
+          {
+            "ref": "Provérbios 19.3",
+            "text": "É a insensatez do homem que arruína a sua vida, mas o seu coração se ira contra o Senhor."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Em sua aflição ele lhes fala.\" Às vezes o sofrimento é o lugar onde mais claramente ouço a voz de Deus.",
+      "O poder de Deus não o afasta dos pequenos. O mesmo Deus que governa os relâmpagos não tira os olhos do justo que sofre.",
+      "A dor pode me levar a Deus ou para longe dele. A escolha de como reagir é minha."
+    ],
+    "questions": [
+      "Que propósitos para o sofrimento Eliú apresenta em Jó 36.8-15? Em que isso difere dos três amigos?",
+      "Como Jó 36.5 e Isaías 57.15 combinam a grandeza de Deus com a sua proximidade?",
+      "Que tentação Eliú aponta em Jó 36.21? Como ela aparece hoje?"
+    ],
+    "application": "Se você está passando por aflição, pergunte em oração: \"Senhor, o que queres me ensinar por meio disso?\". Anote o que perceber e evite qualquer \"atalho\" pecaminoso para fugir da dor.",
+    "prayer": "Senhor, tu és grande e ultrapassas o meu entendimento. Mesmo assim, não me desprezas. Fala comigo na aflição, abre os meus ouvidos e guarda-me de buscar no pecado o alívio que só tu podes dar. Amém."
+  },
+  {
+    "day": 37,
+    "theme": "A voz de Deus troveja · Majestade que não oprime",
+    "verse": {
+      "text": "A voz de Deus troveja maravilhosamente; ele faz coisas grandiosas, acima do nosso entendimento.",
+      "ref": "Jó 37.5"
+    },
+    "context": "Eliú continua a descrever uma tempestade que parece se formar enquanto ele fala: \"Ouça! Escute o estrondo da sua voz, o trovejar da sua boca\". O trovão, o relâmpago, a neve, a chuva forte, o gelo e as nuvens obedecem às ordens de Deus, que \"faz coisas grandiosas, acima do nosso entendimento\". Ele interrompe o trabalho humano para que todos reconheçam a sua obra. Então se volta para Jó: \"Escute isto, Jó; pare e reflita nas maravilhas de Deus\". Jó sabe como Deus equilibra as nuvens? Pode estender os céus como espelho de bronze? Eliú termina: \"Deus vem em temível majestade\"; ele está fora do nosso alcance, \"mas, em sua justiça e retidão, não oprime ninguém\". A tempestade está pronta: Deus vai falar.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "A criação anuncia a majestade de Deus",
+        "verses": "Jó 37.1-13",
+        "text": "Trovão, relâmpago, neve e chuva não são forças cegas. Eliú as descreve como a voz e as ordens de Deus. A natureza revela o poder e a glória do Criador a todos os povos. É a revelação geral, que deixa a humanidade sem desculpa.",
+        "refs": [
+          {
+            "ref": "Salmos 29.3-9",
+            "text": "A voz do Senhor ressoa sobre as águas; o Deus da glória troveja, o Senhor troveja sobre as muitas águas. A voz do Senhor é poderosa; a voz do Senhor é majestosa. A voz do Senhor quebra os cedros; o Senhor despedaça os cedros do Líbano. Ele faz o Líbano saltar como bezerro, o Siriom como novilho selvagem. A voz do Senhor corta os céus com raios flamejantes. A voz do Senhor faz tremer o deserto; o Senhor faz tremer o deserto de Cades. A voz do Senhor retorce os carvalhos e despe as florestas. E no seu templo todos clamam: \"Glória! \""
+          },
+          {
+            "ref": "Salmos 147.15-18",
+            "text": "Ele envia sua ordem à terra, e sua palavra corre veloz. Faz cair a neve como lã, e espalha a geada como cinza. Faz cair o gelo como se fosse pedra. Quem pode suportar o seu frio? Ele envia a sua palavra, e o gelo derrete; envia o seu sopro, e as águas tornam a correr."
+          },
+          {
+            "ref": "Romanos 1.20",
+            "text": "Pois desde a criação do mundo os atributos invisíveis de Deus, seu eterno poder e sua natureza divina, têm sido vistos claramente, sendo compreendidos por meio das coisas criadas, de forma que tais homens são indesculpáveis;"
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Parar e refletir nas maravilhas de Deus",
+        "verses": "Jó 37.14-18",
+        "text": "Eliú chama Jó a parar e contemplar. Diante das perguntas sobre as nuvens e os céus, Jó percebe os limites do seu conhecimento. O ser humano foi feito para contemplar a obra de Deus com admiração. A pressa e o ruído nos roubam essa contemplação.",
+        "refs": [
+          {
+            "ref": "Salmos 46.10",
+            "text": "\"Parem de lutar! Saibam que eu sou Deus! Serei exaltado entre as nações, serei exaltado na terra. \""
+          },
+          {
+            "ref": "Salmos 8.3-4",
+            "text": "Quando contemplo os teus céus, obra dos teus dedos, a lua e as estrelas que ali firmaste, pergunto: Que é o homem, para que com ele te importes? E o filho do homem, para que com ele te preocupes?"
+          },
+          {
+            "ref": "Salmos 111.2",
+            "text": "Grandes são as obras do Senhor; nelas meditam todos os que as apreciam."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Majestade temível e justiça que não oprime",
+        "verses": "Jó 37.22-24",
+        "text": "Deus vem em temível majestade e está fora do nosso alcance. Mas a sua grandeza não é tirania: \"em sua justiça e retidão, não oprime ninguém\". Poder infinito e justiça perfeita estão unidos nele. Por isso o temor do Senhor é reverência confiante, não pavor de um tirano.",
+        "refs": [
+          {
+            "ref": "Salmos 89.14",
+            "text": "A retidão e a justiça são os alicerces do teu trono; o amor e a fidelidade vão à tua frente."
+          },
+          {
+            "ref": "Salmos 97.1-2",
+            "text": "O Senhor reina! Exulte a terra e alegrem-se as regiões costeiras distantes. Nuvens escuras e espessas o cercam; retidão e justiça são a base do seu trono."
+          },
+          {
+            "ref": "Hebreus 12.28-29",
+            "text": "Portanto, já que estamos recebendo um Reino inabalável, sejamos agradecidos e, assim, adoremos a Deus de modo aceitável, com reverência e temor, pois o nosso \"Deus é fogo consumidor! \""
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Da revelação geral à voz de Deus",
+        "verses": "Jó 37.1-5; 38.1",
+        "text": "Eliú descreve a tempestade, e logo depois o Senhor fala do meio dela. A criação mostra que Deus existe e é poderoso, mas é a sua palavra direta que revela quem ele é e o que quer de nós. O Salmo 19 passa dos céus que proclamam a glória de Deus para a lei do Senhor que restaura a alma.",
+        "refs": [
+          {
+            "ref": "Salmos 19.1-2,7-8",
+            "text": "Os céus declaram a glória de Deus; o firmamento proclama a obra das suas mãos. Um dia fala disso a outro dia; uma noite o revela a outra noite. A lei do Senhor é perfeita, e revigora a alma. Os testemunhos do Senhor são dignos de confiança, e tornam sábios os inexperientes. Os preceitos do Senhor são justos, e dão alegria ao coração. Os mandamentos do Senhor são límpidos, e trazem luz aos olhos."
+          },
+          {
+            "ref": "Hebreus 1.1-2",
+            "text": "Há muito tempo Deus falou muitas vezes e de várias maneiras aos nossos antepassados por meio dos profetas, mas nestes últimos dias falou-nos por meio do Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem fez o universo."
+          },
+          {
+            "ref": "Romanos 10.17",
+            "text": "Conseqüentemente, a fé vem por ouvir a mensagem, e a mensagem é ouvida mediante a palavra de Cristo."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Cada tempestade é um convite a lembrar que Deus é maior. O trovão é eco da sua voz.",
+      "\"Pare e reflita.\" Talvez o que eu mais precise hoje não seja mais uma resposta, mas um momento de contemplação.",
+      "Deus é temível em majestade, mas não oprime ninguém. Posso temê-lo e confiar nele ao mesmo tempo."
+    ],
+    "questions": [
+      "Que elementos da natureza Eliú atribui a Deus em Jó 37.1-13? Como Salmos 29 descreve a voz do Senhor?",
+      "Que efeito as perguntas de Jó 37.15-18 deveriam ter sobre Jó?",
+      "Como Jó 37.23 equilibra a grandeza de Deus com a sua justiça?"
+    ],
+    "application": "Separe dez minutos nesta semana para observar o céu, a chuva ou outra parte da criação, sem celular. Depois leia Salmos 29 ou 19 e agradeça a Deus pela sua majestade.",
+    "prayer": "Senhor, a tua voz troveja maravilhosamente. Faz-me parar e contemplar as tuas obras. Tu estás fora do meu alcance, mas não oprimes ninguém. Ensina-me a temer-te com confiança. Amém."
+  },
+  {
+    "day": 38,
+    "theme": "Deus responde do meio da tempestade · Onde você estava?",
+    "verse": {
+      "text": "\"Onde você estava quando lancei os alicerces da terra? Responda-me, se é que você sabe tanto.",
+      "ref": "Jó 38.4"
+    },
+    "context": "Finalmente o Senhor fala: \"Então o Senhor respondeu a Jó do meio da tempestade\". O nome usado é o nome da aliança, Senhor (Javé), que não aparecia desde o prólogo. Mas Deus não explica o motivo do sofrimento de Jó nem menciona Satanás. Ele faz perguntas: \"Quem é esse que obscurece o meu conselho com palavras sem conhecimento?\" e \"Onde você estava quando lancei os alicerces da terra?\". Deus conduz Jó por uma viagem pela criação: as fundações do mundo, quando \"as estrelas matutinas juntas cantavam\"; o mar, a quem disse \"Até aqui você pode vir\"; a manhã, as profundezas, as portas da morte, a neve, as estrelas, a chuva. E termina com os animais: \"Quem dá alimento aos corvos?\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O Senhor responde pessoalmente",
+        "verses": "Jó 38.1-3",
+        "text": "Depois de tantos discursos humanos, o próprio Senhor fala, usando o seu nome da aliança. A resposta de Deus é, antes de tudo, a sua presença. Jó pediu uma audiência, e Deus veio. Ele não dá uma explicação, mas se revela. Para quem sofre, encontrar Deus é mais importante do que entender tudo.",
+        "refs": [
+          {
+            "ref": "Êxodo 3.14-15",
+            "text": "Disse Deus a Moisés: \"Eu Sou o que Sou. É isto que você dirá aos israelitas: Eu Sou me enviou a vocês\". Disse também Deus a Moisés: \"Diga aos israelitas: O Senhor, o Deus dos seus antepassados, o Deus de Abraão, o Deus de Isaque, o Deus de Jacó, enviou-me a vocês. Esse é o meu nome para sempre, nome pelo qual serei lembrado de geração em geração."
+          },
+          {
+            "ref": "Salmos 50.3",
+            "text": "Nosso Deus vem! Certamente não ficará calado! À sua frente vai um fogo devorador, e, ao seu redor, uma violenta tempestade."
+          },
+          {
+            "ref": "Tiago 4.8",
+            "text": "Aproximem-se de Deus, e ele se aproximará de vocês! Pecadores, limpem as mãos, e vocês, que têm a mente dividida, purifiquem o coração."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "O Criador que fundou a terra",
+        "verses": "Jó 38.4-11",
+        "text": "Deus descreve a criação como um construtor que mede, firma alicerces e coloca a pedra de esquina, e como quem põe limites ao mar. Só ele estava lá. A criação foi obra dele somente, com sabedoria e poder. Quem não estava presente na fundação do mundo não pode julgar como Deus o governa.",
+        "refs": [
+          {
+            "ref": "Gênesis 1.1-10",
+            "text": "No princípio Deus criou os céus e a terra. Era a terra sem forma e vazia; trevas cobriam a face do abismo, e o Espírito de Deus se movia sobre a face das águas. Disse Deus: \"Haja luz\", e houve luz. Deus viu que a luz era boa, e separou a luz das trevas. Deus chamou à luz dia, e às trevas chamou noite. Passaram-se a tarde e a manhã; esse foi o primeiro dia. Depois disse Deus: \"Haja entre as águas um firmamento que separe águas de águas\". Então Deus fez o firmamento e separou as águas que estavam embaixo do firmamento das que estavam por cima. E assim foi. Ao firmamento Deus chamou céu. Passaram-se a tarde e a manhã; esse foi o segundo dia. E disse Deus: \"Ajuntem-se num só lugar as águas que estão debaixo do céu, e apareça a parte seca\". E assim foi. À parte seca Deus chamou terra, e chamou mares ao conjunto das águas. E Deus viu que ficou bom."
+          },
+          {
+            "ref": "Salmos 104.5-9",
+            "text": "Ele firmou a terra sobre os seus fundamentos para que jamais se abale; com as torrentes do abismo a cobriste, como se fossem uma veste; as águas subiram acima dos montes. Diante das tuas ameaças as águas fugiram, puseram-se em fuga ao som do teu trovão; subiram pelos montes e escorreram pelos vales, para os lugares que tu lhes designaste. Estabeleceste um limite que não podem ultrapassar; jamais tornarão a cobrir a terra."
+          },
+          {
+            "ref": "Isaías 40.12-14",
+            "text": "Quem mediu as águas na concha da mão, ou com o palmo definiu os limites dos céus? Quem jamais calculou o peso da terra, ou pesou os montes na balança e as colinas nos seus pratos? Quem definiu limites para o Espírito do Senhor, ou o instruiu como seu conselheiro? A quem o Senhor consultou que pudesse esclarecê-lo, e que lhe ensinasse a julgar com justiça? Quem lhe ensinou o conhecimento ou lhe aponta o caminho da sabedoria?"
+          }
+        ]
+      },
+      {
+        "topic": "anjos",
+        "title": "Os anjos celebraram a criação",
+        "verses": "Jó 38.7",
+        "text": "Quando Deus lançou os alicerces da terra, \"as estrelas matutinas juntas cantavam e todos os anjos se regozijavam\". Os anjos foram criados antes do mundo material e testemunharam a criação com louvor. Eles continuam a adorar a Deus e a se alegrar com as suas obras, inclusive com a salvação de pecadores.",
+        "refs": [
+          {
+            "ref": "Salmos 148.2-5",
+            "text": "Louvem-no todos os seus anjos, louvem-no todos os seus exércitos celestiais. Louvem-no sol e lua, louvem-no todas as estrelas cintilantes. Louvem-no os mais altos céus e as águas acima do firmamento. Louvem todos eles o nome do Senhor, pois ordenou, e eles foram criados."
+          },
+          {
+            "ref": "Neemias 9.6",
+            "text": "Só tu és o Senhor. Fizeste os céus, e os mais altos céus, e tudo que neles há, a terra e tudo o que nela existe, os mares e tudo o que neles existe. Tu deste vida a todos os seres, e os exércitos dos céus te adoram."
+          },
+          {
+            "ref": "Lucas 15.10",
+            "text": "Eu lhes digo que, da mesma forma, há alegria na presença dos anjos de Deus por um pecador que se arrepende\"."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Os limites do conhecimento humano",
+        "verses": "Jó 38.16-21, 33",
+        "text": "Deus pergunta a Jó se ele já foi às nascentes do mar, viu as portas da morte ou conhece as leis dos céus. As perguntas não humilham por crueldade, mas recolocam Jó no seu lugar de criatura. Reconhecer os limites do nosso saber é o começo da sabedoria e da adoração.",
+        "refs": [
+          {
+            "ref": "Deuteronômio 29.29",
+            "text": "As coisas encobertas pertencem ao Senhor, ao nosso Deus, mas as reveladas pertencem a nós e aos nossos filhos para sempre, para que sigamos todas as palavras desta lei."
+          },
+          {
+            "ref": "Isaías 55.8-9",
+            "text": "\"Pois os meus pensamentos não são os pensamentos de vocês, nem os seus caminhos são os meus caminhos\", declara o Senhor. \"Assim como os céus são mais altos do que a terra, também os meus caminhos são mais altos do que os seus caminhos e os meus pensamentos mais altos do que os seus pensamentos."
+          },
+          {
+            "ref": "1 Coríntios 13.12",
+            "text": "Agora, pois, vemos apenas um reflexo obscuro, como em espelho; mas, então, veremos face a face. Agora conheço em parte; então, conhecerei plenamente, da mesma forma como sou plenamente conhecido."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Jó esperava uma explicação e recebeu uma visita. Deus não respondeu ao \"por quê?\", mas respondeu ao \"onde estás?\".",
+      "\"Onde você estava?\" Essa pergunta não é para me esmagar, mas para me lembrar quem é Deus e quem sou eu.",
+      "O Deus que dá alimento aos filhotes do corvo não se esqueceu de mim."
+    ],
+    "questions": [
+      "Por que é significativo que Deus fale \"do meio da tempestade\" e use o nome Senhor (Jó 38.1)?",
+      "O que Deus quer ensinar a Jó com a pergunta de 38.4? Que efeito ela tem sobre você?",
+      "Como Deuteronômio 29.29 ajuda a lidar com as perguntas que Deus não responde?"
+    ],
+    "application": "Escreva uma pergunta sobre o seu sofrimento ou sobre algo que você não entende. Ao lado, escreva Jó 38.4 e Deuteronômio 29.29. Entregue a pergunta a Deus e peça a graça de confiar no que ele já revelou.",
+    "prayer": "Senhor, tu lançaste os alicerces da terra e eu não estava lá. Obrigado por vires a mim mesmo quando não explicas tudo. Ensina-me a confiar em ti nos limites do meu entendimento. Amém."
+  },
+  {
+    "day": 39,
+    "theme": "O Deus dos animais selvagens · A providência que ninguém vê",
+    "verse": {
+      "text": "\"Quem pôs em liberdade o jumento selvagem? Quem soltou suas cordas?",
+      "ref": "Jó 39.5"
+    },
+    "context": "O Senhor continua a sua visita pela criação, agora pelo reino dos animais selvagens. \"Você sabe quando as cabras monteses dão à luz?\" Deus acompanha partos que nenhum homem vê. Ele deu liberdade ao jumento selvagem, que ri do tumulto da cidade, e força ao boi selvagem, que não aceita servir. Fala da avestruz, que abandona os ovos na areia, porque \"Deus não lhe deu sabedoria\", e mesmo assim corre mais que o cavalo. Descreve o cavalo de guerra, que se lança contra a batalha sem medo. E termina com as aves de rapina: \"É porque você manda, que a águia se eleva?\". A criação é cheia de vida que não existe para o homem, mas para Deus.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "A providência que cuida de tudo",
+        "verses": "Jó 39.1-4",
+        "text": "Deus conhece e acompanha o nascimento das cabras monteses e das corças, em lugares onde nenhum ser humano vai. A sua providência alcança cada criatura. Jesus diz que nem um pardal cai no chão sem o consentimento do Pai. Se Deus cuida assim dos animais, quanto mais dos seus filhos.",
+        "refs": [
+          {
+            "ref": "Salmos 104.27-28",
+            "text": "Todos eles esperam em ti para que lhes dês o alimento no tempo certo; tu lhes dás, e eles o recolhem, abres a tua mão, e saciam-se de coisas boas."
+          },
+          {
+            "ref": "Mateus 6.26",
+            "text": "Observem as aves do céu: não semeiam nem colhem nem armazenam em celeiros; contudo, o Pai celestial as alimenta. Não têm vocês muito mais valor do que elas?"
+          },
+          {
+            "ref": "Mateus 10.29-31",
+            "text": "Não se vendem dois pardais por uma moedinha? Contudo, nenhum deles cai no chão sem o consentimento do Pai de vocês. Até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo; vocês valem mais do que muitos pardais!"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Uma criação que não gira em torno do homem",
+        "verses": "Jó 39.5-12",
+        "text": "O jumento selvagem e o boi selvagem não servem ao homem; vivem livres porque Deus os fez assim. A criação tem valor para Deus independente da sua utilidade para nós. Isso corrige a ideia de que tudo existe só para o nosso conforto e nos ensina humildade.",
+        "refs": [
+          {
+            "ref": "Salmos 104.24-25",
+            "text": "Quantas são as tuas obras, Senhor! Fizeste todas elas com sabedoria! A terra está cheia de seres que criaste. Eis o mar, imenso e vasto. Nele vivem inúmeras criaturas, seres vivos, pequenos e grandes."
+          },
+          {
+            "ref": "Apocalipse 4.11",
+            "text": "\"Tu, Senhor e Deus nosso, és digno de receber a glória, a honra e o poder, porque criaste todas as coisas, e por tua vontade elas existem e foram criadas\"."
+          },
+          {
+            "ref": "Colossenses 1.16",
+            "text": "pois nele foram criadas todas as coisas nos céus e na terra, as visíveis e as invisíveis, sejam tronos ou soberanias, poderes ou autoridades; todas as coisas foram criadas por ele e para ele."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Diferentes dons para diferentes criaturas",
+        "verses": "Jó 39.13-18",
+        "text": "A avestruz não recebeu sabedoria, mas recebeu velocidade. Deus distribui dons como quer. Há coisas que parecem estranhas ou até falhas na criação, mas também estão nas mãos do Criador. Isso vale para nós: Deus dá a cada um os dons que quer, e nenhum tem motivo para se gabar.",
+        "refs": [
+          {
+            "ref": "1 Coríntios 12.11",
+            "text": "Todas essas coisas, porém, são realizadas pelo mesmo e único Espírito, e ele as distribui individualmente, a cada um, conforme quer."
+          },
+          {
+            "ref": "1 Coríntios 4.7",
+            "text": "Pois, quem torna você diferente de qualquer outra pessoa? O que você tem que não tenha recebido? E se o recebeu, por que se orgulha, como se assim não fosse?"
+          },
+          {
+            "ref": "Romanos 12.6",
+            "text": "Temos diferentes dons, de acordo com a graça que nos foi dada. Se alguém tem o dom de profetizar, use-o na proporção da sua fé."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "O poder que pertence a Deus",
+        "verses": "Jó 39.19-30",
+        "text": "O cavalo de guerra e a águia mostram força e grandeza, mas nenhuma delas vem do homem: \"É você que dá força ao cavalo?\". A força das criaturas é dádiva de Deus. A Escritura adverte contra confiar em cavalos e carros em vez de confiar no Senhor.",
+        "refs": [
+          {
+            "ref": "Salmos 20.7",
+            "text": "Alguns confiam em carros e outros em cavalos, mas nós confiamos no nome do Senhor nosso Deus."
+          },
+          {
+            "ref": "Salmos 33.16-18",
+            "text": "Nenhum rei se salva pelo tamanho do seu exército; nenhum guerreiro escapa por sua grande força. O cavalo é vã esperança de vitória; apesar da sua grande força, é incapaz de salvar. Mas o Senhor protege aqueles que o temem, e os que firmam a esperança no seu amor,"
+          },
+          {
+            "ref": "Isaías 40.29-31",
+            "text": "Ele fortalece ao cansado e dá grande vigor ao que está sem forças. Até os jovens se cansam e ficam exaustos, e os moços tropeçam e caem; mas aqueles que esperam no Senhor renovam as suas forças. Voam bem alto como águias; correm e não ficam exaustos, andam e não se cansam."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Deus vê partos que ninguém mais vê. Nada da minha vida escapa da atenção dele, mesmo o que acontece longe dos olhos dos outros.",
+      "Há criaturas que existem só para a alegria de Deus. A criação não gira em torno de mim, e isso é libertador.",
+      "A força do cavalo e o voo da águia vêm de Deus. A minha força também. Em quem estou confiando?"
+    ],
+    "questions": [
+      "O que Jó 39.1-4 ensina sobre o alcance da providência de Deus? Como Mateus 10.29-31 aplica isso a nós?",
+      "Que lição tiramos do jumento e do boi selvagem que não servem ao homem (Jó 39.5-12)?",
+      "Como Salmos 20.7 ajuda a interpretar a descrição do cavalo de guerra em Jó 39.19-25?"
+    ],
+    "application": "Observe nesta semana um animal ou planta e agradeça a Deus pelo cuidado que ele tem com essa criatura. Depois leia Mateus 6.26 e entregue a ele uma preocupação específica.",
+    "prayer": "Pai, tu cuidas das cabras monteses e das águias. Se cuidas deles, cuidas de mim. Tira de mim a ideia de que o mundo gira ao meu redor e ensina-me a confiar no teu cuidado em tudo. Amém."
+  },
+  {
+    "day": 40,
+    "theme": "A mão sobre a boca · Você vai condenar a Deus para se justificar?",
+    "verse": {
+      "text": "\"Sou indigno; como posso responder-te? Ponho a mão sobre a minha boca.",
+      "ref": "Jó 40.4"
+    },
+    "context": "O Senhor faz uma pausa e desafia Jó: \"Aquele que contende com o Todo-poderoso poderá repreendê-lo?\". Jó responde com poucas palavras: \"Sou indigno; como posso responder-te? Ponho a mão sobre a minha boca. Falei uma vez, mas não tenho resposta\". Mas Deus continua do meio da tempestade e vai ao ponto central: \"Você vai pôr em dúvida a minha justiça? Vai condenar-me para justificar-se?\". Deus o convida a tomar o lugar de juiz do mundo, vestir-se de majestade e abater os orgulhosos, se puder. Então apresenta o Beemote, um animal enorme e poderoso, \"que criei quando criei você\". Ele \"ocupa o primeiro lugar entre as obras de Deus\", mas o seu Criador pode chegar a ele com a espada.",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "O silêncio humilde diante de Deus",
+        "verses": "Jó 40.3-5",
+        "text": "Jó, que tinha falado tanto, agora põe a mão sobre a boca. Diante da revelação de Deus, o ser humano percebe a sua pequenez. Esse silêncio não é derrota, mas o começo do arrependimento. Isaías também se viu indigno quando viu o Senhor.",
+        "refs": [
+          {
+            "ref": "Isaías 6.5",
+            "text": "Então gritei: Ai de mim! Estou perdido! Pois sou um homem de lábios impuros e vivo no meio de um povo de lábios impuros; e os meus olhos viram o Rei, o Senhor dos Exércitos! \""
+          },
+          {
+            "ref": "Habacuque 2.20",
+            "text": "Mas o Senhor está em seu santo templo; diante dele fique em silêncio toda a terra\"."
+          },
+          {
+            "ref": "Romanos 3.19",
+            "text": "Sabemos que tudo o que a lei diz, o diz àqueles que estão debaixo dela, para que toda boca se cale e todo o mundo esteja sob o juízo de Deus."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Condenar a Deus para justificar a si mesmo",
+        "verses": "Jó 40.8",
+        "text": "Deus revela o erro de Jó: na tentativa de afirmar a própria inocência, Jó acabou pondo em dúvida a justiça divina. Esse é um perigo sutil para os que sofrem e para todo coração humano: justificar-se diante de Deus. O caminho certo é afirmar a justiça de Deus mesmo quando não o entendemos.",
+        "refs": [
+          {
+            "ref": "Romanos 3.4",
+            "text": "De maneira nenhuma! Seja Deus verdadeiro, e todo homem mentiroso. Como está escrito: \"De modo que são justas as tuas palavras e prevaleces quando julgas\"."
+          },
+          {
+            "ref": "Lucas 18.9-14",
+            "text": "A alguns que confiavam em sua própria justiça e desprezavam os outros, Jesus contou esta parábola: \"Dois homens subiram ao templo para orar; um era fariseu e o outro, publicano. O fariseu, em pé, orava no íntimo: ‘Deus, eu te agradeço porque não sou como os outros homens: ladrões, corruptos, adúlteros; nem mesmo como este publicano. Jejuo duas vezes por semana e dou o dízimo de tudo quanto ganho’. \"Mas o publicano ficou à distância. Ele nem ousava olhar para o céu, mas batendo no peito, dizia: ‘Deus, tem misericórdia de mim, que sou pecador’. \"Eu lhes digo que este homem, e não o outro, foi para casa justificado diante de Deus. Pois quem se exalta será humilhado, e quem se humilha será exaltado\"."
+          },
+          {
+            "ref": "Salmos 51.4",
+            "text": "Contra ti, só contra ti, pequei e fiz o que tu reprovas, de modo que justa é a tua sentença e tens razão em condenar-me."
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Só Deus pode julgar o mundo",
+        "verses": "Jó 40.9-14",
+        "text": "Deus desafia Jó a vestir majestade e abater cada orgulhoso e ímpio. Se Jó conseguisse, então poderia salvar a si mesmo. A ironia mostra que só Deus tem poder e sabedoria para julgar o mundo e vencer o mal. Nós não temos braço como o dele.",
+        "refs": [
+          {
+            "ref": "Isaías 2.11-12",
+            "text": "O olhos do arrogante serão humilhados e o orgulho dos homens será abatido; somente o Senhor será exaltado naquele dia. O Senhor dos Exércitos tem um dia reservado para todos os orgulhosos e altivos, para tudo o que é exaltado para que eles sejam humilhados;"
+          },
+          {
+            "ref": "Tiago 4.12",
+            "text": "Há apenas um Legislador e Juiz, aquele que pode salvar e destruir. Mas quem é você para julgar o seu próximo?"
+          },
+          {
+            "ref": "Apocalipse 20.11-12",
+            "text": "Depois vi um grande trono branco e aquele que nele estava assentado. A terra e o céu fugiram da sua presença, e não se encontrou lugar para eles. Vi também os mortos, grandes e pequenos, de pé diante do trono, e livros foram abertos. Outro livro foi aberto, o livro da vida. Os mortos foram julgados de acordo com o que tinham feito, segundo o que estava registrado nos livros."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Senhor até das criaturas mais fortes",
+        "verses": "Jó 40.15-24",
+        "text": "O Beemote, provavelmente um grande animal como o hipopótamo, é descrito como a obra-prima da força. Mas foi criado por Deus junto com Jó, e o Criador o domina com facilidade. Nada na criação é forte o suficiente para escapar do governo de Deus.",
+        "refs": [
+          {
+            "ref": "Salmos 104.24",
+            "text": "Quantas são as tuas obras, Senhor! Fizeste todas elas com sabedoria! A terra está cheia de seres que criaste."
+          },
+          {
+            "ref": "Gênesis 1.24-25",
+            "text": "E disse Deus: \"Produza a terra seres vivos de acordo com as suas espécies: rebanhos domésticos, animais selvagens e os demais seres vivos da terra, cada um de acordo com a sua espécie\". E assim foi. Deus fez os animais selvagens de acordo com as suas espécies, os rebanhos domésticos de acordo com as suas espécies, e os demais seres vivos da terra de acordo com as suas espécies. E Deus viu que ficou bom."
+          },
+          {
+            "ref": "Daniel 4.35",
+            "text": "Todos os povos da terra são como nada diante dele. Ele age como lhe agrada com os exércitos dos céus e com os habitantes da terra. Ninguém é capaz de resistir à sua mão nem de dizer-lhe: \"O que fizeste? \""
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Há momentos em que a resposta mais sábia é pôr a mão sobre a boca. Diante de Deus, menos palavras e mais adoração.",
+      "\"Vai condenar-me para justificar-se?\" Quantas vezes, para me sentir certo, coloco Deus no banco dos réus?",
+      "O Beemote, o mais forte dos animais, está nas mãos de Deus. Nada que me ameaça está fora do alcance dele."
+    ],
+    "questions": [
+      "Que mudança acontece em Jó entre o capítulo 31 e 40.4-5?",
+      "Por que Jó 40.8 é a pergunta central da resposta de Deus? Como ela se aplica a você?",
+      "Que lição Deus quer ensinar ao apresentar o Beemote (Jó 40.15-24)?"
+    ],
+    "application": "Na próxima vez que você sentir vontade de reclamar de Deus, pare e leia Jó 40.4-5. Troque a queixa por uma oração de submissão e confiança.",
+    "prayer": "Senhor, sou indigno. Ponho a mão sobre a minha boca. Perdoa-me por ter posto em dúvida a tua justiça para me justificar. Tu reinas sobre tudo, até sobre o que é mais forte do que eu. Amém."
+  },
+  {
+    "day": 41,
+    "theme": "O Leviatã indomável · Tudo debaixo dos céus pertence a Deus",
+    "verse": {
+      "text": "Quem primeiro me deu alguma coisa, que eu lhe deva pagar? Tudo o que há debaixo dos céus me pertence.",
+      "ref": "Jó 41.11"
+    },
+    "context": "O último discurso de Deus apresenta o Leviatã, uma criatura marinha terrível, descrita com escamas como escudos, fogo saindo da boca e fumaça das narinas. \"Você consegue pescar com anzol o leviatã?\" Ninguém consegue domesticá-lo, fazer acordo com ele ou brincar com ele como com um passarinho. Diante dele, até os poderosos se apavoram. E Deus tira a conclusão: \"Ninguém é suficientemente corajoso para despertá-lo. Quem então será capaz de resistir a mim?\". Então vem a afirmação central: \"Quem primeiro me deu alguma coisa, que eu lhe deva pagar? Tudo o que há debaixo dos céus me pertence\". O Leviatã \"reina soberano sobre todos os orgulhosos\", mas o Criador reina sobre ele.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Deus não deve nada a ninguém",
+        "verses": "Jó 41.11",
+        "text": "Deus declara que ninguém lhe deu algo primeiro para que ele precise pagar, porque tudo debaixo dos céus é dele. Paulo cita esse texto em Romanos 11.35 para mostrar que a salvação é pura graça. Ninguém pode colocar Deus em dívida, nem com sofrimento nem com justiça.",
+        "refs": [
+          {
+            "ref": "Romanos 11.35-36",
+            "text": "\"Quem primeiro lhe deu, para que ele o recompense? \" Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém."
+          },
+          {
+            "ref": "Salmos 24.1",
+            "text": "Do Senhor é a terra e tudo o que nela existe, o mundo e os que nele vivem;"
+          },
+          {
+            "ref": "1 Crônicas 29.11-14",
+            "text": "Teus, ó Senhor, são a grandeza, o poder, a glória, a majestade e o esplendor, pois tudo o que há nos céus e na terra é teu. Teu, ó Senhor, é o reino; tu estás acima de tudo. A riqueza e a honra vêm de ti; tu dominas sobre todas as coisas. Nas tuas mãos estão a força e o poder para exaltar e dar força a todos. Agora, nosso Deus, damos-te graças, e louvamos o teu glorioso nome. \"Mas quem sou eu, e quem é o meu povo para que pudéssemos contribuir tão generosamente como fizemos? Tudo vem de ti, e nós apenas te demos o que vem das tuas mãos."
+          }
+        ]
+      },
+      {
+        "topic": "anjos",
+        "title": "O Leviatã e a vitória sobre o mal",
+        "verses": "Jó 41.1-10",
+        "text": "Em outros textos, o Leviatã aparece como imagem do caos e das forças do mal que Deus vence. Ninguém pode dominá-lo, mas Deus o criou e o controla. A Bíblia promete que o Senhor castigará o Leviatã, a serpente veloz. Satanás, o acusador do prólogo, também está debaixo do governo de Deus e será vencido.",
+        "refs": [
+          {
+            "ref": "Isaías 27.1",
+            "text": "Naquele dia, o Senhor com sua espada severa, longa e forte, castigará o Leviatã, serpente veloz, o Leviatã, serpente tortuosa; matará no mar a serpente aquática."
+          },
+          {
+            "ref": "Salmos 74.13-14",
+            "text": "Tu dividiste o mar pelo teu poder; quebraste as cabeças das serpentes das águas. Esmagaste as cabeças do Leviatã e o deste por comida às criaturas do deserto."
+          },
+          {
+            "ref": "Apocalipse 12.9",
+            "text": "O grande dragão foi lançado fora. Ele é a antiga serpente chamada diabo ou Satanás, que engana o mundo todo. Ele e os seus anjos foram lançado à terra."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Deus abate os orgulhosos",
+        "verses": "Jó 41.34",
+        "text": "O Leviatã olha com desprezo para todos os altivos e reina sobre os orgulhosos. Se nem os orgulhosos dominam essa criatura, como poderiam resistir ao Criador? Toda a resposta de Deus combate o orgulho humano. Deus resiste aos soberbos, mas dá graça aos humildes.",
+        "refs": [
+          {
+            "ref": "Tiago 4.6",
+            "text": "Mas ele nos concede graça maior. Por isso diz a Escritura: \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\"."
+          },
+          {
+            "ref": "Provérbios 16.18",
+            "text": "O orgulho vem antes da destruição; o espírito altivo, antes da queda."
+          },
+          {
+            "ref": "1 Pedro 5.5-6",
+            "text": "Da mesma forma jovens, sujeitem-se aos mais velhos. Sejam todos humildes uns para com os outros, porque \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\". Portanto, humilhem-se debaixo da poderosa mão de Deus, para que ele os exalte no tempo devido."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "O Senhor que acalma o mar",
+        "verses": "Jó 41.1-11",
+        "text": "Para os antigos, o mar e os seus monstros eram símbolos do caos que ninguém controla. Quando Jesus repreendeu o vento e acalmou o mar, os discípulos perguntaram: \"Quem é este?\". Ele fez o que só o Criador de Jó 38—41 pode fazer. O Deus que domina o Leviatã está presente em Cristo.",
+        "refs": [
+          {
+            "ref": "Marcos 4.39-41",
+            "text": "Ele se levantou, repreendeu o vento e disse ao mar: \"Aquiete-se! Acalme-se! \" O vento se aquietou, e fez-se completa bonança. Então perguntou aos seus discípulos: \"Por que vocês estão com tanto medo? Ainda não têm fé? \" Eles estavam apavorados e perguntavam uns aos outros: \"Quem é este que até o vento e o mar lhe obedecem? \""
+          },
+          {
+            "ref": "Salmos 89.8-9",
+            "text": "Ó Senhor, Deus dos Exércitos, quem é semelhante a ti? És poderoso, Senhor, envolto em tua fidelidade. Tu dominas o revolto mar; quando se agigantam as suas ondas, tu as acalmas."
+          },
+          {
+            "ref": "Colossenses 1.15-17",
+            "text": "Ele é a imagem do Deus invisível, o primogênito de toda a criação, pois nele foram criadas todas as coisas nos céus e na terra, as visíveis e as invisíveis, sejam tronos ou soberanias, poderes ou autoridades; todas as coisas foram criadas por ele e para ele. Ele é antes de todas as coisas, e nele tudo subsiste."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Ninguém pode domar o Leviatã, mas ele está nas mãos de Deus. O caos que me assusta não assusta a Deus.",
+      "Deus não me deve nada. Tudo o que recebo dele é graça. Isso cura o coração que se sente credor de Deus.",
+      "O mesmo Senhor que domina o Leviatã acalmou o mar com uma palavra. Ele está no barco comigo."
+    ],
+    "questions": [
+      "O que a descrição do Leviatã ensina sobre os limites do poder humano (Jó 41.1-10)?",
+      "Como Paulo usa Jó 41.11 em Romanos 11.35-36? Que diferença isso faz na forma de ver a graça?",
+      "Que ligação há entre Jó 41, Isaías 27.1 e Marcos 4.39-41?"
+    ],
+    "application": "Liste três coisas que você tem tratado como direito seu diante de Deus. Para cada uma, agradeça a ele como presente da graça, lembrando Jó 41.11.",
+    "prayer": "Senhor, tudo debaixo dos céus te pertence. Ninguém te deu algo primeiro. Obrigado porque tudo o que tenho é graça. Tu dominas o Leviatã e acalmas o mar. Humilha o meu orgulho e acalma o meu coração. Amém."
+  },
+  {
+    "day": 42,
+    "theme": "Agora os meus olhos te viram · A intercessão e a restauração",
+    "verse": {
+      "text": "Meus ouvidos já tinham ouvido a teu respeito, mas agora os meus olhos te viram.",
+      "ref": "Jó 42.5"
+    },
+    "context": "Jó responde ao Senhor pela última vez: \"Sei que podes fazer todas as coisas; nenhum dos teus planos pode ser frustrado\". Ele admite que falou de coisas que não entendia e chega ao ponto mais alto do livro: \"Meus ouvidos já tinham ouvido a teu respeito, mas agora os meus olhos te viram. Por isso menosprezo a mim mesmo e me arrependo no pó e na cinza\". Então Deus se volta para os amigos: \"Estou indignado com você e com os seus dois amigos, pois vocês não falaram o que é certo a meu respeito, como fez meu servo Jó\". Eles devem oferecer sacrifícios, e Jó deve orar por eles. \"Depois que Jó orou por seus amigos, o Senhor o tornou novamente próspero e lhe deu em dobro tudo o que tinha antes.\" Jó vê os seus descendentes até a quarta geração e morre em idade avançada.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Nenhum plano de Deus pode ser frustrado",
+        "verses": "Jó 42.2",
+        "text": "A primeira confissão de Jó é sobre a soberania de Deus: ele pode todas as coisas e nenhum dos seus planos falha. Jó não recebeu a explicação do seu sofrimento, mas recebeu a certeza de que Deus estava no controle o tempo todo. É a mesma confiança de Romanos 8.28.",
+        "refs": [
+          {
+            "ref": "Isaías 46.9-10",
+            "text": "Lembrem-se das coisas passadas, das coisas muito antigas! Eu sou Deus, e não há nenhum outro; eu sou Deus, e não há nenhum como eu. Desde o início faço conhecido o fim, desde tempos remotos, o que ainda virá. Digo: Meu propósito ficará de pé, e farei tudo o que me agrada."
+          },
+          {
+            "ref": "Salmos 33.10-11",
+            "text": "O Senhor desfaz os planos das nações e frustra os propósitos dos povos. Mas os planos do Senhor permanecem para sempre, os propósitos do seu coração, por todas as gerações."
+          },
+          {
+            "ref": "Romanos 8.28",
+            "text": "Sabemos que Deus age em todas as coisas para o bem daqueles que o amam, dos que foram chamados de acordo com o seu propósito."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Ver a Deus leva ao arrependimento",
+        "verses": "Jó 42.5-6",
+        "text": "Jó conhecia Deus \"de ouvir falar\"; agora o viu. O encontro pessoal com Deus não trouxe orgulho, mas arrependimento no pó e na cinza. Esse é o padrão da verdadeira conversão: ver a glória de Deus e ver a si mesmo como realmente é. Os puros de coração verão a Deus.",
+        "refs": [
+          {
+            "ref": "Isaías 6.5-7",
+            "text": "Então gritei: Ai de mim! Estou perdido! Pois sou um homem de lábios impuros e vivo no meio de um povo de lábios impuros; e os meus olhos viram o Rei, o Senhor dos Exércitos! \" Então um dos serafins voou até mim trazendo uma brasa viva, que havia tirado do altar com uma tenaz. Com ela tocou a minha boca e disse: \"Veja, isto tocou os seus lábios; por isso, a sua culpa será removida, e o seu pecado será perdoado\"."
+          },
+          {
+            "ref": "Lucas 5.8",
+            "text": "Quando Simão Pedro viu isso, prostrou-se aos pés de Jesus e disse: \"Afasta-te de mim, Senhor, porque sou um homem pecador! \""
+          },
+          {
+            "ref": "Mateus 5.8",
+            "text": "Bem-aventurados os puros de coração, pois verão a Deus."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "O justo sofredor que intercede",
+        "verses": "Jó 42.7-10",
+        "text": "Os amigos precisam oferecer sacrifícios, e Deus aceita a oração de Jó em favor deles. O justo que sofreu se torna o intercessor dos que o feriram. Isso aponta para Cristo, o Justo que sofreu, orou pelos que o crucificaram e hoje intercede por nós junto ao Pai.",
+        "refs": [
+          {
+            "ref": "Isaías 53.12",
+            "text": "Por isso eu lhe darei uma porção entre os grandes, e ele dividirá os despojos com os fortes, porquanto ele derramou sua vida até à morte, e foi contado entre os transgressores. Pois ele carregou o pecado de muitos, e intercedeu pelos transgressores."
+          },
+          {
+            "ref": "Lucas 23.34",
+            "text": "Jesus disse: \"Pai, perdoa-lhes, pois não sabem o que estão fazendo\". Então eles dividiram as roupas dele, tirando sortes."
+          },
+          {
+            "ref": "Romanos 8.34",
+            "text": "Quem os condenará? Foi Cristo Jesus que morreu; e mais, que ressuscitou e está à direita de Deus, e também intercede por nós."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "O fim que Deus prepara",
+        "verses": "Jó 42.10-17",
+        "text": "O Senhor abençoou o fim da vida de Jó mais do que o início. A restauração dupla não é uma regra de que todo sofrimento termina com riqueza nesta vida, mas uma amostra do fim que Deus prepara para os seus. Tiago usa Jó como exemplo de perseverança e do propósito final do Senhor, que é cheio de compaixão.",
+        "refs": [
+          {
+            "ref": "Tiago 5.11",
+            "text": "Como vocês sabem, nós consideramos felizes aqueles que mostraram perseverança. Vocês ouviram falar sobre a paciência de Jó e viram o fim que o Senhor lhe proporcionou. O Senhor é cheio de compaixão e misericórdia."
+          },
+          {
+            "ref": "Romanos 8.18",
+            "text": "Considero que os nossos sofrimentos atuais não podem ser comparados com a glória que em nós será revelada."
+          },
+          {
+            "ref": "Apocalipse 21.3-5",
+            "text": "Ouvi uma forte voz que vinha do trono e dizia: \"Agora o tabernáculo de Deus está com os homens, com os quais ele viverá. Eles serão os seus povos; o próprio Deus estará com eles e será o seu Deus. Ele enxugará dos seus olhos toda lágrima. Não haverá mais morte, nem tristeza, nem choro, nem dor, pois a antiga ordem já passou\". Aquele que estava assentado no trono disse: \"Estou fazendo novas todas as coisas! \" E acrescentou: \"Escreva isto, pois estas palavras são verdadeiras e dignas de confiança\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Jó nunca soube da conversa entre Deus e Satanás. Ele não recebeu explicação, recebeu Deus. E isso bastou.",
+      "\"Agora os meus olhos te viram.\" O sofrimento levou Jó de um conhecimento de ouvir falar para um encontro pessoal com Deus.",
+      "A restauração de Jó começou quando ele orou pelos amigos que o feriram. Perdão e intercessão abrem caminho para a bênção."
+    ],
+    "questions": [
+      "Que verdades sobre Deus Jó confessa em Jó 42.2-6? O que mudou nele desde o início dos discursos?",
+      "Por que Deus diz que Jó falou o que é certo e os amigos não (Jó 42.7)? O que isso ensina sobre como falar do sofrimento?",
+      "Como Tiago 5.11 resume a lição do livro de Jó? Como a intercessão de Jó aponta para Cristo (Lucas 23.34; Romanos 8.34)?"
+    ],
+    "application": "Pense numa pessoa que o feriu ou o julgou mal num tempo difícil. Ore por ela nesta semana, pelo nome, como Jó orou pelos seus amigos.",
+    "prayer": "Senhor, sei que podes fazer todas as coisas e nenhum dos teus planos pode ser frustrado. Eu ouvia falar de ti; abre os meus olhos para te ver. Ensina-me a orar por quem me feriu, como Cristo orou por mim. E guarda-me até o fim, cheio da tua compaixão. Amém."
   }
 ];
