@@ -1,4 +1,4 @@
-// Filipenses 1-4 — Opção 3: Teológico (dias 1-4 da jornada Filipenses + Colossenses)
+// Filipenses 1-4 e Colossenses 1-4 — Opção 3: Teológico (dias 1-8 da jornada Filipenses + Colossenses)
 // Traz só o que muda em relação ao clássico (data/filipenses-colossenses.js).
 // O texto NVI de verse.ref e de cada refs é preenchido por
 // scripts/embed-teologico-refs.mjs a partir de docs/nvi.json.
@@ -530,5 +530,497 @@ window.FILIPENSES_COLOSSENSES_TEOLOGICO = [
     ],
     "application": "Transforme uma preocupação concreta numa oração segundo 4.6: um pedido específico, acompanhado de pelo menos três motivos de gratidão. Ao terminar, leia 4.7 como promessa.",
     "prayer": "Deus da paz, obrigado porque o meu nome está no livro da vida e porque tu estás perto. Guarda o meu coração e a minha mente em Cristo Jesus, supre as minhas necessidades segundo as tuas riquezas, e a ti seja a glória para todo o sempre. Amém."
+  },
+  {
+    "day": 5,
+    "theme": "A imagem do Deus invisível · Supremo na criação e na reconciliação",
+    "verse": {
+      "text": "Ele é a imagem do Deus invisível, o primogênito de toda a criação,",
+      "ref": "Colossenses 1.15"
+    },
+    "context": "Paulo escreve da prisão à igreja de Colossos, cidade da Ásia Menor que ele não fundou; o evangelho chegou ali por meio de Epafras. A igreja estava sendo ameaçada por um ensino que misturava regras judaicas, práticas ascéticas, culto a anjos e uma \"filosofia\" que prometia uma espiritualidade superior. A resposta de Paulo é mostrar que Cristo basta. Ele agradece pela fé, pelo amor e pela esperança dos colossenses e ora para que \"sejam cheios do pleno conhecimento da vontade de Deus\". Deus \"nos resgatou do domínio das trevas e nos transportou para o Reino do seu Filho amado, em quem temos a redenção, a saber, o perdão dos pecados\". Então vem um hino a Cristo: \"Ele é a imagem do Deus invisível, o primogênito de toda a criação, pois nele foram criadas todas as coisas\". \"Ele é antes de todas as coisas, e nele tudo subsiste.\" Ele é a cabeça da igreja e \"o primogênito dentre os mortos, para que em tudo tenha a supremacia\". \"Pois foi do agrado de Deus que nele habitasse toda a plenitude, e por meio dele reconciliasse consigo todas as coisas.\" Paulo se alegra em sofrer para anunciar o mistério: \"Cristo em vocês, a esperança da glória\".",
+    "doctrines": [
+      {
+        "topic": "cristo",
+        "title": "A imagem do Deus invisível",
+        "verses": "Colossenses 1.15",
+        "text": "Cristo é a revelação perfeita de Deus: quem o vê, vê o Pai. \"Primogênito de toda a criação\" não significa que ele foi o primeiro ser criado, mas que tem a primazia e os direitos de herdeiro sobre toda a criação, como o versículo seguinte explica: tudo foi criado nele. Nenhum ensino que diminua Cristo pode vir de Deus.",
+        "refs": [
+          {
+            "ref": "João 1.18",
+            "text": "Ninguém jamais viu a Deus, mas o Deus Unigênito, que está junto do Pai, o tornou conhecido."
+          },
+          {
+            "ref": "João 14.9",
+            "text": "Jesus respondeu: \"Você não me conhece, Filipe, mesmo depois de eu ter estado com vocês durante tanto tempo? Quem me vê, vê o Pai. Como você pode dizer: ‘Mostra-nos o Pai’?"
+          },
+          {
+            "ref": "Hebreus 1.3",
+            "text": "O Filho é o resplendor da glória de Deus e a expressão exata do seu ser, sustentando todas as coisas por sua palavra poderosa. Depois de ter realizado a purificação dos pecados, ele se assentou à direita da Majestade nas alturas,"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Criador e sustentador de todas as coisas",
+        "verses": "Colossenses 1.16-17",
+        "text": "Todas as coisas, visíveis e invisíveis, inclusive os poderes espirituais que os falsos mestres reverenciavam, foram criadas por Cristo e para Cristo. Ele é antes de tudo e mantém tudo unido. O universo não se sustenta sozinho; ele existe a cada instante pela palavra do Filho.",
+        "refs": [
+          {
+            "ref": "João 1.1-3",
+            "text": "No princípio era aquele que é a Palavra. Ele estava com Deus, e era Deus. Ela estava com Deus no princípio. Todas as coisas foram feitas por intermédio dele; sem ele, nada do que existe teria sido feito."
+          },
+          {
+            "ref": "Hebreus 1.2",
+            "text": "mas nestes últimos dias falou-nos por meio do Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem fez o universo."
+          },
+          {
+            "ref": "Apocalipse 4.11",
+            "text": "\"Tu, Senhor e Deus nosso, és digno de receber a glória, a honra e o poder, porque criaste todas as coisas, e por tua vontade elas existem e foram criadas\"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Resgatados e transportados para o Reino do Filho",
+        "verses": "Colossenses 1.12-14",
+        "text": "A salvação é descrita como uma mudança de reino: Deus nos tirou do domínio das trevas e nos levou para o Reino do seu Filho amado. Nele temos a redenção, o perdão dos pecados. Por isso podemos dar graças ao Pai, que nos tornou aptos para participar da herança dos santos na luz.",
+        "refs": [
+          {
+            "ref": "Atos 26.18",
+            "text": "para abrir-lhes os olhos e convertê-los das trevas para a luz, e do poder de Satanás para Deus, a fim de que recebam o perdão dos pecados e herança entre os que são santificados pela fé em mim’."
+          },
+          {
+            "ref": "1 Pedro 2.9",
+            "text": "Vocês, porém, são geração eleita, sacerdócio real, nação santa, povo exclusivo de Deus, para anunciar as grandezas daquele que os chamou das trevas para a sua maravilhosa luz."
+          },
+          {
+            "ref": "Efésios 1.7",
+            "text": "Nele temos a redenção por meio de seu sangue, o perdão dos pecados, de acordo com as riquezas da graça de Deus,"
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "A plenitude de Deus e a reconciliação pela cruz",
+        "verses": "Colossenses 1.18-22",
+        "text": "Toda a plenitude de Deus habita em Cristo. Por meio dele, Deus reconciliou consigo todas as coisas, fazendo a paz pelo sangue da cruz. Os que eram inimigos agora são reconciliados para serem apresentados santos e inculpáveis. Para isso, Paulo lembra que é preciso permanecer firme na fé e na esperança do evangelho.",
+        "refs": [
+          {
+            "ref": "2 Coríntios 5.18-19",
+            "text": "Tudo isso provém de Deus, que nos reconciliou consigo mesmo por meio de Cristo e nos deu o ministério da reconciliação, ou seja, que Deus em Cristo estava reconciliando consigo o mundo, não lançando em conta os pecados dos homens, e nos confiou a mensagem da reconciliação."
+          },
+          {
+            "ref": "Efésios 2.16",
+            "text": "e reconciliar com Deus os dois em um corpo, por meio da cruz, pela qual ele destruiu a inimizade."
+          },
+          {
+            "ref": "Romanos 5.10",
+            "text": "Se quando éramos inimigos de Deus fomos reconciliados com ele mediante a morte de seu Filho, quanto mais agora, tendo sido reconciliados, seremos salvos por sua vida!"
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Cristo em vocês, a esperança da glória",
+        "verses": "Colossenses 1.24-29",
+        "text": "O mistério oculto durante séculos foi revelado: Cristo habita nos gentios que creem, e essa presença é a garantia da glória futura. Por isso Paulo trabalha e sofre, proclamando Cristo, advertindo e ensinando a todos com sabedoria, para apresentar cada pessoa madura em Cristo. O alvo do ministério é a maturidade em Cristo.",
+        "refs": [
+          {
+            "ref": "Romanos 8.10-11",
+            "text": "Mas se Cristo está em vocês, o corpo está morto por causa do pecado, mas o espírito está vivo por causa da justiça. E, se o Espírito daquele que ressuscitou Jesus dentre os mortos habita em vocês, aquele que ressuscitou a Cristo dentre os mortos também dará vida a seus corpos mortais, por meio do seu Espírito, que habita em vocês."
+          },
+          {
+            "ref": "Efésios 3.6",
+            "text": "a saber, que mediante o evangelho os gentios são co-herdeiros com Israel, membros do mesmo corpo, e co-participantes da promessa em Cristo Jesus."
+          },
+          {
+            "ref": "Gálatas 4.19",
+            "text": "Meus filhos, novamente estou sofrendo dores de parto por sua causa, até que Cristo seja formado em vocês."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Se eu quero saber como Deus é, olho para Jesus. Ele é a imagem do Deus invisível.",
+      "\"Nele tudo subsiste.\" O mesmo Cristo que sustenta as galáxias sustenta o meu dia de hoje.",
+      "Cristo em mim é a esperança da glória. Não carrego só uma promessa, carrego a presença de quem a cumprirá."
+    ],
+    "questions": [
+      "Que afirmações sobre Cristo aparecem em Colossenses 1.15-20? Qual delas mais surpreende você?",
+      "Como esse hino responde a quem queria acrescentar anjos, regras ou filosofias a Cristo?",
+      "O que significa \"Cristo em vocês, a esperança da glória\" (1.27) na sua vida diária?"
+    ],
+    "application": "Leia Colossenses 1.15-20 em voz alta todos os dias desta semana. Escolha uma área em que Cristo não tem tido a supremacia (agenda, dinheiro, lazer, relacionamentos) e entregue-a a ele de forma concreta.",
+    "prayer": "Senhor Jesus, tu és a imagem do Deus invisível, o Criador e sustentador de todas as coisas, a cabeça da igreja e o primogênito dentre os mortos. Obrigado porque me resgataste do domínio das trevas e me reconciliaste pelo sangue da tua cruz. Que em tudo tenhas a supremacia na minha vida. Amém."
+  },
+  {
+    "day": 6,
+    "theme": "Toda a plenitude da divindade em Cristo · Livres de regras humanas",
+    "verse": {
+      "text": "Pois em Cristo habita corporalmente toda a plenitude da divindade, e, por estarem nele, que é o Cabeça de todo poder e autoridade, vocês receberam a plenitude.",
+      "ref": "Colossenses 2.9-10"
+    },
+    "context": "Paulo diz que luta em oração pelos colossenses e pelos de Laodiceia, para que conheçam plenamente \"o mistério de Deus, a saber, Cristo. Nele estão escondidos todos os tesouros da sabedoria e do conhecimento\". Por isso, ninguém deve enganá-los com argumentos persuasivos. \"Portanto, assim como vocês receberam a Cristo Jesus, o Senhor, continuem a viver nele, enraizados e edificados nele.\" Paulo adverte: \"Tenham cuidado para que ninguém os escravize a filosofias vãs e enganosas, que se fundamentam nas tradições humanas [...] e não em Cristo. Pois em Cristo habita corporalmente toda a plenitude da divindade, e, por estarem nele, [...] vocês receberam a plenitude\". Em Cristo receberam a verdadeira circuncisão, do coração, e no batismo foram sepultados e ressuscitados com ele. Deus os vivificou, perdoou todas as transgressões e \"cancelou a escrita de dívida [...] pregando-a na cruz\", triunfando sobre os poderes. Por isso ninguém deve julgá-los por comida, bebida, festas ou sábados: \"Estas coisas são sombras do que haveria de vir; a realidade, porém, encontra-se em Cristo\". Nem devem se deixar desqualificar por quem exalta falsa humildade, culto a anjos e visões. As regras do tipo \"não manuseie, não prove, não toque\" têm aparência de sabedoria, \"mas não têm valor algum para refrear os impulsos da carne\".",
+    "doctrines": [
+      {
+        "topic": "cristo",
+        "title": "Em Cristo habita corporalmente toda a plenitude da divindade",
+        "verses": "Colossenses 2.9",
+        "text": "Esta é uma das afirmações mais fortes da divindade de Cristo em todo o Novo Testamento. Não uma parte de Deus, mas toda a plenitude da divindade habita em Cristo, e \"corporalmente\", na sua humanidade verdadeira. Jesus é plenamente Deus e plenamente homem. Não há nada de Deus que esteja fora dele.",
+        "refs": [
+          {
+            "ref": "João 1.14",
+            "text": "Aquele que é a Palavra tornou-se carne e viveu entre nós. Vimos a sua glória, glória como do Unigênito vindo do Pai, cheio de graça e de verdade."
+          },
+          {
+            "ref": "Colossenses 1.19",
+            "text": "Pois foi do agrado de Deus que nele habitasse toda a plenitude,"
+          },
+          {
+            "ref": "João 10.30",
+            "text": "Eu e o Pai somos um\"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Completos em Cristo",
+        "verses": "Colossenses 2.10-13",
+        "text": "Porque a plenitude de Deus está em Cristo, e nós estamos em Cristo, já recebemos a plenitude. Não precisamos de experiências secretas, rituais extras ou mediadores para completar o que falta. Em Cristo recebemos a circuncisão do coração, a união com ele na morte e na ressurreição, a vida nova e o perdão de todas as transgressões.",
+        "refs": [
+          {
+            "ref": "Efésios 1.3",
+            "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos abençoou com todas as bênçãos espirituais nas regiões celestiais em Cristo."
+          },
+          {
+            "ref": "2 Pedro 1.3",
+            "text": "Seu divino poder nos deu todas as coisas de que necessitamos para a vida e para a piedade, por meio do pleno conhecimento daquele que nos chamou para a sua própria glória e virtude."
+          },
+          {
+            "ref": "Romanos 6.4",
+            "text": "Portanto, fomos sepultados com ele na morte por meio do batismo, a fim de que, assim como Cristo foi ressuscitado dos mortos mediante a glória do Pai, também nós vivamos uma vida nova."
+          }
+        ]
+      },
+      {
+        "topic": "anjos",
+        "title": "Os poderes desarmados na cruz",
+        "verses": "Colossenses 2.14-15",
+        "text": "Na cruz, Deus cancelou a nossa dívida, pregando-a no madeiro, e despojou os poderes e autoridades espirituais, expondo-os publicamente como um general que desfila os inimigos vencidos. Os colossenses não precisavam temer nem cultuar poderes espirituais: eles foram derrotados por Cristo. O culto a anjos é idolatria e desvio da cabeça.",
+        "refs": [
+          {
+            "ref": "Hebreus 2.14-15",
+            "text": "Portanto, visto que os filhos são pessoas de carne e sangue, ele também participou dessa condição humana, para que, por sua morte, derrotasse aquele que tem o poder da morte, isto é, o diabo, e libertasse aqueles que durante toda a vida estiveram escravizados pelo medo da morte."
+          },
+          {
+            "ref": "1 João 3.8",
+            "text": "Aquele que pratica o pecado é do diabo, porque o diabo vem pecando desde o princípio. Para isso o Filho de Deus se manifestou: para destruir as obras do diabo."
+          },
+          {
+            "ref": "Apocalipse 19.10",
+            "text": "Então caí aos seus pés para adorá-lo, mas ele me disse: \"Não faça isso! Sou servo como você e como os seus irmãos que se mantêm fiéis ao testemunho de Jesus. Adore a Deus! O testemunho de Jesus é o espírito de profecia\"."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Sombras e realidade",
+        "verses": "Colossenses 2.16-17",
+        "text": "As leis sobre alimentos, festas, luas novas e sábados eram sombras que apontavam para Cristo. Agora que a realidade chegou, ninguém deve julgar os cristãos por essas coisas. O Antigo Testamento não é descartado; ele é lido à luz do seu cumprimento em Cristo, que é a substância das sombras.",
+        "refs": [
+          {
+            "ref": "Hebreus 10.1",
+            "text": "A Lei traz apenas uma sombra dos benefícios que hão de vir, e não a realidade dos mesmos. Por isso ela nunca consegue, mediante os mesmos sacrifícios repetidos ano após ano, aperfeiçoar os que se aproximam para adorar."
+          },
+          {
+            "ref": "Hebreus 8.5",
+            "text": "Eles servem num santuário que é cópia e sombra daquele que está nos céus, já que Moisés foi avisado quando estava para construir o tabernáculo: \"Tenha o cuidado de fazer tudo segundo o modelo que lhe foi mostrado no monte\"."
+          },
+          {
+            "ref": "Romanos 14.5-6",
+            "text": "Há quem considere um dia mais sagrado que outro; há quem considere iguais todos os dias. Cada um deve estar plenamente convicto em sua própria mente. Aquele que considera um dia como especial, para o Senhor assim o faz. Aquele que come carne, come para o Senhor, pois dá graças a Deus; e aquele que se abstém, para o Senhor se abstém, e dá graças a Deus."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Regras humanas não vencem a carne",
+        "verses": "Colossenses 2.20-23",
+        "text": "As regras ascéticas parecem sábias e piedosas, com falsa humildade e rigor com o corpo, mas não têm poder para dominar os desejos da carne. O legalismo é uma tentativa humana de santidade sem Cristo, e acaba alimentando o orgulho. A verdadeira transformação vem da união com Cristo, como Paulo mostrará no capítulo 3.",
+        "refs": [
+          {
+            "ref": "Mateus 15.8-9",
+            "text": "‘Este povo me honra com os lábios, mas o seu coração está longe de mim. Em vão me adoram; seus ensinamentos não passam de regras ensinadas por homens’\"."
+          },
+          {
+            "ref": "1 Timóteo 4.1-5",
+            "text": "O Espírito diz claramente que nos últimos tempos alguns abandonarão a fé e seguirão espíritos enganadores e doutrinas de demônios. Tais ensinamentos vêm de homens hipócritas e mentirosos, que têm a consciência cauterizada e proíbem o casamento e o consumo de alimentos que Deus criou para serem recebidos com ação de graças pelos que crêem e conhecem a verdade. Pois tudo o que Deus criou é bom, e nada deve ser rejeitado, se for recebido com ação de graças, pois é santificado pela palavra de Deus e pela oração."
+          },
+          {
+            "ref": "Gálatas 5.16",
+            "text": "Por isso digo: vivam pelo Espírito, e de modo nenhum satisfarão os desejos da carne."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Em Cristo habita toda a plenitude de Deus, e eu estou nele. Não estou incompleto, procurando o que falta.",
+      "A minha dívida foi pregada na cruz. Não há conta pendente entre mim e Deus.",
+      "Regras podem ter aparência de piedade e não mudar nada por dentro. O que muda o coração é Cristo."
+    ],
+    "questions": [
+      "Que perigos Paulo identifica em Colossenses 2.8,16-23? Que formas eles assumem hoje?",
+      "O que significa que \"em Cristo habita corporalmente toda a plenitude da divindade\" e que \"vocês receberam a plenitude\" (2.9-10)?",
+      "Por que as regras humanas não conseguem refrear a carne (2.23)?"
+    ],
+    "application": "Identifique uma regra, prática ou experiência que você tem tratado como necessária para \"completar\" a sua vida com Deus. Leia Colossenses 2.9-10 e agradeça porque, em Cristo, você já recebeu a plenitude.",
+    "prayer": "Senhor Jesus, em ti habita toda a plenitude da divindade, e em ti estou completo. Obrigado porque cancelaste a minha dívida na cruz e triunfaste sobre os poderes. Guarda-me de filosofias vãs e de regras humanas. Quero continuar a viver em ti, enraizado e edificado, transbordando de gratidão. Amém."
+  },
+  {
+    "day": 7,
+    "theme": "Ressuscitados com Cristo, buscar as coisas do alto · Revestir-se do novo homem",
+    "verse": {
+      "text": "Acima de tudo, porém, revistam-se do amor, que é o elo perfeito.",
+      "ref": "Colossenses 3.14"
+    },
+    "context": "Depois de mostrar que regras não transformam, Paulo mostra o que transforma: a união com Cristo. \"Portanto, já que vocês ressuscitaram com Cristo, procurem as coisas que são do alto, onde Cristo está assentado à direita de Deus.\" \"Pois vocês morreram, e agora a sua vida está escondida com Cristo em Deus.\" Quando Cristo, \"que é a sua vida\", for manifestado, eles serão manifestados com ele em glória. Por isso: \"façam morrer tudo o que pertence à natureza terrena de vocês: imoralidade sexual, impureza, paixão, desejos maus e a ganância, que é idolatria\". Também ira, maldade, calúnia, palavras indecentes e mentira, porque já se despiram do velho homem \"e se revestiram do novo, o qual está sendo renovado em conhecimento, à imagem do seu Criador\". Nessa nova vida, \"Cristo é tudo e está em todos\". \"Portanto, como povo escolhido de Deus, santo e amado, revistam-se de profunda compaixão, bondade, humildade, mansidão e paciência.\" Perdoem como o Senhor perdoou. \"Acima de tudo, porém, revistam-se do amor, que é o elo perfeito.\" A paz de Cristo seja o juiz no coração, a palavra de Cristo habite ricamente neles, e tudo seja feito em nome do Senhor Jesus. Paulo aplica isso à casa: mulheres e maridos, filhos e pais, escravos e senhores, todos servindo \"a Cristo, o Senhor\".",
+    "doctrines": [
+      {
+        "topic": "escatologia",
+        "title": "A vida escondida com Cristo em Deus",
+        "verses": "Colossenses 3.1-4",
+        "text": "O cristão já ressuscitou com Cristo, e a sua verdadeira vida está guardada com Cristo em Deus, ainda invisível. Quando Cristo voltar, essa vida será revelada em glória. Por isso o crente orienta o coração e a mente para as coisas do alto, não fugindo da terra, mas vivendo nela a partir do céu.",
+        "refs": [
+          {
+            "ref": "Filipenses 3.20-21",
+            "text": "A nossa cidadania, porém, está nos céus, de onde esperamos ansiosamente um Salvador, o Senhor Jesus Cristo. Pelo poder que o capacita a colocar todas as coisas debaixo do seu domínio, ele transformará os nossos corpos humilhados, para serem semelhantes ao seu corpo glorioso."
+          },
+          {
+            "ref": "1 João 3.2",
+            "text": "Amados, agora somos filhos de Deus, e ainda não se manifestou o que havemos de ser, mas sabemos que, quando ele se manifestar, seremos semelhantes a ele, pois o veremos como ele é."
+          },
+          {
+            "ref": "Mateus 6.19-21",
+            "text": "\"Não acumulem para vocês tesouros na terra, onde a traça e a ferrugem destroem, e onde os ladrões arrombam e furtam. Mas acumulem para vocês tesouros no céu, onde a traça e a ferrugem não destroem, e onde os ladrões não arrombam nem furtam. Pois onde estiver o seu tesouro, aí também estará o seu coração."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Fazer morrer a natureza terrena",
+        "verses": "Colossenses 3.5-9",
+        "text": "A santificação inclui uma ação firme: fazer morrer os pecados da velha vida. Paulo nomeia pecados sexuais, a ganância, que é idolatria, e pecados da língua e do temperamento. Não se negocia com eles; eles devem ser mortos. A motivação não é medo, mas a nova identidade: já nos despimos do velho homem.",
+        "refs": [
+          {
+            "ref": "Romanos 8.13",
+            "text": "Pois se vocês viverem de acordo com a carne, morrerão; mas, se pelo Espírito fizerem morrer os atos do corpo, viverão,"
+          },
+          {
+            "ref": "Gálatas 5.24",
+            "text": "Os que pertencem a Cristo Jesus crucificaram a carne, com as suas paixões e os seus desejos."
+          },
+          {
+            "ref": "Efésios 4.22-25",
+            "text": "Quanto à antiga maneira de viver, vocês foram ensinados a despir-se do velho homem, que se corrompe por desejos enganosos, a serem renovados no modo de pensar e a revestir-se do novo homem, criado para ser semelhante a Deus em justiça e em santidade provenientes da verdade. Portanto, cada um de vocês deve abandonar a mentira e falar a verdade ao seu próximo, pois todos somos membros de um mesmo corpo."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Renovados à imagem do Criador",
+        "verses": "Colossenses 3.10-11",
+        "text": "O novo homem está sendo renovado no conhecimento, à imagem do Criador. A imagem de Deus, deformada pelo pecado, está sendo restaurada em Cristo. E nessa nova humanidade, as divisões étnicas, religiosas, culturais e sociais perdem o poder de separar: Cristo é tudo e está em todos.",
+        "refs": [
+          {
+            "ref": "Gênesis 1.26-27",
+            "text": "Então disse Deus: \"Façamos o homem à nossa imagem, conforme a nossa semelhança. Domine ele sobre os peixes do mar, sobre as aves do céu, sobre os animais grandes de toda a terra e sobre todos os pequenos animais que se movem rente ao chão\". Criou Deus o homem à sua imagem, à imagem de Deus o criou; homem e mulher os criou."
+          },
+          {
+            "ref": "2 Coríntios 3.18",
+            "text": "E todos nós, que com a face descoberta contemplamos a glória do Senhor, segundo a sua imagem estamos sendo transformados com glória cada vez maior, a qual vem do Senhor, que é o Espírito."
+          },
+          {
+            "ref": "Gálatas 3.28",
+            "text": "Não há judeu nem grego, escravo nem livre, homem nem mulher; pois todos são um em Cristo Jesus."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Revestidos de compaixão, perdão e amor",
+        "verses": "Colossenses 3.12-15",
+        "text": "Como povo escolhido, santo e amado, a igreja se veste com as roupas de Cristo: compaixão, bondade, humildade, mansidão, paciência, tolerância e perdão. Sobre tudo isso, o amor, que une todas as virtudes. A paz de Cristo deve ser o árbitro nas decisões e conflitos, porque somos um só corpo.",
+        "refs": [
+          {
+            "ref": "Efésios 4.2-3,32",
+            "text": "Sejam completamente humildes e dóceis, e sejam pacientes, suportando uns aos outros com amor. Façam todo o esforço para conservar a unidade do Espírito pelo vínculo da paz. Sejam bondosos e compassivos uns para com os outros, perdoando-se mutuamente, assim como Deus perdoou vocês em Cristo."
+          },
+          {
+            "ref": "1 Pedro 4.8",
+            "text": "Sobretudo, amem-se sinceramente uns aos outros, porque o amor perdoa muitíssimos pecados."
+          },
+          {
+            "ref": "João 13.34-35",
+            "text": "\"Um novo mandamento lhes dou: Amem-se uns aos outros. Como eu os amei, vocês devem amar-se uns aos outros. Com isso todos saberão que vocês são meus discípulos, se vocês se amarem uns aos outros\"."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "A palavra de Cristo habitando ricamente",
+        "verses": "Colossenses 3.16-17",
+        "text": "A palavra de Cristo deve habitar ricamente na igreja, isto é, estar à vontade, ocupar todo o espaço. Ela se manifesta no ensino mútuo, no aconselhamento sábio e no canto de salmos, hinos e cânticos espirituais com gratidão. E toda a vida, palavras e ações, deve ser feita em nome do Senhor Jesus, com gratidão a Deus.",
+        "refs": [
+          {
+            "ref": "Efésios 5.18-20",
+            "text": "Não se embriaguem com vinho, que leva à libertinagem, mas deixem-se encher pelo Espírito, falando entre si com salmos, hinos e cânticos espirituais, cantando e louvando de coração ao Senhor, dando graças constantemente a Deus Pai por todas as coisas, em nome de nosso Senhor Jesus Cristo."
+          },
+          {
+            "ref": "Salmos 119.11",
+            "text": "Guardei no coração a tua palavra para não pecar contra ti."
+          },
+          {
+            "ref": "1 Coríntios 10.31",
+            "text": "Assim, quer vocês comam, bebam ou façam qualquer outra coisa, façam tudo para a glória de Deus."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A minha vida está escondida com Cristo em Deus. Ninguém pode tirá-la de lá.",
+      "Não basta tirar a roupa velha; preciso me vestir da nova todos os dias. E a peça que une todas as outras é o amor.",
+      "Que a paz de Cristo seja o juiz no meu coração. Quando ela se perde, é sinal de que algo precisa ser revisto."
+    ],
+    "questions": [
+      "O que significa buscar e pensar nas coisas do alto (Colossenses 3.1-2) sem desprezar a vida na terra?",
+      "Que pecados Paulo manda \"fazer morrer\" (3.5-9)? Quais deles ainda resistem em você?",
+      "Que \"roupas\" Paulo manda vestir em 3.12-14? Qual delas você mais precisa nesta semana?"
+    ],
+    "application": "Escolha uma \"peça\" de Colossenses 3.12-14 para vestir cada dia desta semana. Pela manhã, ore pedindo essa virtude; à noite, avalie como foi. E escolha uma música cristã ou salmo para cantar com gratidão, como em 3.16.",
+    "prayer": "Senhor Jesus, ressuscitei contigo; quero buscar as coisas do alto, onde estás. Ajuda-me a fazer morrer o que pertence à velha natureza. Reveste-me de compaixão, bondade, humildade, mansidão, paciência e, acima de tudo, de amor. Que a tua paz governe o meu coração e a tua palavra habite ricamente em mim. Amém."
+  },
+  {
+    "day": 8,
+    "theme": "Dediquem-se à oração · Palavras temperadas com sal e uma rede de colaboradores",
+    "verse": {
+      "text": "Dediquem-se à oração, estejam alertas e sejam agradecidos.",
+      "ref": "Colossenses 4.2"
+    },
+    "context": "Paulo termina as instruções da casa: \"Senhores, deem aos seus escravos o que é justo e direito, sabendo que vocês também têm um Senhor no céu\". Então faz exortações finais. \"Dediquem-se à oração, estejam alertas e sejam agradecidos.\" Pede que orem também por ele, \"para que Deus abra uma porta para a nossa mensagem, a fim de que possamos proclamar o mistério de Cristo, pelo qual estou preso\". Quanto aos de fora da igreja: \"Sejam sábios no procedimento para com os de fora; aproveitem ao máximo todas as oportunidades. O seu falar seja sempre agradável e temperado com sal, para que saibam como responder a cada um\". Depois vem uma lista de pessoas. Tíquico e Onésimo, o escravo fugitivo que agora é \"fiel e amado irmão\", levarão a carta. Aristarco, preso com Paulo; Marcos, primo de Barnabé, agora restaurado ao ministério; Epafras, que \"está sempre batalhando por vocês em oração\"; \"Lucas, o médico amado\", e Demas. Paulo manda saudar Ninfa e a igreja que se reúne em sua casa, e pede que a carta seja lida também em Laodiceia. A Arquipo: \"Cuide em cumprir o ministério que você recebeu no Senhor\". E assina de próprio punho: \"Lembrem-se das minhas algemas. A graça seja com vocês\".",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Perseverar em oração com vigilância e gratidão",
+        "verses": "Colossenses 4.2-4",
+        "text": "A oração não é um acessório da vida cristã, mas uma dedicação contínua. Paulo pede vigilância, atenção ao que acontece e à volta de Cristo, e gratidão. E pede oração pela missão: que Deus abra portas para a Palavra. Até o apóstolo preso dependia das orações da igreja para anunciar o evangelho com clareza.",
+        "refs": [
+          {
+            "ref": "1 Tessalonicenses 5.17-18",
+            "text": "Orem continuamente. Dêem graças em todas as circunstâncias, pois esta é a vontade de Deus para vocês em Cristo Jesus."
+          },
+          {
+            "ref": "Efésios 6.18-20",
+            "text": "Orem no Espírito em todas as ocasiões, com toda oração e súplica; tendo isso em mente, estejam atentos e perseverem na oração por todos os santos. Orem também por mim, para que, quando eu falar, seja-me dada a mensagem a fim de que, destemidamente, torne conhecido o mistério do evangelho, pelo qual sou embaixador preso em correntes. Orem para que, permanecendo nele, eu fale com coragem, como me cumpre fazer."
+          },
+          {
+            "ref": "Lucas 18.1",
+            "text": "Então Jesus contou aos seus discípulos uma parábola, para mostrar-lhes que eles deviam orar sempre e nunca desanimar."
+          }
+        ]
+      },
+      {
+        "topic": "apologetica",
+        "title": "Sabedoria e graça com os de fora",
+        "verses": "Colossenses 4.5-6",
+        "text": "O cristão vive diante dos de fora com sabedoria, aproveitando cada oportunidade. A sua fala deve ser agradável, cheia de graça, e temperada com sal: com sabor, verdade e pureza. O objetivo é saber responder a cada pessoa de forma adequada. O testemunho cristão inclui o conteúdo e o tom.",
+        "refs": [
+          {
+            "ref": "1 Pedro 3.15-16",
+            "text": "Antes, santifiquem Cristo como Senhor no coração. Estejam sempre preparados para responder a qualquer que lhes pedir a razão da esperança que há em vocês. Contudo, façam isso com mansidão e respeito, conservando boa consciência, de forma que os que falam maldosamente contra o bom procedimento de vocês, porque estão em Cristo, fiquem envergonhados de suas calúnias."
+          },
+          {
+            "ref": "Mateus 5.13",
+            "text": "\"Vocês são o sal da terra. Mas se o sal perder o seu sabor, como restaurá-lo? Não servirá para nada, exceto para ser jogado fora e pisado pelos homens."
+          },
+          {
+            "ref": "Provérbios 15.1-2",
+            "text": "A resposta calma desvia a fúria, mas a palavra ríspida desperta a ira. A língua dos sábios torna atraente o conhecimento, mas a boca dos tolos derrama insensatez."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Senhores e servos debaixo do mesmo Senhor",
+        "verses": "Colossenses 3.22-4.1",
+        "text": "Paulo coloca todas as relações de trabalho debaixo do senhorio de Cristo. Os servos trabalham de coração, como para o Senhor; os senhores tratam os servos com justiça e equidade, porque também têm um Senhor no céu. Essas palavras plantaram sementes que, com o tempo, minariam a escravidão, como mostra o caso de Onésimo.",
+        "refs": [
+          {
+            "ref": "Filemom 15-16",
+            "text": "Talvez ele tenha sido separado de você por algum tempo, para que você o tivesse de volta para sempre, não mais como escravo, mas, acima de escravo, como irmão amado. Para mim ele é um irmão muito amado, e ainda mais para você, tanto como pessoa quanto como cristão."
+          },
+          {
+            "ref": "Efésios 6.9",
+            "text": "Vocês, senhores, tratem seus escravos da mesma forma. Não os ameacem, uma vez que vocês sabem que o Senhor deles e de vocês está nos céus, e ele não faz diferença entre as pessoas."
+          },
+          {
+            "ref": "Levítico 25.43",
+            "text": "Não dominem impiedosamente sobre eles, mas temam o seu Deus."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Onésimo e Marcos: a graça que restaura",
+        "verses": "Colossenses 4.9-10",
+        "text": "Onésimo era um escravo fugitivo de Colossos; agora volta como \"fiel e amado irmão\". Marcos tinha abandonado Paulo na primeira viagem; agora é recomendado. A lista de nomes mostra o evangelho transformando histórias reais: o que fugiu é recebido, o que falhou é restaurado. A graça de Deus dá novos começos.",
+        "refs": [
+          {
+            "ref": "Filemom 10-12",
+            "text": "apelo em favor de meu filho Onésimo, que gerei enquanto estava preso. Ele antes lhe era inútil, mas agora é útil, tanto para você quanto para mim. Mando-o de volta a você, como se fosse o meu próprio coração."
+          },
+          {
+            "ref": "2 Timóteo 4.11",
+            "text": "Só Lucas está comigo. Traga Marcos com você, porque ele me é útil para o ministério."
+          },
+          {
+            "ref": "Atos 15.37-39",
+            "text": "Barnabé queria levar João, também chamado Marcos. Mas Paulo não achava prudente levá-lo, pois ele, abandonando-os na Panfília, não permanecera com eles no trabalho. Tiveram um desentendimento tão sério que se separaram. Barnabé, levando consigo Marcos, navegou para Chipre,"
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Uma rede de colaboradores e igrejas nas casas",
+        "verses": "Colossenses 4.7-17",
+        "text": "Paulo não trabalha sozinho: Tíquico, Aristarco, Epafras, Lucas, Ninfa, Arquipo e outros formam uma rede de serviço. Epafras batalha em oração, Ninfa abre a casa para a igreja, Arquipo tem um ministério a cumprir. Cada membro tem um lugar na obra, e a fidelidade de cada um importa.",
+        "refs": [
+          {
+            "ref": "Romanos 16.3-5",
+            "text": "Saúdem Priscila e Áqüila, meus colaboradores em Cristo Jesus. Arriscaram a vida por mim. Sou grato a eles; não apenas eu, mas todas as igrejas dos gentios. Saúdem também a igreja que se reúne na casa deles. Saúdem meu amado irmão Epêneto, que foi o primeiro convertido a Cristo na província da Ásia."
+          },
+          {
+            "ref": "1 Coríntios 12.18-20",
+            "text": "De fato, Deus dispôs cada um dos membros no corpo, segundo a sua vontade. Se todos fossem um só membro, onde estaria o corpo? Assim, há muitos membros, mas um só corpo."
+          },
+          {
+            "ref": "2 Timóteo 4.5",
+            "text": "Você, porém, seja sóbrio em tudo, suporte os sofrimentos, faça a obra de um evangelista, cumpra plenamente o seu ministério."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Dediquem-se à oração.\" A oração não é o que faço quando sobra tempo, mas o lugar de onde nasce todo o resto.",
+      "Palavras temperadas com sal: nem insossas, nem ácidas. Graça e verdade na mesma frase.",
+      "Onésimo, o escravo fugitivo, virou \"fiel e amado irmão\". Ninguém é caso perdido para a graça de Deus."
+    ],
+    "questions": [
+      "Que características da oração aparecem em Colossenses 4.2-4?",
+      "Como deve ser a relação do cristão com \"os de fora\" (4.5-6)? Como está o seu modo de falar?",
+      "O que a lista de nomes de 4.7-17 ensina sobre a vida da igreja e sobre a graça de Deus?"
+    ],
+    "application": "Escolha uma pessoa de fora da igreja com quem você conversa com frequência. Ore por ela todos os dias desta semana, pedindo que Deus abra uma porta, e prepare-se para responder com graça se surgir uma oportunidade de falar de Cristo.",
+    "prayer": "Senhor, quero me dedicar à oração, vigilante e agradecido. Abre portas para a tua Palavra. Dá-me sabedoria com os de fora e palavras cheias de graça e temperadas com sal. Obrigado pelos irmãos que servem comigo e pela tua graça que restaura vidas como a de Onésimo e Marcos. A tua graça seja conosco. Amém."
   }
 ];
