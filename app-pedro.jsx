@@ -4,7 +4,8 @@ const { useState, useEffect, useMemo, useCallback, useRef } = React;
 const STUDY = window.LECTIO_STUDY || {
   storageKey: 'lectio-pedro-v1',
   hasCartaMode: true,
-  days: () => window.LectioMode.resolveDays(window.PEDRO, window.PEDRO_CARTA, window.LectioMode.get()),
+  hasTeologicoMode: true,
+  days: () => window.LectioMode.resolveDays(window.PEDRO, window.PEDRO_CARTA, window.LectioMode.get(), window.PEDRO_TEOLOGICO),
   subtitle: '1 e 2 Pedro · 14 dias · NVI',
   journeyTitle: 'Quatorze dias com Pedro',
   journeySub: 'As cartas do pescador que virou apóstolo — esperança viva em meio ao fogo, identidade de peregrino, sabedoria para viver o resto do tempo. Tradução NVI.',
