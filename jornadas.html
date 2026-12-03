@@ -28,6 +28,11 @@
   <div class="jsearch-topics" id="jsearchTopics" hidden></div>
   <div class="jsearch-results" id="jsearchResults" aria-live="polite" hidden></div>
 </section>
+<div class="jfilter" id="jfilter" role="group" aria-label="Filtrar jornadas por testamento">
+  <button type="button" class="jfilter-btn" data-testament="all" aria-pressed="true">Todos</button>
+  <button type="button" class="jfilter-btn" data-testament="at" aria-pressed="false">Antigo Testamento</button>
+  <button type="button" class="jfilter-btn" data-testament="nt" aria-pressed="false">Novo Testamento</button>
+</div>
 <div class="journeys-grid">
 <a class="journey-choice" href="apocalipse.html"><div class="journey-choice-title">Apocalipse</div><div class="journey-choice-meta">14 dias · NVI</div></a>
 <a class="journey-choice" href="atos.html"><div class="journey-choice-title">Atos dos Apóstolos</div><div class="journey-choice-meta">28 dias · NVI</div></a>
@@ -128,6 +133,57 @@
     });
   };
   window.__lectioRenderProgress();
+})();
+</script>
+<script>
+(() => {
+  // Filtro Antigo / Novo Testamento. Jornadas mistas (Provérbios + Tiago)
+  // aparecem nos dois. O card "Bíblia toda" fica sempre visível.
+  const NT = new Set([
+    'apocalipse.html', 'atos.html', '1-corintios.html', '2-corintios.html',
+    'filipenses-colossenses.html', 'galatas-efesios.html', 'hebreus.html',
+    'joao.html', 'pedro.html', 'romanos.html', 'sinoticos.html',
+    'tessalonicenses.html', 'timoteo.html', 'tito-filemom-judas.html'
+  ]);
+  const BOTH = new Set(['index.html']);
+  const KEY = 'lectio-jornadas-testamento';
+  const group = document.getElementById('jfilter');
+  if (!group) return;
+  const cards = [...document.querySelectorAll('.journeys-grid a.journey-choice')];
+  const testamentOf = (href) => BOTH.has(href) ? 'both' : NT.has(href) ? 'nt' : 'at';
+  cards.forEach(card => { card.dataset.testament = testamentOf(card.getAttribute('href')); });
+
+  const counts = {
+    all: cards.length,
+    at: cards.filter(c => c.dataset.testament !== 'nt').length,
+    nt: cards.filter(c => c.dataset.testament !== 'at').length
+  };
+  group.querySelectorAll('.jfilter-btn').forEach(btn => {
+    const count = document.createElement('span');
+    count.className = 'jfilter-count';
+    count.textContent = counts[btn.dataset.testament];
+    btn.appendChild(count);
+  });
+
+  const apply = (value) => {
+    if (!['all', 'at', 'nt'].includes(value)) value = 'all';
+    cards.forEach(card => {
+      const t = card.dataset.testament;
+      card.hidden = !(value === 'all' || t === 'both' || t === value);
+    });
+    group.querySelectorAll('.jfilter-btn').forEach(btn => {
+      btn.setAttribute('aria-pressed', String(btn.dataset.testament === value));
+    });
+    try { localStorage.setItem(KEY, value); } catch {}
+  };
+
+  group.addEventListener('click', (e) => {
+    const btn = e.target.closest('.jfilter-btn');
+    if (btn) apply(btn.dataset.testament);
+  });
+  let saved = 'all';
+  try { saved = localStorage.getItem(KEY) || 'all'; } catch {}
+  apply(saved);
 })();
 </script>
 <script>
