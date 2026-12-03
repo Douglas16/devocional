@@ -1145,7 +1145,7 @@ window.OSEIAS_TEOLOGICO = [
       "text": "Portanto, volte para o seu Deus; pratique a lealdade e a justiça, e confie sempre no seu Deus.",
       "ref": "Oseias 12.6"
     },
-    "context": "\"Efraim alimenta-se de vento.\" Faz tratados com a Assíria e manda azeite para o Egito: uma política de duas caras. Para mostrar ao povo quem ele é, Oseias volta ao patriarca: Jacó, \"No ventre da mãe segurou o calcanhar de seu irmão; como homem lutou com Deus. Ele lutou com o anjo e saiu vencedor; chorou e implorou o seu favor. Em Betel encontrou a Deus\". A história de Jacó é a história do povo: astúcia, luta e, por fim, dependência. Daí o chamado: \"Portanto, volte para o seu Deus; pratique a lealdade e a justiça, e confie sempre no seu Deus\". Mas Efraim é como um comerciante \"que usa balança desonesta\" e diz: \"Como fiquei rico e abastado!... não encontrarão em mim nenhum crime ou pecado\". Deus lembra que é o Senhor \"desde a terra do Egito\", que falava aos profetas, e que \"O Senhor usou um profeta para tirar Israel do Egito\".",
+    "context": "\"Efraim alimenta-se de vento.\" Faz tratados com a Assíria e manda azeite para o Egito: uma política de duas caras. Para mostrar ao povo quem ele é, Oseias volta ao patriarca: Jacó, \"No ventre da mãe segurou o calcanhar de seu irmão; como homem lutou com Deus. Ele lutou com o anjo e saiu vencedor; chorou e implorou o seu favor. Em Betel encontrou a Deus\". A história de Jacó é a história do povo: astúcia, luta e, por fim, dependência. Daí o chamado: \"Portanto, volte para o seu Deus; pratique a lealdade e a justiça, e confie sempre no seu Deus\". Mas Efraim é como um comerciante dos que \"usam balança desonesta\" e diz: \"Como fiquei rico e abastado!... não encontrarão em mim nenhum crime ou pecado\". Deus lembra que é o Senhor \"desde a terra do Egito\", que falava aos profetas, e que \"O Senhor usou um profeta para tirar Israel do Egito\".",
     "doctrines": [
       {
         "topic": "salvacao",
@@ -1314,7 +1314,7 @@ window.OSEIAS_TEOLOGICO = [
         "topic": "condenacao",
         "title": "Contra o seu ajudador",
         "verses": "Oseias 13.9-11",
-        "text": "Israel se destruiu por lutar contra quem o ajudava. Pediu um rei para se salvar, mas o rei não pôde salvar. Deus deu Saul \"na sua ira\" e o tirou. Quem se volta contra Deus se volta contra a própria fonte de socorro. O socorro vem do Senhor, e não dos príncipes.",
+        "text": "Israel se destruiu por lutar contra quem o ajudava. Pediu um rei para se salvar, mas o rei não pôde salvar. Deus diz: \"Dei-lhe um rei na minha ira\" e o tirou. Quem se volta contra Deus se volta contra a própria fonte de socorro. O socorro vem do Senhor, e não dos príncipes.",
         "refs": [
           {
             "ref": "1 Samuel 8.7,19-20",
