@@ -15660,5 +15660,3301 @@ window.SALMOS_TEOLOGICO = [
     ],
     "application": "Escolha três momentos fixos amanhã, por exemplo ao acordar, ao meio-dia e ao deitar, para louvar a Deus por algo da Palavra. Termine o dia orando Salmos 119.176 como confissão e confiança.",
     "prayer": "Senhor, os que amam a tua lei desfrutam paz. Meu coração treme diante da tua palavra e se alegra nela como quem encontra um tesouro. Sete vezes por dia quero te louvar. Mas confesso: andei vagando como ovelha perdida. Bom Pastor, vem em busca do teu servo. Amém."
+  },
+  {
+    "day": 153,
+    "theme": "Salmo 120 · Morando entre os que odeiam a paz",
+    "verse": {
+      "text": "Tenho vivido tempo demais entre os que odeiam a paz. Sou um homem de paz; mas, ainda que eu fale de paz, eles só falam de guerra.",
+      "ref": "Salmos 120.6-7"
+    },
+    "context": "O Salmo 120 abre os \"cânticos de romagem\" (Salmos 120 a 134), cantados pelos peregrinos que subiam a Jerusalém para as festas. A jornada começa longe de casa e em conflito. \"Eu clamo pelo Senhor na minha angústia, e ele me responde.\" O problema são as palavras: \"livra-me dos lábios mentirosos e da língua traiçoeira!\". O salmista se sente estrangeiro: \"Ai de mim que vivo como estrangeiro em Meseque, que habito entre as tendas de Quedar!\". Meseque ficava ao norte e Quedar no deserto ao sul, lugares distantes e hostis. \"Tenho vivido tempo demais entre os que odeiam a paz. Sou um homem de paz; mas, ainda que eu fale de paz, eles só falam de guerra.\" Do desconforto nasce o desejo de partir rumo à casa de Deus.",
+    "doctrines": [
+      {
+        "topic": "escatologia",
+        "title": "Estrangeiro em Meseque",
+        "verses": "Salmos 120.5-6",
+        "text": "O peregrino começa a viagem percebendo que não pertence ao lugar onde vive. O crente é estrangeiro e peregrino neste mundo. O desconforto com o mal ao redor desperta o desejo da pátria celestial.",
+        "refs": [
+          {
+            "ref": "Hebreus 11.13-16",
+            "text": "Todos estes ainda viveram pela fé, e morreram sem receber o que tinha sido prometido; viram-nas de longe e de longe as saudaram, reconhecendo que eram estrangeiros e peregrinos na terra. Os que assim falam mostram que estão buscando uma pátria. Se estivessem pensando naquela de onde saíram, teriam oportunidade de voltar. Em vez disso, esperavam eles uma pátria melhor, isto é, a pátria celestial. Por essa razão Deus não se envergonha de ser chamado o Deus deles, pois preparou-lhes uma cidade."
+          },
+          {
+            "ref": "1 Pedro 2.11",
+            "text": "Amados, insisto em que, como estrangeiros e peregrinos no mundo, vocês se abstenham dos desejos carnais que guerreiam contra a alma."
+          },
+          {
+            "ref": "Filipenses 3.20",
+            "text": "A nossa cidadania, porém, está nos céus, de onde esperamos ansiosamente um Salvador, o Senhor Jesus Cristo."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Lábios mentirosos",
+        "verses": "Salmos 120.2-4",
+        "text": "A mentira e a traição ferem profundamente. A língua enganadora será julgada por Deus com flechas e brasas. Tiago diz que a língua é fogo. Deus odeia lábios mentirosos.",
+        "refs": [
+          {
+            "ref": "Provérbios 6.16-19",
+            "text": "Há seis coisas que o Senhor odeia, sete coisas que ele detesta: olhos altivos, língua mentirosa, mãos que derramam sangue inocente, coração que traça planos perversos, pés que se apressam para fazer o mal, a testemunha falsa que espalha mentiras e aquele que provoca discórdia entre irmãos."
+          },
+          {
+            "ref": "Tiago 3.6",
+            "text": "Assim também, a língua é um fogo; é um mundo de iniqüidade. Colocada entre os membros do nosso corpo, contamina a pessoa por inteiro, incendeia todo o curso de sua vida, sendo ela mesma incendiada pelo inferno."
+          },
+          {
+            "ref": "Efésios 4.25",
+            "text": "Portanto, cada um de vocês deve abandonar a mentira e falar a verdade ao seu próximo, pois todos somos membros de um mesmo corpo."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Um homem de paz",
+        "verses": "Salmos 120.7",
+        "text": "O salmista fala de paz, e os outros respondem com guerra. Jesus, o Príncipe da Paz, foi recebido com hostilidade. Ele nos deixou a sua paz e nos chama a ser pacificadores, mesmo quando outros escolhem a guerra.",
+        "refs": [
+          {
+            "ref": "Isaías 9.6",
+            "text": "Porque um menino nos nasceu, um filho nos foi dado, e o governo está sobre os seus ombros. E ele será chamado Maravilhoso Conselheiro, Deus Poderoso, Pai Eterno, Príncipe da Paz."
+          },
+          {
+            "ref": "Mateus 5.9",
+            "text": "Bem-aventurados os pacificadores, pois serão chamados filhos de Deus."
+          },
+          {
+            "ref": "Romanos 12.18",
+            "text": "Façam todo o possível para viver em paz com todos."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Ele me responde",
+        "verses": "Salmos 120.1",
+        "text": "A peregrinação começa com oração respondida. Deus ouve quem clama na angústia. Antes de qualquer caminhada, o peregrino sabe que não está sozinho: o Deus a quem ele sobe também desce para ouvir.",
+        "refs": [
+          {
+            "ref": "Jonas 2.2",
+            "text": "Ele disse: \"Em meu desespero clamei ao Senhor, e ele me respondeu. Do ventre da morte gritei por socorro, e ouviste o meu clamor."
+          },
+          {
+            "ref": "Salmos 34.4-6",
+            "text": "Busquei o Senhor, e ele me respondeu; livrou-me de todos os meus temores. Os que olham para ele estão radiantes de alegria; seus rostos jamais mostrarão decepção. Este pobre homem clamou, e o Senhor o ouviu; e o libertou de todas as suas tribulações."
+          },
+          {
+            "ref": "Jeremias 33.3",
+            "text": "‘Clame a mim e eu responderei e lhe direi coisas grandiosas e insondáveis que você não conhece’."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A jornada de fé muitas vezes começa com insatisfação. O desconforto pode ser o primeiro passo em direção a Deus.",
+      "\"Tempo demais.\" Há uma saudade santa que diz: este lugar não é a minha casa.",
+      "Ser homem de paz num ambiente de guerra é difícil, mas é o chamado de quem segue Jesus."
+    ],
+    "questions": [
+      "Em que ambiente você se sente \"estrangeiro em Meseque\"?",
+      "Como você tem reagido quando fala de paz e recebe guerra?",
+      "O desconforto com o mundo tem despertado em você saudade de Deus?"
+    ],
+    "application": "Identifique um conflito em que você pode ser pacificador. Dê hoje um passo concreto de paz: uma palavra gentil, um pedido de desculpas ou um silêncio diante da provocação.",
+    "prayer": "Senhor, na minha angústia eu clamo a ti, e tu me respondes. Livra-me dos lábios mentirosos e guarda a minha própria língua. Vivo entre os que odeiam a paz; faz-me um homem de paz, como Jesus. Desperta em mim a saudade da tua casa. Amém."
+  },
+  {
+    "day": 154,
+    "theme": "Salmo 121 · Para os montes levanto os olhos",
+    "verse": {
+      "text": "Levanto os meus olhos para os montes e pergunto: De onde me vem o socorro? O meu socorro vem do Senhor, que fez os céus e a terra.",
+      "ref": "Salmos 121.1-2"
+    },
+    "context": "O Salmo 121 é o cântico do peregrino na estrada. Ele olha para os montes, talvez os montes ao redor de Jerusalém, talvez os altos onde havia altares pagãos e onde se escondiam ladrões. E pergunta: \"De onde me vem o socorro?\". A resposta é clara: \"O meu socorro vem do Senhor, que fez os céus e a terra\". O resto do salmo repete uma palavra: proteger. \"Ele não permitirá que você tropece; o seu protetor se manterá alerta.\" \"O protetor de Israel não dormirá.\" Deus é sombra à direita, protege do sol de dia e da lua de noite. \"O Senhor o protegerá de todo o mal.\" E a promessa final cobre a viagem inteira: \"O Senhor protegerá a sua saída e a sua chegada, desde agora e para sempre\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O Criador é o meu socorro",
+        "verses": "Salmos 121.1-2",
+        "text": "O socorro não vem dos montes nem dos deuses dos altos, mas do Criador dos montes. Quem fez céus e terra tem poder para ajudar. A confiança cristã se apoia na criação: o Deus que fez tudo pode cuidar de tudo.",
+        "refs": [
+          {
+            "ref": "Jeremias 3.23",
+            "text": "De fato, a agitação idólatra nas colinas e o murmúrio nos montes é um engano. No Senhor, no nosso Deus, está a salvação de Israel."
+          },
+          {
+            "ref": "Isaías 40.26-29",
+            "text": "Ergam os olhos e olhem para as alturas. Quem criou tudo isso? Aquele que põe em marcha cada estrela do seu exército celestial, e a todas chama pelo nome. Tão grande é o seu poder e tão imensa a sua força, que nenhuma delas deixa de comparecer! Por que você reclama, ó Jacó, e por que se queixa, ó Israel: \"O Senhor não se interessa pela minha situação; o meu Deus não considera a minha causa\"? Será que você não sabe? Nunca ouviu falar? O Senhor é o Deus eterno, o Criador de toda a terra. Ele não se cansa nem fica exausto, sua sabedoria é insondável. Ele fortalece ao cansado e dá grande vigor ao que está sem forças."
+          },
+          {
+            "ref": "Hebreus 13.6",
+            "text": "Podemos, pois, dizer com confiança: \"O Senhor é o meu ajudador, não temerei. O que me podem fazer os homens? \""
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Não permitirá que você tropece",
+        "verses": "Salmos 121.3,7-8",
+        "text": "Deus guarda o pé do peregrino e a sua vida inteira. A perseverança do crente é garantida pelo Guardião que não falha. Ele é poderoso para impedir que caiamos e para nos apresentar com alegria diante da sua glória.",
+        "refs": [
+          {
+            "ref": "Judas 24-25",
+            "text": "Àquele que é poderoso para impedi-los de cair e para apresentá-los diante da sua glória sem mácula e com grande alegria, ao único Deus, nosso Salvador, sejam glória, majestade, poder e autoridade, mediante Jesus Cristo, nosso Senhor, antes de todos os tempos, agora e para todo o sempre! Amém."
+          },
+          {
+            "ref": "1 Pedro 1.5",
+            "text": "que, mediante a fé, são protegidos pelo poder de Deus até chegar a salvação prestes a ser revelada no último tempo."
+          },
+          {
+            "ref": "João 17.11-12",
+            "text": "Não ficarei mais no mundo, mas eles ainda estão no mundo, e eu vou para ti. Pai santo, protege-os em teu nome, o nome que me deste, para que sejam um, assim como somos um. Enquanto estava com eles, eu os protegi e os guardei pelo nome que me deste. Nenhum deles se perdeu, a não ser aquele que estava destinado à perdição, para que se cumprisse a Escritura."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Ele não dormirá",
+        "verses": "Salmos 121.3-4",
+        "text": "Elias zombou de Baal dizendo que talvez estivesse dormindo. O Deus de Israel nunca dorme. A sua vigilância é constante. Podemos dormir em paz porque ele está acordado.",
+        "refs": [
+          {
+            "ref": "1 Reis 18.27",
+            "text": "Ao meio-dia Elias começou a zombar deles. \"Gritem mais alto! \", dizia, \"já que ele é um deus. Quem sabe está meditando, ou ocupado, ou viajando. Talvez esteja dormindo e precise ser despertado. \""
+          },
+          {
+            "ref": "Salmos 4.8",
+            "text": "Em paz me deito e logo adormeço, pois só tu, Senhor, me fazes viver em segurança."
+          },
+          {
+            "ref": "Salmos 3.5",
+            "text": "Eu me deito e durmo, e torno a acordar, porque é o Senhor que me sustém."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Desde agora e para sempre",
+        "verses": "Salmos 121.8",
+        "text": "A proteção de Deus cobre a saída e a chegada, cada viagem e a viagem inteira da vida. Ela não termina na morte, mas continua \"para sempre\". O peregrino será guardado até chegar em casa.",
+        "refs": [
+          {
+            "ref": "Deuteronômio 28.6",
+            "text": "Vocês serão abençoados em tudo o que fizerem."
+          },
+          {
+            "ref": "João 10.28-29",
+            "text": "Eu lhes dou a vida eterna, e elas jamais perecerão; ninguém as poderá arrancar da minha mão. Meu Pai, que as deu para mim, é maior do que todos; ninguém as pode arrancar da mão de meu Pai."
+          },
+          {
+            "ref": "2 Timóteo 4.18",
+            "text": "O Senhor me livrará de toda obra maligna e me levará a salvo para o seu Reino celestial. A ele seja a glória para todo o sempre. Amém."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O peregrino olha para os montes, mas não para neles. Ele olha além, para quem os fez.",
+      "A palavra \"proteger\" aparece várias vezes. Deus quer que o peregrino saiba que está seguro.",
+      "Sol e lua, dia e noite, saída e chegada: não há momento fora do cuidado de Deus."
+    ],
+    "questions": [
+      "Para quais \"montes\" você tem olhado em busca de socorro?",
+      "Você consegue dormir em paz sabendo que Deus não dorme?",
+      "Que \"saída\" ou \"chegada\" você precisa entregar a Deus hoje?"
+    ],
+    "application": "Antes de sair de casa hoje, ore o versículo 8 em voz alta. Ensine este salmo a uma criança ou a alguém que está começando uma nova fase da vida.",
+    "prayer": "Levanto os meus olhos para os montes, mas o meu socorro vem de ti, Senhor, que fizeste os céus e a terra. Tu não dormes; guardas os meus pés. Protege-me de todo o mal. Guarda a minha saída e a minha chegada, desde agora e para sempre. Amém."
+  },
+  {
+    "day": 155,
+    "theme": "Salmo 122 · Orem pela paz de Jerusalém",
+    "verse": {
+      "text": "Orem pela paz de Jerusalém: \"Vivam em segurança aqueles que te amam! Haja paz dentro dos teus muros e segurança nas tuas cidadelas! \"",
+      "ref": "Salmos 122.6-7"
+    },
+    "context": "O Salmo 122 é a chegada. Os peregrinos estão finalmente em Jerusalém. Davi lembra a alegria do convite: \"Alegrei-me com os que me disseram: Vamos à casa do Senhor!\". Agora \"Nossos pés já se encontram dentro de suas portas\". A cidade é firme e unida, para onde \"sobem as tribos do Senhor, para dar graças\". Lá estão os tribunais de justiça da casa de Davi. Então vem o chamado à intercessão: \"Orem pela paz de Jerusalém: Vivam em segurança aqueles que te amam! Haja paz dentro dos teus muros\". A motivação é o amor pelos outros e por Deus: \"Em favor de meus irmãos e amigos, direi: Paz seja com você!\" e \"Em favor da casa do Senhor, nosso Deus, buscarei o seu bem\".",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Vamos à casa do Senhor",
+        "verses": "Salmos 122.1-4",
+        "text": "A alegria começa com um convite para adorar juntos. O culto é comunitário: as tribos sobem juntas. A igreja é o povo que se convida mutuamente a ir à casa de Deus e não deixa de se reunir.",
+        "refs": [
+          {
+            "ref": "Hebreus 10.24-25",
+            "text": "E consideremo-nos uns aos outros para incentivar-nos ao amor e às boas obras. Não deixemos de reunir-nos como igreja, segundo o costume de alguns, mas encorajemo-nos uns aos outros, ainda mais quando vocês vêem que se aproxima o Dia."
+          },
+          {
+            "ref": "Isaías 2.3",
+            "text": "Virão muitos povos e dirão: \"Venham, subamos ao monte do Senhor, ao templo do Deus de Jacó, para que ele nos ensine os seus caminhos, e assim andemos em suas veredas\". Pois, a lei sairá de Sião, de Jerusalém virá a palavra do Senhor."
+          },
+          {
+            "ref": "Atos 2.46",
+            "text": "Todos os dias, continuavam a reunir-se no pátio do templo. Partiam o pão em suas casas, e juntos participavam das refeições, com alegria e sinceridade de coração,"
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Cidade firmemente estabelecida",
+        "verses": "Salmos 122.3",
+        "text": "A Jerusalém terrena era símbolo de unidade e estabilidade. Ela aponta para a Jerusalém celestial, a cidade que tem fundamentos, onde o povo de Deus habitará para sempre em paz.",
+        "refs": [
+          {
+            "ref": "Hebreus 12.22",
+            "text": "Mas vocês chegaram ao monte Sião, à Jerusalém celestial, à cidade do Deus vivo. Chegaram aos milhares de milhares de anjos em alegre reunião,"
+          },
+          {
+            "ref": "Apocalipse 21.10-14",
+            "text": "Ele me levou no Espírito a um grande e alto monte e mostrou-me a Cidade Santa, Jerusalém, que descia do céu, da parte de Deus. Ela resplandecia com a glória de Deus, e o seu brilho era como o de uma jóia muito preciosa, como jaspe, clara como cristal. Tinha uma grande e alta muralha com doze portas e doze anjos junto às portas. Nas portas estavam escritos os nomes das doze tribos de Israel. Havia três portas ao oriente, três ao norte, três ao sul e três ao ocidente. A muralha da cidade tinha doze fundamentos, e neles estavam os nomes dos doze apóstolos do Cordeiro."
+          },
+          {
+            "ref": "Gálatas 4.26",
+            "text": "Mas a Jerusalém do alto é livre, e essa é a nossa mãe."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "A casa real de Davi",
+        "verses": "Salmos 122.5",
+        "text": "Jerusalém era sede dos tribunais da casa de Davi, onde se fazia justiça. Jesus, o Filho de Davi, é o Rei que julga com justiça. Nele a paz e a justiça de Jerusalém encontram o seu cumprimento.",
+        "refs": [
+          {
+            "ref": "Isaías 9.7",
+            "text": "Ele estenderá o seu domínio, e haverá paz sem fim sobre o trono de Davi e sobre o seu reino, estabelecido e mantido com justiça e retidão, desde agora e para sempre. O zelo do Senhor dos Exércitos fará isso."
+          },
+          {
+            "ref": "Lucas 1.32-33",
+            "text": "Ele será grande e será chamado Filho do Altíssimo. O Senhor Deus lhe dará o trono de seu pai Davi, e ele reinará para sempre sobre o povo de Jacó; seu Reino jamais terá fim\"."
+          },
+          {
+            "ref": "Jeremias 23.5",
+            "text": "\"Dias virão\", declara o Senhor, \"em que levantarei para Davi um Renovo justo, um rei que reinará com sabedoria e fará o que é justo e certo na terra."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Haja paz",
+        "verses": "Salmos 122.6-8",
+        "text": "A palavra \"paz\" ecoa o nome de Jerusalém. A paz que Deus dá é mais que ausência de guerra: é bem-estar completo. Cristo é a nossa paz, que derrubou o muro de separação e nos reconciliou com Deus e uns com os outros.",
+        "refs": [
+          {
+            "ref": "Efésios 2.14-17",
+            "text": "Pois ele é a nossa paz, o qual de ambos fez um e destruiu a barreira, o muro de inimizade, anulando em seu corpo a lei dos mandamentos expressa em ordenanças. O objetivo dele era criar em si mesmo, dos dois, um novo homem, fazendo a paz, e reconciliar com Deus os dois em um corpo, por meio da cruz, pela qual ele destruiu a inimizade. Ele veio e anunciou paz a vocês que estavam longe e paz aos que estavam perto,"
+          },
+          {
+            "ref": "Romanos 5.1",
+            "text": "Tendo sido, pois, justificados pela fé, temos paz com Deus, por nosso Senhor Jesus Cristo,"
+          },
+          {
+            "ref": "João 14.27",
+            "text": "Deixo-lhes a paz; a minha paz lhes dou. Não a dou como o mundo a dá. Não se perturbem os seus corações, nem tenham medo."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A alegria do salmista começou quando alguém o convidou. Um convite pode mudar a vida de alguém.",
+      "Orar pela paz da cidade de Deus é amar o povo de Deus e o lugar da sua presença.",
+      "\"Buscarei o seu bem.\" A oração se transforma em compromisso de ação."
+    ],
+    "questions": [
+      "Você se alegra quando alguém o convida para ir à casa do Senhor?",
+      "Quem você pode convidar para o próximo culto?",
+      "Como você pode orar e buscar o bem da sua igreja e da sua cidade?"
+    ],
+    "application": "Convide alguém hoje para ir com você ao culto. Ore pela paz da sua igreja, pelos irmãos e amigos pelo nome, e também pela paz de Jerusalém e do povo judeu.",
+    "prayer": "Senhor, alegro-me quando me dizem: \"Vamos à casa do Senhor!\". Haja paz dentro dos muros da tua igreja. Em favor dos meus irmãos e amigos, digo: \"Paz seja com vocês!\". Em favor da tua casa, buscarei o seu bem. Obrigado por Cristo, a nossa paz. Amém."
+  },
+  {
+    "day": 156,
+    "theme": "Salmo 123 · Olhos atentos à mão",
+    "verse": {
+      "text": "Assim como os olhos dos servos estão atentos à mão de seu senhor, e como os olhos das servas estão atentos à mão de sua senhora, também os nossos olhos estão atentos ao Senhor, ao nosso Deus, esperando que ele tenha misericórdia de nós.",
+      "ref": "Salmos 123.2"
+    },
+    "context": "O Salmo 123 é um cântico de romagem curto e intenso. O peregrino olha para cima: \"Para ti levanto os meus olhos, a ti, que ocupas o teu trono nos céus\". Então usa uma imagem da vida doméstica antiga: \"Assim como os olhos dos servos estão atentos à mão de seu senhor, e como os olhos das servas estão atentos à mão de sua senhora, também os nossos olhos estão atentos ao Senhor\". Os servos olhavam a mão do senhor para saber o que fazer, para receber provisão ou proteção. O povo espera \"que ele tenha misericórdia de nós\". E o pedido se repete: \"Misericórdia, Senhor! Tem misericórdia de nós! Já estamos cansados de tanto desprezo\", e de \"tanta zombaria dos orgulhosos e do desprezo dos arrogantes\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Que ocupas o teu trono nos céus",
+        "verses": "Salmos 123.1",
+        "text": "O primeiro movimento da oração é olhar para Deus no seu trono. Antes de olhar os problemas, o crente olha para o Rei. Jesus ensinou a orar começando com \"Pai nosso, que estás nos céus\".",
+        "refs": [
+          {
+            "ref": "Mateus 6.9",
+            "text": "Vocês, orem assim: ‘Pai nosso, que estás nos céus! Santificado seja o teu nome."
+          },
+          {
+            "ref": "Isaías 6.1",
+            "text": "No ano em que o rei Uzias morreu, eu vi o Senhor assentado num trono alto e exaltado, e a aba de sua veste enchia o templo."
+          },
+          {
+            "ref": "Hebreus 12.2",
+            "text": "tendo os olhos fitos em Jesus, autor e consumador da nossa fé. Ele, pela alegria que lhe fora proposta, suportou a cruz, desprezando a vergonha, e assentou-se à direita do trono de Deus."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Como os olhos dos servos",
+        "verses": "Salmos 123.2",
+        "text": "O servo depende do senhor e está atento aos seus sinais. Essa é a postura do crente: atenção, dependência e disponibilidade. Maria disse: \"Sou serva do Senhor\". A verdadeira liberdade é servir ao Senhor certo.",
+        "refs": [
+          {
+            "ref": "Lucas 1.38",
+            "text": "Respondeu Maria: \"Sou serva do Senhor; que aconteça comigo conforme a tua palavra\". Então o anjo a deixou."
+          },
+          {
+            "ref": "Romanos 6.22",
+            "text": "Mas agora que vocês foram libertados do pecado e se tornaram escravos de Deus, o fruto que colhem leva à santidade, e o seu fim é a vida eterna."
+          },
+          {
+            "ref": "Lucas 17.10",
+            "text": "Assim também vocês, quando tiverem feito tudo o que lhes for ordenado, devem dizer: ‘Somos servos inúteis; apenas cumprimos o nosso dever’ \"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Misericórdia, Senhor!",
+        "verses": "Salmos 123.3",
+        "text": "O pedido mais simples e mais profundo é por misericórdia. O cego Bartimeu e o publicano no templo fizeram essa oração e foram ouvidos. A misericórdia de Deus é a esperança de quem não tem outra.",
+        "refs": [
+          {
+            "ref": "Marcos 10.47-48",
+            "text": "Quando ouviu que era Jesus de Nazaré, começou a gritar: \"Jesus, Filho de Davi, tem misericórdia de mim! \" Muitos o repreendiam para que ficasse quieto, mas ele gritava ainda mais: \"Filho de Davi, tem misericórdia de mim! \""
+          },
+          {
+            "ref": "Lucas 18.13",
+            "text": "\"Mas o publicano ficou à distância. Ele nem ousava olhar para o céu, mas batendo no peito, dizia: ‘Deus, tem misericórdia de mim, que sou pecador’."
+          },
+          {
+            "ref": "Tito 3.5",
+            "text": "não por causa de atos de justiça por nós praticados, mas devido à sua misericórdia, ele nos salvou pelo lavar regenerador e renovador do Espírito Santo,"
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Cansados de tanto desprezo",
+        "verses": "Salmos 123.3-4",
+        "text": "O povo de Deus muitas vezes é ridicularizado pelos arrogantes. Jesus disse que os seus seriam odiados pelo mundo. O desprezo cansa, mas o crente leva esse cansaço a Deus, não à vingança.",
+        "refs": [
+          {
+            "ref": "João 15.18-20",
+            "text": "\"Se o mundo os odeia, tenham em mente que antes odiou a mim. Se vocês pertencessem ao mundo, ele os amaria como se fossem dele. Todavia, vocês não são do mundo, mas eu os escolhi, tirando-os do mundo; por isso o mundo os odeia. Lembrem-se das palavras que eu lhes disse: nenhum escravo é maior do que o seu senhor. Se me perseguiram, também perseguirão vocês. Se obedeceram à minha palavra, também obedecerão à de vocês."
+          },
+          {
+            "ref": "1 Pedro 4.14",
+            "text": "Se vocês são insultados por causa do nome de Cristo, felizes são vocês, pois o Espírito da glória, o Espírito de Deus, repousa sobre vocês."
+          },
+          {
+            "ref": "Hebreus 11.36",
+            "text": "Outros enfrentaram zombaria e açoites, outros ainda foram acorrentados e colocados na prisão,"
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Os olhos do servo não ficam vagando; fixam-se na mão do senhor. A oração é olhar com atenção para Deus.",
+      "O peregrino não pede vingança, só misericórdia. Às vezes é tudo de que precisamos.",
+      "O desprezo dos arrogantes cansa. Deus conhece esse cansaço."
+    ],
+    "questions": [
+      "Para onde os seus olhos têm se voltado quando você precisa de ajuda?",
+      "Você está atento à \"mão\" de Deus, aos seus sinais e à sua direção?",
+      "Você tem se sentido cansado de desprezo por causa da fé?"
+    ],
+    "application": "Faça hoje uma oração silenciosa de cinco minutos, apenas olhando para Deus, sem pedir nada além de \"Misericórdia, Senhor\". Depois esteja atento a como ele vai responder ao longo do dia.",
+    "prayer": "Para ti levanto os meus olhos, a ti que ocupas o trono nos céus. Como os olhos dos servos estão atentos à mão do seu senhor, assim os meus olhos estão atentos a ti. Misericórdia, Senhor! Tem misericórdia de nós! Estamos cansados de desprezo. Amém."
+  },
+  {
+    "day": 157,
+    "theme": "Salmo 124 · Se não fosse o Senhor",
+    "verse": {
+      "text": "Se o Senhor não estivesse do nosso lado; que Israel o repita: Se o Senhor não estivesse do nosso lado quando os inimigos nos atacaram, O nosso socorro está no nome do Senhor, que fez os céus e a terra.",
+      "ref": "Salmos 124.1-2,8"
+    },
+    "context": "O Salmo 124 é um cântico de gratidão coletiva. Davi convida o povo a repetir com ele: \"Se o Senhor não estivesse do nosso lado; que Israel o repita\". O salmo imagina o que teria acontecido sem Deus: os inimigos \"já nos teriam engolido vivos\"; \"as águas nos teriam arrastado e as torrentes nos teriam afogado\". Mas Deus estava ao lado do seu povo. \"Bendito seja o Senhor, que não nos entregou para sermos dilacerados pelos dentes deles.\" Então vem uma imagem delicada: \"Como um pássaro escapamos da armadilha do caçador; a armadilha foi quebrada, e nós escapamos\". O salmo termina com uma confissão que se tornou parte da liturgia cristã: \"O nosso socorro está no nome do Senhor, que fez os céus e a terra\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Deus do nosso lado",
+        "verses": "Salmos 124.1-2",
+        "text": "A presença de Deus ao lado do seu povo faz toda a diferença. Paulo pergunta: \"Se Deus é por nós, quem será contra nós?\". O Deus que estava com Israel está com a igreja em Cristo.",
+        "refs": [
+          {
+            "ref": "Romanos 8.31",
+            "text": "Que diremos, pois, diante dessas coisas? Se Deus é por nós, quem será contra nós?"
+          },
+          {
+            "ref": "Isaías 41.10",
+            "text": "Por isso não tema, pois estou com você; não tenha medo, pois sou o seu Deus. Eu o fortalecerei e o ajudarei; Eu o segurarei com a minha mão direita vitoriosa."
+          },
+          {
+            "ref": "Mateus 28.20",
+            "text": "ensinando-os a obedecer a tudo o que eu lhes ordenei. E eu estarei sempre com vocês, até o fim dos tempos\"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A armadilha foi quebrada",
+        "verses": "Salmos 124.7",
+        "text": "O povo escapou não porque era forte, mas porque Deus quebrou a armadilha. A salvação é libertação do laço do inimigo. Em Cristo, fomos libertos da armadilha do diabo e da escravidão do pecado.",
+        "refs": [
+          {
+            "ref": "2 Timóteo 2.25-26",
+            "text": "Deve corrigir com mansidão os que se lhe opõem, na esperança de que Deus lhes conceda o arrependimento, levando-os ao conhecimento da verdade, para que assim voltem à sobriedade e escapem da armadilha do diabo, que os aprisionou para fazerem a sua vontade."
+          },
+          {
+            "ref": "Colossenses 2.14-15",
+            "text": "e cancelou a escrita de dívida, que consistia em ordenanças, e que nos era contrária. Ele a removeu, pregando-a na cruz, e, tendo despojado os poderes e as autoridades, fez deles um espetáculo público, triunfando sobre eles na cruz."
+          },
+          {
+            "ref": "Salmos 91.3",
+            "text": "Ele o livrará do laço do caçador e do veneno mortal."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Que Israel o repita",
+        "verses": "Salmos 124.1",
+        "text": "A gratidão é ensinada e repetida em comunidade. Lembrar juntos o que Deus fez fortalece a fé de todos. A igreja precisa contar e recontar os livramentos de Deus em sua história.",
+        "refs": [
+          {
+            "ref": "Salmos 107.2",
+            "text": "Assim o digam os que o Senhor resgatou, os que livrou das mãos do adversário,"
+          },
+          {
+            "ref": "Salmos 145.4",
+            "text": "Uma geração contará à outra a grandiosidade dos teus feitos; eles anunciarão os teus atos poderosos."
+          },
+          {
+            "ref": "Deuteronômio 32.7",
+            "text": "Lembrem-se dos dias do passado; considerem as gerações há muito passadas. Perguntem aos seus pais, e estes lhes contarão, aos seus líderes, e eles lhes explicarão."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Como um pássaro",
+        "verses": "Salmos 124.7",
+        "text": "O pássaro não tem como quebrar a armadilha sozinho. A imagem mostra a fragilidade humana diante do mal. Sem Deus, seríamos engolidos. Reconhecer isso é humildade e gratidão.",
+        "refs": [
+          {
+            "ref": "João 15.5",
+            "text": "\"Eu sou a videira; vocês são os ramos. Se alguém permanecer em mim e eu nele, esse dá muito fruto; pois sem mim vocês não podem fazer coisa alguma."
+          },
+          {
+            "ref": "2 Coríntios 3.5",
+            "text": "Não que possamos reivindicar qualquer coisa com base em nossos próprios méritos, mas a nossa capacidade vem de Deus."
+          },
+          {
+            "ref": "Salmos 103.14",
+            "text": "pois ele sabe do que somos formados; lembra-se de que somos pó."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Se não fosse o Senhor...\" Vale a pena imaginar onde estaríamos sem ele.",
+      "As águas não arrastaram, os dentes não dilaceraram, a armadilha não prendeu. Às vezes os maiores milagres são os desastres que não aconteceram.",
+      "O socorro está no nome do Senhor. Invocar esse nome é a nossa defesa."
+    ],
+    "questions": [
+      "Se o Senhor não estivesse do seu lado, onde você estaria hoje?",
+      "De que \"armadilha\" Deus já o livrou?",
+      "Como a sua família ou igreja pode celebrar juntas os livramentos de Deus?"
+    ],
+    "application": "Complete por escrito a frase \"Se o Senhor não estivesse do meu lado...\" com três situações reais da sua vida. Compartilhe uma delas com alguém e termine dizendo juntos o versículo 8.",
+    "prayer": "Se o Senhor não estivesse do nosso lado, as águas nos teriam arrastado. Bendito sejas, Senhor, que não nos entregaste. Como um pássaro escapamos da armadilha; tu a quebraste. O nosso socorro está no nome do Senhor, que fez os céus e a terra. Amém."
+  },
+  {
+    "day": 158,
+    "theme": "Salmo 125 · Firmes como o monte Sião",
+    "verse": {
+      "text": "Os que confiam no Senhor são como o monte Sião, que não se pode abalar, mas permanece para sempre. Como os montes cercam Jerusalém, assim o Senhor protege o seu povo, desde agora e para sempre.",
+      "ref": "Salmos 125.1-2"
+    },
+    "context": "O Salmo 125 nasce da visão dos peregrinos ao chegar a Jerusalém, cercada de montes. A imagem vira lição: \"Os que confiam no Senhor são como o monte Sião, que não se pode abalar, mas permanece para sempre\". E mais: \"Como os montes cercam Jerusalém, assim o Senhor protege o seu povo, desde agora e para sempre\". O salmo reconhece que há ímpios no poder, mas promete: \"O cetro dos ímpios não prevalecerá sobre a terra dada aos justos\". Se o mal reinasse para sempre, até os justos seriam tentados a praticar a injustiça. Então vem um pedido: \"Senhor, trata com bondade aos que fazem o bem\". E um aviso aos que se desviam \"por caminhos tortuosos\". Termina: \"Haja paz em Israel!\".",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "Não se pode abalar",
+        "verses": "Salmos 125.1",
+        "text": "A firmeza do crente não vem dele, mas daquele em quem confia. Quem está em Cristo está edificado sobre a rocha. Hebreus fala de um reino inabalável que recebemos.",
+        "refs": [
+          {
+            "ref": "Mateus 7.24-25",
+            "text": "\"Portanto, quem ouve estas minhas palavras e as pratica é como um homem prudente que construiu a sua casa sobre a rocha. Caiu a chuva, transbordaram os rios, sopraram os ventos e deram contra aquela casa, e ela não caiu, porque tinha seus alicerces na rocha."
+          },
+          {
+            "ref": "Hebreus 12.28",
+            "text": "Portanto, já que estamos recebendo um Reino inabalável, sejamos agradecidos e, assim, adoremos a Deus de modo aceitável, com reverência e temor,"
+          },
+          {
+            "ref": "Isaías 28.16",
+            "text": "Por isso diz o Soberano Senhor: \"Eis que ponho em Sião uma pedra, uma pedra já experimentada, uma preciosa pedra angular para alicerce seguro; aquele que confia, jamais será abalado."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Como os montes cercam Jerusalém",
+        "verses": "Salmos 125.2",
+        "text": "Deus envolve o seu povo por todos os lados. Ele está à frente, atrás e ao redor. Eliseu viu os montes cheios de cavalos e carros de fogo ao seu redor. A proteção de Deus é completa.",
+        "refs": [
+          {
+            "ref": "2 Reis 6.17",
+            "text": "E Eliseu orou: \"Senhor, abre os olhos dele para que veja\". Então o Senhor abriu os olhos do rapaz, que olhou e viu as colinas cheias de cavalos e carros de fogo ao redor de Eliseu."
+          },
+          {
+            "ref": "Zacarias 2.5",
+            "text": "E eu mesmo serei para ela um muro de fogo ao seu redor’, declara o Senhor, ‘e dentro dela serei a sua glória’."
+          },
+          {
+            "ref": "Salmos 139.5",
+            "text": "Tu me cercas, por trás e pela frente, e pões a tua mão sobre mim."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Para que os justos não pratiquem a injustiça",
+        "verses": "Salmos 125.3",
+        "text": "Deus limita o domínio dos ímpios para que os justos não sejam tentados além do que podem suportar. Ele conhece a fragilidade humana e não permite provação acima das forças. Com a tentação, ele dá a saída.",
+        "refs": [
+          {
+            "ref": "1 Coríntios 10.13",
+            "text": "Não sobreveio a vocês tentação que não fosse comum aos homens. E Deus é fiel; ele não permitirá que vocês sejam tentados além do que podem suportar. Mas, quando forem tentados, ele lhes providenciará um escape, para que o possam suportar."
+          },
+          {
+            "ref": "2 Pedro 2.9",
+            "text": "Vemos, portanto, que o Senhor sabe livrar os piedosos da provação e manter em castigo os ímpios para o dia do juízo,"
+          },
+          {
+            "ref": "Mateus 24.22",
+            "text": "Se aqueles dias não fossem abreviados, ninguém sobreviveria; mas, por causa dos eleitos, aqueles dias serão abreviados."
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Caminhos tortuosos",
+        "verses": "Salmos 125.5",
+        "text": "Quem se desvia por caminhos tortuosos terá o destino dos malfeitores. Não basta começar a peregrinação; é preciso perseverar. A Bíblia adverte contra o desvio e chama a permanecer na fé até o fim.",
+        "refs": [
+          {
+            "ref": "Provérbios 2.13-15",
+            "text": "que abandonam as veredas retas para andar por caminhos de trevas, têm prazer em fazer o mal e exultam com a maldade dos perversos, gente que anda por veredas tortuosas, e no caminho se extraviam."
+          },
+          {
+            "ref": "Hebreus 3.12-14",
+            "text": "Cuidado, irmãos, para que nenhum de vocês tenha coração perverso e incrédulo, que se afaste do Deus vivo. Pelo contrário, encorajem-se uns aos outros todos os dias, durante o tempo que se chama \"hoje\", de modo que nenhum de vocês seja endurecido pelo engano do pecado, pois passamos a ser participantes de Cristo, desde que, de fato, nos apeguemos até o fim à confiança que tivemos no princípio."
+          },
+          {
+            "ref": "Mateus 24.13",
+            "text": "mas aquele que perseverar até o fim será salvo."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Os montes de Jerusalém estavam ali havia séculos. A fidelidade de Deus é ainda mais antiga.",
+      "Deus coloca limite ao mal. Os ímpios não reinarão para sempre.",
+      "\"Haja paz em Israel!\" A paz é o fim do caminho de quem confia no Senhor."
+    ],
+    "questions": [
+      "O que tem tentado abalar você ultimamente?",
+      "Você já percebeu Deus limitando o mal ao seu redor para protegê-lo?",
+      "Há algum \"caminho tortuoso\" que você está tentado a seguir?"
+    ],
+    "application": "Ao olhar hoje para um prédio alto, uma montanha ou algo firme, lembre-se de Salmos 125.1. Se estiver tentado a se desviar, converse com um irmão de confiança e peça oração.",
+    "prayer": "Senhor, os que confiam em ti são como o monte Sião, que não se abala. Como os montes cercam Jerusalém, assim tu me cercas. Limita o poder do mal para que eu não seja tentado além das minhas forças. Guarda-me dos caminhos tortuosos. Haja paz no teu povo. Amém."
+  },
+  {
+    "day": 159,
+    "theme": "Salmo 126 · Semear com lágrimas",
+    "verse": {
+      "text": "Aqueles que semeiam com lágrimas, com cantos de alegria colherão. Aquele que sai chorando enquanto lança a semente, voltará com cantos de alegria, trazendo os seus feixes.",
+      "ref": "Salmos 126.5-6"
+    },
+    "context": "O Salmo 126 lembra a volta do exílio babilônico. \"Quando o Senhor trouxe os cativos de volta a Sião, foi como um sonho.\" A alegria foi tão grande que \"a nossa boca encheu-se de riso\". Até as nações diziam: \"O Senhor fez coisas grandiosas por este povo\". E o povo respondia: \"Sim, coisas grandiosas fez o Senhor por nós, por isso estamos alegres\". Mas a restauração ainda não estava completa. Então vem o pedido: \"Senhor, restaura-nos, assim como enches o leito dos ribeiros no deserto\". Os ribeiros do Neguebe ficavam secos e de repente se enchiam com as chuvas. O salmo termina com uma promessa agrícola: \"Aqueles que semeiam com lágrimas, com cantos de alegria colherão\".",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "Foi como um sonho",
+        "verses": "Salmos 126.1-3",
+        "text": "A restauração de Deus é tão grande que parece irreal. A volta do exílio prefigura a redenção em Cristo, que nos tira da escravidão e nos traz para casa. A salvação é motivo de riso e canto.",
+        "refs": [
+          {
+            "ref": "Isaías 35.10",
+            "text": "e os que o Senhor resgatou voltarão. Entrarão em Sião com cantos de alegria; duradoura alegria coroará suas cabeças. Júbilo e alegria se apoderarão deles, e a tristeza e o suspiro fugirão."
+          },
+          {
+            "ref": "Lucas 15.22-24",
+            "text": "\"Mas o pai disse aos seus servos: ‘Depressa! Tragam a melhor roupa e vistam nele. Coloquem um anel em seu dedo e calçados em seus pés. Tragam o novilho gordo e matem-no. Vamos fazer uma festa e comemorar. Pois este meu filho estava morto e voltou à vida; estava perdido e foi achado’. E começaram a festejar."
+          },
+          {
+            "ref": "Atos 12.9-11",
+            "text": "E, saindo, Pedro o seguiu, não sabendo que era real o que se fazia por meio do anjo; tudo lhe parecia uma visão. Passaram a primeira e a segunda guarda, e chegaram ao portão de ferro que dava para a cidade. Este se abriu por si mesmo para eles, e passaram. Tendo saído, caminharam ao longo de uma rua, e de repente, o anjo o deixou. Então Pedro caiu em si e disse: \"Agora sei, sem nenhuma dúvida, que o Senhor enviou o seu anjo e me libertou das mãos de Herodes e de tudo o que o povo judeu esperava\"."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Os ribeiros no deserto",
+        "verses": "Salmos 126.4",
+        "text": "O povo pede que Deus encha o seco de repente, como as chuvas enchem os leitos do deserto. O Espírito Santo é derramado como água sobre a terra seca. O avivamento é obra de Deus que transforma o deserto.",
+        "refs": [
+          {
+            "ref": "Isaías 44.3",
+            "text": "Pois derramarei água na terra sedenta, e torrentes na terra seca; derramarei meu Espírito sobre sua prole, e minha bênção sobre seus descendentes."
+          },
+          {
+            "ref": "Joel 2.28",
+            "text": "\"E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões."
+          },
+          {
+            "ref": "Isaías 43.19-20",
+            "text": "Vejam, estou fazendo uma coisa nova! Ela já está surgindo! Vocês não o percebem? Até no deserto vou abrir um caminho e riachos no ermo. Os animais do campo me honrarão, os chacais e as corujas, porque fornecerei água no deserto e riachos no ermo, para dar de beber a meu povo, meu escolhido,"
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Semear com lágrimas",
+        "verses": "Salmos 126.5-6",
+        "text": "O trabalho do Reino muitas vezes é feito com lágrimas: oração, evangelismo, serviço sem resultado visível. Mas a promessa é de colheita com alegria. Paulo diz que não devemos nos cansar de fazer o bem, porque colheremos no tempo certo.",
+        "refs": [
+          {
+            "ref": "Gálatas 6.9",
+            "text": "E não nos cansemos de fazer o bem, pois no tempo próprio colheremos, se não desanimarmos."
+          },
+          {
+            "ref": "2 Coríntios 9.6",
+            "text": "Lembrem-se: aquele que semeia pouco, também colherá pouco, e aquele que semeia com fartura, também colherá fartamente."
+          },
+          {
+            "ref": "João 4.36-38",
+            "text": "Aquele que colhe já recebe o seu salário e colhe fruto para a vida eterna, de forma que se alegram juntos o que semeia e o que colhe. Assim é verdadeiro o ditado: ‘Um semeia, e outro colhe’. Eu os enviei para colherem o que vocês não cultivaram. Outros realizaram o trabalho árduo, e vocês vieram a usufruir do trabalho deles\"."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Voltará com cantos de alegria",
+        "verses": "Salmos 126.6",
+        "text": "As lágrimas da semeadura não são o fim. Haverá colheita. Jesus disse que a tristeza dos discípulos se transformaria em alegria. No fim, Deus enxugará toda lágrima e a colheita será completa.",
+        "refs": [
+          {
+            "ref": "João 16.20-22",
+            "text": "Digo-lhes que certamente vocês chorarão e se lamentarão, mas o mundo se alegrará. Vocês se entristecerão, mas a tristeza de vocês se transformará em alegria. A mulher que está dando à luz sente dores, porque chegou a sua hora; mas, quando o bebê nasce, ela esquece a angústia, por causa da alegria de ter nascido no mundo um menino. Assim acontece com vocês: agora é hora de tristeza para vocês, mas eu os verei outra vez, e vocês se alegrarão, e ninguém lhes tirará essa alegria."
+          },
+          {
+            "ref": "Apocalipse 21.4",
+            "text": "Ele enxugará dos seus olhos toda lágrima. Não haverá mais morte, nem tristeza, nem choro, nem dor, pois a antiga ordem já passou\"."
+          },
+          {
+            "ref": "Mateus 13.39-43",
+            "text": "e o inimigo que o semeia é o diabo. A colheita é o fim desta era, e os encarregados da colheita são anjos. \"Assim como o joio é colhido e queimado no fogo, assim também acontecerá no fim desta era. O Filho do homem enviará os seus anjos, e eles tirarão do seu Reino tudo o que faz tropeçar e todos os que praticam o mal. Eles os lançarão na fornalha ardente, onde haverá choro e ranger de dentes. Então os justos brilharão como o sol no Reino do seu Pai. Aquele que tem ouvidos, ouça\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A alegria do passado não impede o pedido do presente. O povo restaurado ainda pede: \"Restaura-nos\".",
+      "Quem semeia chorando não para de semear. As lágrimas não impedem o trabalho.",
+      "A semente cai na terra e parece perdida. Mas é assim que começa a colheita."
+    ],
+    "questions": [
+      "Que \"coisas grandiosas\" o Senhor já fez por você?",
+      "Em que área da sua vida você está semeando com lágrimas?",
+      "Que \"ribeiro seco\" você precisa pedir que Deus encha?"
+    ],
+    "application": "Continue semeando onde você tem chorado: ore de novo por aquele familiar, sirva mais uma vez naquele ministério difícil, fale de novo de Cristo àquela pessoa. Escreva a promessa do versículo 5 e coloque-a onde possa vê-la.",
+    "prayer": "Senhor, fizeste coisas grandiosas por nós, e estamos alegres. Restaura-nos como enches os ribeiros no deserto. Dá-me perseverança para semear com lágrimas, crendo que colherei com cantos de alegria. Derrama o teu Espírito sobre a terra seca. Amém."
+  },
+  {
+    "day": 160,
+    "theme": "Salmo 127 · Se o Senhor não construir",
+    "verse": {
+      "text": "Se não for o Senhor o construtor da casa, será inútil trabalhar na construção. Se não é o Senhor que vigia a cidade, será inútil a sentinela montar guarda. Será inútil levantar cedo e dormir tarde, trabalhando arduamente por alimento. O Senhor concede o sono àqueles a quem ama.",
+      "ref": "Salmos 127.1-2"
+    },
+    "context": "O Salmo 127 é o único cântico de romagem atribuído a Salomão, o construtor do templo. E começa com uma lição de humildade: \"Se não for o Senhor o construtor da casa, será inútil trabalhar na construção. Se não é o Senhor que vigia a cidade, será inútil a sentinela montar guarda\". O esforço humano sem Deus é vão. \"Será inútil levantar cedo e dormir tarde, trabalhando arduamente por alimento. O Senhor concede o sono àqueles a quem ama.\" A segunda parte fala da família: \"Os filhos são herança do Senhor, uma recompensa que ele dá\". Eles são \"Como flechas nas mãos do guerreiro\". A casa, a cidade, o trabalho, o descanso e os filhos: tudo depende de Deus.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O Senhor é o construtor",
+        "verses": "Salmos 127.1",
+        "text": "Deus é o verdadeiro construtor da casa, da família, da cidade e da igreja. Sem ele, todo esforço é inútil. Jesus disse: \"edificarei a minha igreja\". A obra é dele; nós somos cooperadores.",
+        "refs": [
+          {
+            "ref": "Mateus 16.18",
+            "text": "E eu lhe digo que você é Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do Hades não poderão vencê-la."
+          },
+          {
+            "ref": "1 Coríntios 3.6-9",
+            "text": "Eu plantei, Apolo regou, mas Deus é quem fazia crescer; de modo que nem o que planta nem o que rega são alguma coisa, mas unicamente Deus, que efetua o crescimento. O que planta e o que rega têm um só propósito, e cada um será recompensado de acordo com o seu próprio trabalho. Pois nós somos cooperadores de Deus; vocês são lavoura de Deus e edifício de Deus."
+          },
+          {
+            "ref": "Hebreus 3.4",
+            "text": "Pois toda casa é construída por alguém, mas Deus é o edificador de tudo."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "O sono dado aos que ele ama",
+        "verses": "Salmos 127.2",
+        "text": "A ansiedade faz trabalhar sem descanso, como se tudo dependesse de nós. Deus dá descanso aos que confiam nele. O sono é um ato de fé: reconhecer que o mundo continua nas mãos de Deus enquanto dormimos.",
+        "refs": [
+          {
+            "ref": "Mateus 6.25-34",
+            "text": "\"Portanto eu lhes digo: não se preocupem com suas próprias vidas, quanto ao que comer ou beber; nem com seus próprios corpos, quanto ao que vestir. Não é a vida mais importante do que a comida, e o corpo mais importante do que a roupa? Observem as aves do céu: não semeiam nem colhem nem armazenam em celeiros; contudo, o Pai celestial as alimenta. Não têm vocês muito mais valor do que elas? Quem de vocês, por mais que se preocupe, pode acrescentar uma hora que seja à sua vida? \"Por que vocês se preocupam com roupas? Vejam como crescem os lírios do campo. Eles não trabalham nem tecem. Contudo, eu lhes digo que nem Salomão, em todo o seu esplendor, vestiu-se como um deles. Se Deus veste assim a erva do campo, que hoje existe e amanhã é lançada ao fogo, não vestirá muito mais a vocês, homens de pequena fé? Portanto, não se preocupem, dizendo: ‘Que vamos comer? ’ ou ‘que vamos beber? ’ ou ‘que vamos vestir? ’ Pois os pagãos é que correm atrás dessas coisas; mas o Pai celestial sabe que vocês precisam delas. Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas lhes serão acrescentadas. Portanto, não se preocupem com o amanhã, pois o amanhã se preocupará consigo mesmo. Basta a cada dia o seu próprio mal\"."
+          },
+          {
+            "ref": "Marcos 4.26-27",
+            "text": "Ele prosseguiu dizendo: \"O Reino de Deus é semelhante a um homem que lança a semente sobre a terra. Noite e dia, quer ele durma quer se levante, a semente germina e cresce, embora ele não saiba como."
+          },
+          {
+            "ref": "Salmos 4.8",
+            "text": "Em paz me deito e logo adormeço, pois só tu, Senhor, me fazes viver em segurança."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Os filhos são herança",
+        "verses": "Salmos 127.3-5",
+        "text": "Os filhos não são peso nem propriedade, mas herança e presente de Deus. Os pais são chamados a criá-los e \"lançá-los\" como flechas na direção certa. A família é um projeto de Deus para abençoar gerações.",
+        "refs": [
+          {
+            "ref": "Gênesis 33.5",
+            "text": "Então Esaú ergueu o olhar e viu as mulheres e as crianças. E perguntou: \"Quem são estes? \" Jacó respondeu: \"São os filhos que Deus concedeu ao teu servo\"."
+          },
+          {
+            "ref": "Marcos 10.13-16",
+            "text": "Alguns traziam crianças a Jesus para que ele tocasse nelas, mas os discípulos os repreendiam. Quando Jesus viu isso, ficou indignado e lhes disse: \"Deixem vir a mim as crianças, não as impeçam; pois o Reino de Deus pertence aos que são semelhantes a elas. Digo-lhes a verdade: Quem não receber o Reino de Deus como uma criança, nunca entrará nele\". Em seguida, tomou as crianças nos braços, impôs-lhes as mãos e as abençoou."
+          },
+          {
+            "ref": "Efésios 6.4",
+            "text": "Pais, não irritem seus filhos; antes criem-nos segundo a instrução e o conselho do Senhor."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Graça e não esforço",
+        "verses": "Salmos 127.1-2",
+        "text": "O salmo é uma lição sobre a graça: tudo o que realmente importa é presente de Deus. Assim é com a salvação: não vem de obras, mas do dom de Deus. O trabalho humano tem lugar, mas não substitui a dependência.",
+        "refs": [
+          {
+            "ref": "Efésios 2.8-9",
+            "text": "Pois vocês são salvos pela graça, por meio da fé, e isto não vem de vocês, é dom de Deus; não por obras, para que ninguém se glorie."
+          },
+          {
+            "ref": "Filipenses 2.12-13",
+            "text": "Assim, meus amados, como sempre vocês obedeceram, não apenas em minha presença, porém muito mais agora na minha ausência, ponham em ação a salvação de vocês com temor e tremor, pois é Deus quem efetua em vocês tanto o querer quanto o realizar, de acordo com a boa vontade dele."
+          },
+          {
+            "ref": "João 15.5",
+            "text": "\"Eu sou a videira; vocês são os ramos. Se alguém permanecer em mim e eu nele, esse dá muito fruto; pois sem mim vocês não podem fazer coisa alguma."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Salomão construiu o templo, mas sabia que o verdadeiro construtor era Deus.",
+      "Levantar cedo e dormir tarde não é sinal de fé, se for movido pela ansiedade.",
+      "Os filhos são flechas: não ficam para sempre na aljava. São criados para ser lançados."
+    ],
+    "questions": [
+      "Em que área você tem tentado \"construir a casa\" sem Deus?",
+      "Você tem dormido bem ou a ansiedade tem roubado o seu descanso?",
+      "Como você vê os filhos, os seus ou os da sua igreja: como peso ou como herança?"
+    ],
+    "application": "Hoje à noite, antes de dormir, entregue a Deus tudo o que ficou por fazer e ore Salmos 127.2. Se tiver filhos, ore por cada um pelo nome, pedindo direção para \"lançá-los\" bem.",
+    "prayer": "Senhor, se tu não construíres a casa, será inútil o trabalho. Constrói a minha família, a minha vida e a tua igreja. Livra-me da ansiedade que me faz trabalhar sem descanso. Concede-me o sono dos que tu amas. Obrigado pelos filhos, herança tua. Amém."
+  },
+  {
+    "day": 161,
+    "theme": "Salmo 128 · Ao redor da mesa",
+    "verse": {
+      "text": "Como é feliz quem teme ao Senhor, quem anda em seus caminhos! Você comerá do fruto do seu trabalho, e será feliz e próspero. Sua mulher será como videira frutífera em sua casa; seus filhos serão como brotos de oliveira ao redor da sua mesa.",
+      "ref": "Salmos 128.1-3"
+    },
+    "context": "O Salmo 128 completa o 127 com uma cena familiar. Começa com uma bem-aventurança: \"Como é feliz quem teme ao Senhor, quem anda em seus caminhos!\". A bênção aparece no cotidiano: \"Você comerá do fruto do seu trabalho, e será feliz e próspero\". Depois a imagem da casa: \"Sua mulher será como videira frutífera em sua casa; seus filhos serão como brotos de oliveira ao redor da sua mesa\". A videira e a oliveira eram plantas que davam vinho e azeite, sinais de alegria e de vida longa. \"Assim será abençoado o homem que teme ao Senhor!\" A bênção se estende da casa à cidade: que ele veja \"a prosperidade de Jerusalém\" e \"os filhos dos seus filhos\". Termina: \"Haja paz em Israel!\".",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "O fruto do seu trabalho",
+        "verses": "Salmos 128.2",
+        "text": "Desfrutar do próprio trabalho é bênção de Deus. Depois da queda, o trabalho ficou penoso, mas Deus ainda permite que o justo coma do seu fruto. Eclesiastes diz que isso é dom de Deus.",
+        "refs": [
+          {
+            "ref": "Eclesiastes 3.13",
+            "text": "Descobri também que poder comer, beber e ser recompensado pelo seu trabalho, é um presente de Deus."
+          },
+          {
+            "ref": "Eclesiastes 5.18-19",
+            "text": "Assim, descobri que o melhor e o que vale a pena é comer, beber, e desfrutar o resultado de todo o esforço que se faz debaixo do sol durante os poucos dias de vida que Deus dá ao homem, pois essa é a sua recompensa. E, quando Deus concede riquezas e bens a alguém, e o capacita a desfrutá-los, a aceitar a sua sorte e a ser feliz em seu trabalho, isso é um presente de Deus."
+          },
+          {
+            "ref": "2 Tessalonicenses 3.10-12",
+            "text": "Quando ainda estávamos com vocês, nós lhes ordenamos isto: se alguém não quiser trabalhar, também não coma. Pois ouvimos que alguns de vocês estão ociosos; não trabalham, mas andam se intrometendo na vida alheia. A tais pessoas ordenamos e exortamos no Senhor Jesus Cristo que trabalhem tranqüilamente e comam o seu próprio pão."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Ao redor da sua mesa",
+        "verses": "Salmos 128.3",
+        "text": "A mesa é o lugar da comunhão familiar. A família que teme a Deus é imagem da família de Deus, que também se reúne ao redor da mesa do Senhor. Os primeiros cristãos partiam o pão nas casas com alegria.",
+        "refs": [
+          {
+            "ref": "Atos 2.46",
+            "text": "Todos os dias, continuavam a reunir-se no pátio do templo. Partiam o pão em suas casas, e juntos participavam das refeições, com alegria e sinceridade de coração,"
+          },
+          {
+            "ref": "Deuteronômio 6.6-7",
+            "text": "Que todas estas palavras que hoje lhe ordeno estejam em seu coração. Ensine-as com persistência a seus filhos. Converse sobre elas quando estiver sentado em casa, quando estiver andando pelo caminho, quando se deitar e quando se levantar."
+          },
+          {
+            "ref": "Lucas 24.30-31",
+            "text": "Quando estava à mesa com eles, tomou o pão, deu graças, partiu-o e o deu a eles. Então os olhos deles foram abertos e o reconheceram, e ele desapareceu da vista deles."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Quem teme ao Senhor",
+        "verses": "Salmos 128.1,4",
+        "text": "A felicidade começa no temor do Senhor, não na família ou no trabalho em si. Quando Deus está no centro, as outras bênçãos encontram o seu lugar. Jesus ensinou: busquem primeiro o Reino, e as demais coisas serão acrescentadas.",
+        "refs": [
+          {
+            "ref": "Mateus 6.33",
+            "text": "Busquem, pois, em primeiro lugar o Reino de Deus e a sua justiça, e todas essas coisas lhes serão acrescentadas."
+          },
+          {
+            "ref": "Provérbios 14.26-27",
+            "text": "Aquele que teme ao Senhor possui uma fortaleza segura, refúgio para os seus filhos. O temor do Senhor é fonte de vida, e afasta das armadilhas da morte."
+          },
+          {
+            "ref": "Salmos 112.1-2",
+            "text": "Aleluia! Como é feliz o homem que teme o Senhor e tem grande prazer em seus mandamentos! Seus descendentes serão poderosos na terra, serão uma geração abençoada, de homens íntegros."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Os filhos dos seus filhos",
+        "verses": "Salmos 128.5-6",
+        "text": "A bênção de Deus atravessa gerações. Ver os netos é sinal de vida longa e de fidelidade de Deus. A promessa de Deus é para nós, para os nossos filhos e para todos os que ele chamar.",
+        "refs": [
+          {
+            "ref": "Atos 2.39",
+            "text": "Pois a promessa é para vocês, para os seus filhos e para todos os que estão longe, para todos quantos o Senhor, o nosso Deus chamar\"."
+          },
+          {
+            "ref": "Provérbios 17.6",
+            "text": "Os filhos dos filhos são uma coroa para os idosos, e os pais são o orgulho dos seus filhos."
+          },
+          {
+            "ref": "Salmos 103.17",
+            "text": "Mas o amor leal do Senhor, o seu amor eterno está com os que o temem, e a sua justiça com os filhos dos seus filhos,"
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O salmo não fala de riquezas extraordinárias, mas de uma mesa cheia. A bênção de Deus muitas vezes é simples.",
+      "Videira e oliveira crescem devagar. Famílias saudáveis também.",
+      "A bênção da casa se liga à da cidade. A família fiel abençoa a comunidade."
+    ],
+    "questions": [
+      "Como está a \"mesa\" da sua casa? Há tempo para comunhão?",
+      "O temor do Senhor está no centro da sua família?",
+      "Como a sua família pode abençoar a sua igreja e a sua cidade?"
+    ],
+    "application": "Organize uma refeição em família ou com amigos sem celulares. Agradeça a Deus antes de comer, e cada um compartilhe uma bênção da semana. Se mora sozinho, convide alguém para a sua mesa.",
+    "prayer": "Senhor, como é feliz quem te teme e anda nos teus caminhos! Abençoa o trabalho das minhas mãos. Faz da minha casa um lugar de comunhão ao redor da mesa. Estende a tua bênção aos filhos dos nossos filhos. Haja paz no teu povo. Amém."
+  },
+  {
+    "day": 162,
+    "theme": "Salmo 129 · Sulcos nas costas",
+    "verse": {
+      "text": "muitas vezes me oprimiram desde a minha juventude, mas jamais conseguiram vencer-me. Passaram o arado em minhas costas e fizeram longos sulcos. O Senhor é justo! Ele libertou-me das algemas dos ímpios.",
+      "ref": "Salmos 129.2-4"
+    },
+    "context": "O Salmo 129 é um testemunho de resistência. Israel olha para a sua longa história de sofrimento e repete: \"Muitas vezes me oprimiram desde a minha juventude\". Desde o Egito, passando pelos filisteus, assírios e babilônios, o povo foi atacado muitas vezes. Mas a frase continua: \"mas jamais conseguiram vencer-me\". A imagem é forte: \"Passaram o arado em minhas costas e fizeram longos sulcos\". Ainda assim, \"O Senhor é justo! Ele libertou-me das algemas dos ímpios\". O salmo termina pedindo que os que odeiam Sião sejam como o capim que cresce no telhado de terra e seca antes de crescer. Ninguém o colhe, e ninguém diz a bênção da colheita sobre ele.",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Jamais conseguiram vencer-me",
+        "verses": "Salmos 129.1-2",
+        "text": "O povo de Deus foi atacado muitas vezes ao longo da história, mas nunca destruído. Jesus prometeu que as portas do Hades não prevalecerão contra a igreja. Paulo descreve: abatidos, mas não destruídos.",
+        "refs": [
+          {
+            "ref": "Mateus 16.18",
+            "text": "E eu lhe digo que você é Pedro, e sobre esta pedra edificarei a minha igreja, e as portas do Hades não poderão vencê-la."
+          },
+          {
+            "ref": "2 Coríntios 4.8-9",
+            "text": "De todos os lados somos pressionados, mas não desanimados; ficamos perplexos, mas não desesperados; somos perseguidos, mas não abandonados; abatidos, mas não destruídos."
+          },
+          {
+            "ref": "Isaías 54.17",
+            "text": "nenhuma arma forjada contra você prevalecerá, e você refutará toda língua que a acusar. Esta é a herança dos servos do Senhor, e esta é a defesa que faço do nome deles\", declara o Senhor."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Sulcos nas costas",
+        "verses": "Salmos 129.3",
+        "text": "A imagem do arado nas costas lembra os açoites que Jesus sofreu. Isaías profetizou: \"Ofereci minhas costas para aqueles que me batiam\". Pelas suas feridas fomos curados. O sofrimento do povo encontra eco no sofrimento do Messias.",
+        "refs": [
+          {
+            "ref": "Isaías 50.6",
+            "text": "Ofereci minhas costas para aqueles que me batiam, meu rosto para aqueles que arrancavam minha barba; não escondi a face da zombaria e da cuspida."
+          },
+          {
+            "ref": "Isaías 53.5",
+            "text": "Mas ele foi transpassado por causa das nossas transgressões, foi esmagado por causa de nossas iniqüidades; o castigo que nos trouxe paz estava sobre ele, e pelas suas feridas fomos curados."
+          },
+          {
+            "ref": "Mateus 27.26",
+            "text": "Então Pilatos soltou-lhes Barrabás, mandou açoitar Jesus e o entregou para ser crucificado."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "O Senhor é justo",
+        "verses": "Salmos 129.4",
+        "text": "O povo não atribui a sua sobrevivência à própria força, mas à justiça de Deus, que rompeu as algemas dos ímpios. Deus é fiel para libertar o seu povo no tempo certo.",
+        "refs": [
+          {
+            "ref": "Salmos 145.17",
+            "text": "O Senhor é justo em todos os seus caminhos e é bondoso em tudo o que faz."
+          },
+          {
+            "ref": "2 Tessalonicenses 1.6-7",
+            "text": "É justo da parte de Deus retribuir com tribulação aos que lhes causam tribulação, e dar alívio a vocês, que estão sendo atribulados, e a nós também. Isso acontecerá quando o Senhor Jesus for revelado lá do céu, com os seus anjos poderosos, em meio a chamas flamejantes."
+          },
+          {
+            "ref": "Isaías 10.27",
+            "text": "Naquele dia o fardo deles será tirado dos seus ombros, e o jugo deles do seu pescoço; o jugo se quebrará porque vocês estarão muito gordos!"
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Capim no telhado",
+        "verses": "Salmos 129.5-8",
+        "text": "Os inimigos de Sião são como capim que nasce sem raiz no telhado e seca logo. Não dão fruto nem recebem bênção. O mal parece forte, mas é passageiro e estéril. Só quem está enraizado em Deus permanece.",
+        "refs": [
+          {
+            "ref": "Mateus 13.5-6",
+            "text": "Parte dela caiu em terreno pedregoso, onde não havia muita terra; e logo brotou, porque a terra não era profunda. Mas quando saiu o sol, as plantas se queimaram e secaram, porque não tinham raiz."
+          },
+          {
+            "ref": "Salmos 1.4-6",
+            "text": "Não é o caso dos ímpios! São como palha que o vento leva. Por isso os ímpios não resistirão no julgamento, nem os pecadores na comunidade dos justos. Pois o Senhor aprova o caminho dos justos, mas o caminho dos ímpios leva à destruição!"
+          },
+          {
+            "ref": "Isaías 37.27",
+            "text": "Os seus habitantes, já sem forças, desanimam envergonhados. São como pastagens, como brotos tenros e verdes, como capim no terraço, queimado antes de crescer."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Muitas vezes\", mas \"jamais\". As duas palavras resumem a história do povo de Deus.",
+      "Os sulcos nas costas são marcas reais. A fé não apaga as cicatrizes, mas as interpreta à luz da vitória.",
+      "O capim do telhado seca antes de crescer. Quem não tem raízes em Deus não tem futuro."
+    ],
+    "questions": [
+      "Que \"sulcos\" você carrega nas costas por causa da fé ou da vida?",
+      "Como a história da igreja perseguida e sobrevivente o encoraja?",
+      "Suas raízes estão profundas em Deus ou rasas como o capim no telhado?"
+    ],
+    "application": "Leia sobre um cristão perseguido da história ou de hoje. Agradeça a Deus pela fidelidade dele em preservar a igreja e ore pelos irmãos que sofrem hoje por causa de Cristo.",
+    "prayer": "Senhor, muitas vezes oprimiram o teu povo, mas jamais o venceram. Tu és justo e rompes as algemas dos ímpios. Obrigado, Jesus, porque ofereceste as tuas costas aos açoites por mim. Firma as minhas raízes em ti, para que eu não seque como capim no telhado. Amém."
+  },
+  {
+    "day": 163,
+    "theme": "Salmo 130 · Das profundezas",
+    "verse": {
+      "text": "Se tu, Soberano Senhor, registrasses os pecados, quem escaparia? Mas contigo está o perdão para que sejas temido.",
+      "ref": "Salmos 130.3-4"
+    },
+    "context": "O Salmo 130 é um dos sete salmos penitenciais da tradição cristã. Lutero o chamou de salmo paulino, por causa da clareza sobre a graça. Começa no fundo: \"Das profundezas clamo a ti, Senhor\". O peregrino está afundado, provavelmente pela culpa. Então faz uma pergunta decisiva: \"Se tu, Soberano Senhor, registrasses os pecados, quem escaparia?\". Ninguém. \"Mas contigo está o perdão para que sejas temido.\" O perdão não leva ao descuido, mas à reverência. Depois vem a espera: \"Espero pelo Senhor mais do que as sentinelas pela manhã\". O salmo termina com uma promessa coletiva: \"no Senhor há amor leal e plena redenção. Ele próprio redimirá Israel de todas as suas culpas\".",
+    "doctrines": [
+      {
+        "topic": "pecado",
+        "title": "Quem escaparia?",
+        "verses": "Salmos 130.3",
+        "text": "Se Deus guardasse registro de todos os pecados, ninguém subsistiria. Todos pecaram e carecem da glória de Deus. O reconhecimento honesto da culpa é o ponto de partida da graça.",
+        "refs": [
+          {
+            "ref": "Romanos 3.10,23",
+            "text": "Como está escrito: \"Não há nenhum justo, nem um sequer; pois todos pecaram e estão destituídos da glória de Deus,"
+          },
+          {
+            "ref": "Salmos 143.2",
+            "text": "Mas não leves o teu servo a julgamento, pois ninguém é justo diante de ti."
+          },
+          {
+            "ref": "Eclesiastes 7.20",
+            "text": "Todavia, não há um só justo na terra, ninguém que pratique o bem e nunca peque."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Contigo está o perdão",
+        "verses": "Salmos 130.4,7-8",
+        "text": "O perdão está em Deus e é pleno. Ele mesmo redime o seu povo de todas as culpas. Em Cristo temos a redenção, o perdão dos pecados. O perdão produz temor reverente, não descuido.",
+        "refs": [
+          {
+            "ref": "Efésios 1.7",
+            "text": "Nele temos a redenção por meio de seu sangue, o perdão dos pecados, de acordo com as riquezas da graça de Deus,"
+          },
+          {
+            "ref": "Mateus 1.21",
+            "text": "Ela dará à luz um filho, e você deverá dar-lhe o nome de Jesus, porque ele salvará o seu povo dos seus pecados\"."
+          },
+          {
+            "ref": "Tito 2.14",
+            "text": "Ele se entregou por nós a fim de nos remir de toda a maldade e purificar para si mesmo um povo particularmente seu, dedicado à prática de boas obras."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Na sua palavra ponho a minha esperança",
+        "verses": "Salmos 130.5",
+        "text": "A esperança do pecador não está nos sentimentos, mas na palavra de Deus. O perdão prometido nas Escrituras é a âncora da alma. Deus declarou que perdoará, e a sua palavra não falha.",
+        "refs": [
+          {
+            "ref": "1 João 1.9",
+            "text": "Se confessarmos os nossos pecados, ele é fiel e justo para perdoar os nossos pecados e nos purificar de toda injustiça."
+          },
+          {
+            "ref": "Isaías 55.7",
+            "text": "Que o ímpio abandone seu caminho, e o homem mau, os seus pensamentos. Volte-se ele para o Senhor, que terá misericórdia dele; volte-se para o nosso Deus, pois ele perdoará de bom grado."
+          },
+          {
+            "ref": "Hebreus 6.18-19",
+            "text": "para que, por meio de duas coisas imutáveis nas quais é impossível que Deus minta, sejamos firmemente encorajados, nós, que nos refugiamos nele para tomar posse da esperança a nós proposta. Temos esta esperança como âncora da alma, firme e segura, a qual adentra o santuário interior, por trás do véu,"
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Mais do que as sentinelas pela manhã",
+        "verses": "Salmos 130.6",
+        "text": "As sentinelas esperavam a manhã com certeza: ela sempre chega. Assim o crente espera o Senhor. A noite do pecado e da dor terminará, e a manhã da redenção completa virá com a volta de Cristo.",
+        "refs": [
+          {
+            "ref": "Romanos 13.11-12",
+            "text": "Façam isso, compreendendo o tempo em que vivemos. Chegou a hora de vocês despertarem do sono, porque agora a nossa salvação está mais próxima do que quando cremos. A noite está quase acabando; o dia logo vem. Portanto, deixemos de lado as obras das trevas e vistamo-nos a armadura da luz."
+          },
+          {
+            "ref": "Romanos 8.23-25",
+            "text": "E não só isso, mas nós mesmos, que temos os primeiros frutos do Espírito, gememos interiormente, esperando ansiosamente nossa adoção como filhos, a redenção do nosso corpo. Pois nessa esperança fomos salvos. Mas, esperança que se vê não é esperança. Quem espera por aquilo que está vendo? Mas se esperamos o que ainda não vemos, aguardamo-lo pacientemente."
+          },
+          {
+            "ref": "Apocalipse 22.16",
+            "text": "\"Eu, Jesus, enviei o meu anjo para dar a vocês este testemunho concernente às igrejas. Eu sou a Raiz e o Descendente de Davi, e a resplandecente Estrela da Manhã\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O salmo começa nas profundezas e termina na plena redenção. A graça desce até o fundo para nos levantar.",
+      "O perdão não diminui o temor a Deus; aumenta. Quem foi perdoado muito ama muito.",
+      "A sentinela sabe que a manhã vem. A esperança cristã tem essa mesma certeza."
+    ],
+    "questions": [
+      "Há alguma culpa que mantém você nas profundezas?",
+      "Como o perdão de Deus tem aumentado o seu temor e amor por ele?",
+      "Pelo que você espera como sentinela espera a manhã?"
+    ],
+    "application": "Faça hoje uma confissão sincera a Deus, nomeando pecados específicos. Depois leia em voz alta os versículos 4, 7 e 8, recebendo o perdão pela fé. Se houver alguém a quem pedir perdão, faça isso.",
+    "prayer": "Das profundezas clamo a ti, Senhor. Se registrasses os meus pecados, eu não escaparia. Mas contigo está o perdão. Espero em ti mais do que as sentinelas pela manhã. No Senhor há amor leal e plena redenção. Obrigado, Jesus, porque me redimiste de todas as culpas. Amém."
+  },
+  {
+    "day": 164,
+    "theme": "Salmo 131 · Como criança desmamada",
+    "verse": {
+      "text": "De fato, acalmei e tranqüilizei a minha alma. Sou como uma criança recém-amamentada por sua mãe; a minha alma é como essa criança.",
+      "ref": "Salmos 131.2"
+    },
+    "context": "O Salmo 131 tem apenas três versos e é um retrato de humildade e descanso. Davi diz: \"Senhor, o meu coração não é orgulhoso e os meus olhos não são arrogantes\". Ele não busca coisas grandiosas demais para ele. Ele aceita os seus limites. Então vem a imagem central: \"De fato, acalmei e tranqüilizei a minha alma. Sou como uma criança recém-amamentada por sua mãe; a minha alma é como essa criança\". A criança saciada no colo da mãe não está agitada nem exigindo nada; está tranquila, simplesmente com a mãe. A alma de Davi aprendeu a estar com Deus assim. O salmo termina com um convite: \"Ponha a sua esperança no Senhor, ó Israel, desde agora e para sempre!\".",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "Coisas grandiosas demais para mim",
+        "verses": "Salmos 131.1",
+        "text": "A humildade inclui aceitar os limites do conhecimento e da capacidade. Nem tudo nos cabe entender ou controlar. Paulo exorta a não pensar de si mesmo além do que convém. As coisas encobertas pertencem a Deus.",
+        "refs": [
+          {
+            "ref": "Romanos 12.3,16",
+            "text": "Pois pela graça que me foi dada digo a todos vocês: ninguém tenha de si mesmo um conceito mais elevado do que deve ter; mas, pelo contrário, tenha um conceito equilibrado, de acordo com a medida da fé que Deus lhe concedeu. Tenham uma mesma atitude uns para com os outros. Não sejam orgulhosos, mas estejam dispostos a associar-se a pessoas de posição inferior. Não sejam sábios aos seus próprios olhos."
+          },
+          {
+            "ref": "Deuteronômio 29.29",
+            "text": "As coisas encobertas pertencem ao Senhor, ao nosso Deus, mas as reveladas pertencem a nós e aos nossos filhos para sempre, para que sigamos todas as palavras desta lei."
+          },
+          {
+            "ref": "Jó 42.3",
+            "text": "Tu perguntaste: ‘Quem é esse que obscurece o meu conselho sem conhecimento? ’ Certo é que falei de coisas que eu não entendia, coisas tão maravilhosas que eu não poderia saber."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Acalmei a minha alma",
+        "verses": "Salmos 131.2",
+        "text": "Acalmar a alma é uma decisão e um processo. A alma que antes exigia agora descansa. O Espírito produz paz e domínio próprio. A quietude diante de Deus é fruto de confiança, não de indiferença.",
+        "refs": [
+          {
+            "ref": "Gálatas 5.22-23",
+            "text": "Mas o fruto do Espírito é amor, alegria, paz, paciência, amabilidade, bondade, fidelidade, mansidão e domínio próprio. Contra essas coisas não há lei."
+          },
+          {
+            "ref": "Isaías 30.15",
+            "text": "Diz o Soberano Senhor, o Santo de Israel: \"No arrependimento e no descanso está a salvação de vocês, na quietude e na confiança está o seu vigor, mas vocês não quiseram."
+          },
+          {
+            "ref": "Salmos 46.10",
+            "text": "\"Parem de lutar! Saibam que eu sou Deus! Serei exaltado entre as nações, serei exaltado na terra. \""
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Como uma criança",
+        "verses": "Salmos 131.2",
+        "text": "Jesus disse que quem não receber o Reino como uma criança jamais entrará nele. Ele chamou os cansados a aprender com ele, que é manso e humilde de coração. A humildade infantil é a porta do Reino.",
+        "refs": [
+          {
+            "ref": "Mateus 18.3-4",
+            "text": "e disse: \"Eu lhes asseguro que, a não ser que vocês se convertam e se tornem como crianças, jamais entrarão no Reino dos céus. Portanto, quem se faz humilde como esta criança, este é o maior no Reino dos céus."
+          },
+          {
+            "ref": "Mateus 11.29",
+            "text": "Tomem sobre vocês o meu jugo e aprendam de mim, pois sou manso e humilde de coração, e vocês encontrarão descanso para as suas almas."
+          },
+          {
+            "ref": "Marcos 10.15",
+            "text": "Digo-lhes a verdade: Quem não receber o Reino de Deus como uma criança, nunca entrará nele\"."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Olhos arrogantes",
+        "verses": "Salmos 131.1",
+        "text": "O orgulho busca grandeza e controle, e produz inquietação. Deus resiste aos orgulhosos. Olhos altivos estão entre as coisas que o Senhor detesta. A humildade é o caminho do descanso.",
+        "refs": [
+          {
+            "ref": "Provérbios 6.16-17",
+            "text": "Há seis coisas que o Senhor odeia, sete coisas que ele detesta: olhos altivos, língua mentirosa, mãos que derramam sangue inocente,"
+          },
+          {
+            "ref": "Tiago 4.6",
+            "text": "Mas ele nos concede graça maior. Por isso diz a Escritura: \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\"."
+          },
+          {
+            "ref": "1 Pedro 5.5-6",
+            "text": "Da mesma forma jovens, sujeitem-se aos mais velhos. Sejam todos humildes uns para com os outros, porque \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\". Portanto, humilhem-se debaixo da poderosa mão de Deus, para que ele os exalte no tempo devido."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A criança \"recém-amamentada\" está com a mãe não para pedir, mas para estar. Assim é a oração madura.",
+      "Davi foi rei e guerreiro, mas aprendeu a não se envolver com o que estava acima dele.",
+      "Três versos bastam para ensinar descanso. Às vezes, menos palavras dizem mais."
+    ],
+    "questions": [
+      "Que \"coisas grandiosas demais\" você tem tentado controlar ou entender?",
+      "A sua alma está agitada ou tranquila diante de Deus?",
+      "Você consegue estar com Deus sem pedir nada, apenas descansando nele?"
+    ],
+    "application": "Separe cinco minutos hoje para ficar em silêncio diante de Deus, sem pedir nada. Respire devagar e repita: \"Acalmei e tranquilizei a minha alma\". Entregue a Deus uma situação que está fora do seu controle.",
+    "prayer": "Senhor, o meu coração não quer ser orgulhoso. Não quero me envolver com coisas grandes demais para mim. Acalma a minha alma, como uma criança tranquila no colo da mãe. Ensina-me a descansar em ti. Ponho a minha esperança em ti, desde agora e para sempre. Amém."
+  },
+  {
+    "day": 165,
+    "theme": "Salmo 132 · Um lugar de descanso para Deus",
+    "verse": {
+      "text": "O Senhor escolheu Sião, com o desejo de fazê-la sua habitação: \"Este será o meu lugar de descanso para sempre; aqui firmarei o meu trono, pois esse é o meu desejo.",
+      "ref": "Salmos 132.13-14"
+    },
+    "context": "O Salmo 132 lembra quando Davi levou a arca para Jerusalém. Começa pedindo: \"Senhor, lembra-te de Davi e das dificuldades que enfrentou\". Davi fez um voto: não descansaria \"enquanto não encontrar um lugar para o Senhor\". O povo lembra como achou a arca nos campos de Jaar e diz: \"Vamos para habitação dele!\". \"Levanta-te, Senhor, e vem para o teu lugar de descanso.\" Na segunda parte, Deus responde com dois juramentos. Primeiro a Davi: \"Colocarei um dos seus descendentes no seu trono\". Depois sobre Sião: \"Este será o meu lugar de descanso para sempre\". Deus promete pão aos pobres, salvação aos sacerdotes e luz ao seu ungido: \"Ali farei renascer o poder de Davi\".",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Um lugar para o Senhor",
+        "verses": "Salmos 132.3-5",
+        "text": "Davi queria uma morada para Deus antes de descansar. Mas Deus fez algo maior: em Cristo, ele habitou entre nós, e hoje habita na igreja pelo Espírito. Somos o lugar onde Deus quer morar.",
+        "refs": [
+          {
+            "ref": "João 1.14",
+            "text": "Aquele que é a Palavra tornou-se carne e viveu entre nós. Vimos a sua glória, glória como do Unigênito vindo do Pai, cheio de graça e de verdade."
+          },
+          {
+            "ref": "Efésios 2.22",
+            "text": "Nele vocês também estão sendo juntamente edificados, para se tornarem morada de Deus por seu Espírito."
+          },
+          {
+            "ref": "Atos 7.46-49",
+            "text": "que encontrou graça diante de Deus e pediu que ele lhe permitisse providenciar uma habitação para o Deus de Jacó. Mas foi Salomão quem lhe construiu a casa. \"Todavia, o Altíssimo não habita em casas feitas por homens. Como diz o profeta: ‘O céu é o meu trono, e a terra, o estrado dos meus pés. Que espécie de casa vocês me edificarão? diz o Senhor, ou onde seria meu lugar de descanso?"
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Um descendente no seu trono",
+        "verses": "Salmos 132.11-12,17",
+        "text": "Deus jurou a Davi um descendente no trono. Pedro, no Pentecostes, citou esse juramento e anunciou que ele se cumpriu na ressurreição de Jesus. Ele é o Ungido cuja luz brilha e cuja coroa permanece.",
+        "refs": [
+          {
+            "ref": "Atos 2.30-31",
+            "text": "Mas ele era profeta e sabia que Deus lhe prometera sob juramento que colocaria um dos seus descendentes em seu trono. Prevendo isso, falou da ressurreição do Cristo, que não foi abandonado no sepulcro e cujo corpo não sofreu decomposição."
+          },
+          {
+            "ref": "Lucas 1.68-69",
+            "text": "\"Louvado seja o Senhor, o Deus de Israel, porque visitou e redimiu o seu povo. Ele promoveu poderosa salvação para nós, na linhagem do seu servo Davi,"
+          },
+          {
+            "ref": "Apocalipse 22.16",
+            "text": "\"Eu, Jesus, enviei o meu anjo para dar a vocês este testemunho concernente às igrejas. Eu sou a Raiz e o Descendente de Davi, e a resplandecente Estrela da Manhã\"."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Este é o meu desejo",
+        "verses": "Salmos 132.13-14",
+        "text": "Deus deseja habitar com o seu povo. A escolha de Sião não foi por mérito, mas por amor. A história bíblica caminha para o momento em que o tabernáculo de Deus estará com os homens para sempre.",
+        "refs": [
+          {
+            "ref": "Apocalipse 21.3",
+            "text": "Ouvi uma forte voz que vinha do trono e dizia: \"Agora o tabernáculo de Deus está com os homens, com os quais ele viverá. Eles serão os seus povos; o próprio Deus estará com eles e será o seu Deus."
+          },
+          {
+            "ref": "Êxodo 25.8",
+            "text": "\"E farão um santuário para mim, e eu habitarei no meio deles."
+          },
+          {
+            "ref": "Zacarias 2.10",
+            "text": "\"Cante e alegre-se, ó cidade de Sião! Porque venho fazer de você a minha habitação\", declara o Senhor."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Vestirei de salvação",
+        "verses": "Salmos 132.9,16",
+        "text": "Os sacerdotes pediram para se vestir de retidão; Deus promete vesti-los de salvação. Deus dá mais do que pedimos. Em Cristo, somos revestidos com as vestes da salvação e o manto da justiça.",
+        "refs": [
+          {
+            "ref": "Isaías 61.10",
+            "text": "É grande o meu prazer no Senhor! Regozija-se a minha alma em meu Deus! Pois ele me vestiu com as vestes da salvação e sobre mim pôs o manto da justiça, qual noivo que adorna a cabeça como um sacerdote, qual noiva que se enfeita com jóias."
+          },
+          {
+            "ref": "Gálatas 3.27",
+            "text": "pois os que em Cristo foram batizados, de Cristo se revestiram."
+          },
+          {
+            "ref": "Apocalipse 7.13-14",
+            "text": "Então um dos anciãos me perguntou: \"Quem são estes que estão vestidos de branco, e de onde vieram? \" Respondi: \"Senhor, tu o sabes\". E ele disse: \"Estes são os que vieram da grande tribulação e lavaram as suas vestes e as branquearam no sangue do Cordeiro."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Davi não queria descansar até que Deus tivesse um lugar. Que paixão pela presença de Deus!",
+      "Davi queria dar uma casa a Deus, e Deus prometeu dar a Davi uma \"casa\", uma dinastia. Deus sempre supera o que oferecemos.",
+      "\"Este será o meu lugar de descanso.\" Deus não apenas visita; ele quer morar."
+    ],
+    "questions": [
+      "Você tem a mesma paixão de Davi pela presença de Deus?",
+      "O seu coração tem sido um \"lugar de descanso\" para Deus?",
+      "Como o juramento a Davi se cumpre em Jesus?"
+    ],
+    "application": "Examine a sua rotina e o seu coração: o que está ocupando o espaço que deveria ser de Deus? Remova uma distração esta semana e abra espaço para a presença dele em oração e na Palavra.",
+    "prayer": "Senhor, como Davi, não quero descansar até que tenhas lugar em mim. Vem habitar no meu coração e na tua igreja. Obrigado porque cumpriste o juramento em Jesus, Filho de Davi. Veste-nos de salvação, e que os teus fiéis cantem de alegria. Amém."
+  },
+  {
+    "day": 166,
+    "theme": "Salmo 133 · Como é bom viver em união",
+    "verse": {
+      "text": "Como é bom e agradável quando os irmãos convivem em união!",
+      "ref": "Salmos 133.1"
+    },
+    "context": "O Salmo 133 é um pequeno cântico sobre a unidade. Imagine os peregrinos de todas as tribos chegando juntos a Jerusalém. \"Como é bom e agradável quando os irmãos convivem em união!\" Davi usa duas imagens. A primeira é o óleo da unção derramado sobre a cabeça de Arão, o sumo sacerdote, que \"desce pela barba\" até a gola das vestes. É uma unção abundante, que transborda. A segunda é o \"orvalho do Hermom\", o monte mais alto da região, que desce sobre os montes de Sião. É frescor e vida que vêm do alto. A conclusão: \"Ali o Senhor concede a bênção da vida para sempre\". Onde há unidade, Deus ordena a bênção.",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Irmãos em união",
+        "verses": "Salmos 133.1",
+        "text": "A unidade do povo de Deus é bela e preciosa. Jesus orou para que os seus fossem um, para que o mundo creia. Paulo exorta a preservar a unidade do Espírito pelo vínculo da paz.",
+        "refs": [
+          {
+            "ref": "João 17.21-23",
+            "text": "para que todos sejam um, Pai, como tu estás em mim e eu em ti. Que eles também estejam em nós, para que o mundo creia que tu me enviaste. Dei-lhes a glória que me deste, para que eles sejam um, assim como nós somos um: eu neles e tu em mim. Que eles sejam levados à plena unidade, para que o mundo saiba que tu me enviaste, e os amaste como igualmente me amaste."
+          },
+          {
+            "ref": "Efésios 4.1-6",
+            "text": "Como prisioneiro no Senhor, rogo-lhes que vivam de maneira digna da vocação que receberam. Sejam completamente humildes e dóceis, e sejam pacientes, suportando uns aos outros com amor. Façam todo o esforço para conservar a unidade do Espírito pelo vínculo da paz. Há um só corpo e um só Espírito, assim como a esperança para a qual vocês foram chamados é uma só; há um só Senhor, uma só fé, um só batismo, um só Deus e Pai de todos, que é sobre todos, por meio de todos e em todos."
+          },
+          {
+            "ref": "Filipenses 2.1-2",
+            "text": "Se por estarmos em Cristo, nós temos alguma motivação, alguma exortação de amor, alguma comunhão no Espírito, alguma profunda afeição e compaixão, completem a minha alegria, tendo o mesmo modo de pensar, o mesmo amor, um só espírito e uma só atitude."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Como óleo precioso",
+        "verses": "Salmos 133.2",
+        "text": "O óleo da unção simboliza o Espírito Santo. Ele é derramado sobre a cabeça, Cristo, e desce sobre todo o corpo. A unidade da igreja é obra do Espírito, que nos batiza num só corpo.",
+        "refs": [
+          {
+            "ref": "1 Coríntios 12.13",
+            "text": "Pois em um só corpo todos nós fomos batizados em um único Espírito: quer judeus, quer gregos, quer escravos, quer livres. E a todos nós foi dado beber de um único Espírito."
+          },
+          {
+            "ref": "Atos 10.38",
+            "text": "como Deus ungiu a Jesus de Nazaré com o Espírito Santo e poder, e como ele andou por toda parte fazendo o bem e curando todos os oprimidos pelo diabo, porque Deus estava com ele."
+          },
+          {
+            "ref": "Êxodo 29.7",
+            "text": "Unja-o com o óleo da unção, derramando-o sobre a cabeça de Arão."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A bênção da vida para sempre",
+        "verses": "Salmos 133.3",
+        "text": "Onde há unidade, Deus ordena bênção e vida eterna. A comunhão dos santos é um antegosto da vida eterna. João diz que sabemos que passamos da morte para a vida porque amamos os irmãos.",
+        "refs": [
+          {
+            "ref": "1 João 3.14",
+            "text": "Sabemos que já passamos da morte para a vida porque amamos nossos irmãos. Quem não ama permanece na morte."
+          },
+          {
+            "ref": "João 13.34-35",
+            "text": "\"Um novo mandamento lhes dou: Amem-se uns aos outros. Como eu os amei, vocês devem amar-se uns aos outros. Com isso todos saberão que vocês são meus discípulos, se vocês se amarem uns aos outros\"."
+          },
+          {
+            "ref": "Atos 4.32-33",
+            "text": "Da multidão dos que creram, uma era a mente e um o coração. Ninguém considerava unicamente sua coisa alguma que possuísse, mas compartilhavam tudo o que tinham. Com grande poder os apóstolos continuavam a testemunhar da ressurreição do Senhor Jesus, e grandiosa graça estava sobre todos eles."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "A cabeça e o corpo",
+        "verses": "Salmos 133.2",
+        "text": "O óleo começa na cabeça do sumo sacerdote e desce. Cristo, o nosso Sumo Sacerdote, é a cabeça da igreja. A unidade não nasce de acordos humanos, mas da ligação de todos com a mesma cabeça.",
+        "refs": [
+          {
+            "ref": "Efésios 4.15-16",
+            "text": "Antes, seguindo a verdade em amor, cresçamos em tudo naquele que é a cabeça, Cristo. Dele todo o corpo, ajustado e unido pelo auxílio de todas as juntas, cresce e edifica-se a si mesmo em amor, na medida em que cada parte realiza a sua função."
+          },
+          {
+            "ref": "Colossenses 1.18",
+            "text": "Ele é a cabeça do corpo, que é a igreja; é o princípio e o primogênito dentre os mortos, para que em tudo tenha a supremacia."
+          },
+          {
+            "ref": "Hebreus 4.14",
+            "text": "Portanto, visto que temos um grande sumo sacerdote que adentrou os céus, Jesus, o Filho de Deus, apeguemo-nos com toda a firmeza à fé que professamos,"
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A unidade é \"boa\" e \"agradável\". Não é só um dever; é um prazer.",
+      "O óleo e o orvalho descem. A unidade vem de cima, como dom de Deus.",
+      "Unidade não é uniformidade. As tribos eram diferentes, mas subiam juntas."
+    ],
+    "questions": [
+      "Há alguma divisão na sua família ou na sua igreja que precisa de reconciliação?",
+      "Você tem contribuído para a unidade ou para a divisão?",
+      "Como a sua ligação com Cristo, a cabeça, afeta a sua relação com os irmãos?"
+    ],
+    "application": "Procure hoje alguém com quem você tem uma tensão na igreja ou na família e dê um passo de reconciliação: uma mensagem, um pedido de perdão ou um convite para conversar.",
+    "prayer": "Senhor, como é bom e agradável quando os irmãos convivem em união! Derrama o teu Espírito como óleo sobre a tua igreja. Faz-me promotor da unidade e não da divisão. Que ali onde há união, tu concedas a bênção da vida para sempre, em Cristo, a nossa cabeça. Amém."
+  },
+  {
+    "day": 167,
+    "theme": "Salmo 134 · Servos da noite",
+    "verse": {
+      "text": "Venham! Bendigam ao Senhor todos vocês, servos do Senhor, vocês, que servem de noite na casa do Senhor. Levantem as mãos na direção do santuário e bendigam ao Senhor!",
+      "ref": "Salmos 134.1-2"
+    },
+    "context": "O Salmo 134 fecha os cânticos de romagem. É uma pequena cena noturna no templo. Os peregrinos, talvez já indo embora, se despedem dos levitas que ficavam de guarda à noite: \"Venham! Bendigam ao Senhor todos vocês, servos do Senhor, vocês, que servem de noite na casa do Senhor\". Eles serviam enquanto todos dormiam, num trabalho que pouca gente via. O convite é: \"Levantem as mãos na direção do santuário e bendigam ao Senhor!\". Então os levitas respondem com uma bênção sobre os peregrinos: \"De Sião os abençoe o Senhor, que fez os céus e a terra!\". O salmo termina com uma troca: os peregrinos bendizem a Deus pelos servos, e os servos abençoam os peregrinos em nome de Deus.",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Os que servem de noite",
+        "verses": "Salmos 134.1",
+        "text": "Há serviços na casa de Deus que ninguém vê. Os levitas da noite eram fiéis no escondido. Jesus disse que o Pai que vê em secreto recompensará. Todo serviço feito para Deus tem valor.",
+        "refs": [
+          {
+            "ref": "Mateus 6.4,6",
+            "text": "de forma que você preste a sua ajuda em segredo. E seu Pai, que vê o que é feito em segredo, o recompensará\". Mas quando você orar, vá para seu quarto, feche a porta e ore a seu Pai, que está no secreto. Então seu Pai, que vê no secreto, o recompensará."
+          },
+          {
+            "ref": "1 Crônicas 9.33",
+            "text": "Os cantores, chefes de famílias levitas, permaneciam nas salas do templo e estavam isentos de outros deveres, pois dia e noite se dedicavam à sua própria tarefa."
+          },
+          {
+            "ref": "Colossenses 3.23-24",
+            "text": "Tudo o que fizerem, façam de todo o coração, como para o Senhor, e não para os homens, sabendo que receberão do Senhor a recompensa da herança. É a Cristo, o Senhor, que vocês estão servindo."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Levantem as mãos",
+        "verses": "Salmos 134.2",
+        "text": "Levantar as mãos é um gesto de oração, rendição e louvor. Paulo deseja que os homens orem levantando mãos santas. O corpo participa da adoração, expressando o que o Espírito produz no coração.",
+        "refs": [
+          {
+            "ref": "1 Timóteo 2.8",
+            "text": "Quero, pois, que os homens orem em todo lugar, levantando mãos santas, sem ira e sem discussões."
+          },
+          {
+            "ref": "Lamentações 3.41",
+            "text": "Levantemos o coração e as mãos para Deus, que está nos céus, e digamos:"
+          },
+          {
+            "ref": "Salmos 141.2",
+            "text": "Seja a minha oração como incenso diante de ti, e o levantar das minhas mãos, como a oferta da tarde."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Que fez os céus e a terra",
+        "verses": "Salmos 134.3",
+        "text": "A bênção vem do Criador de tudo. Os cânticos de romagem começam com \"o meu socorro vem do Senhor, que fez os céus e a terra\" e terminam com a bênção desse mesmo Deus. Ele é o início e o fim da peregrinação.",
+        "refs": [
+          {
+            "ref": "Salmos 121.2",
+            "text": "O meu socorro vem do Senhor, que fez os céus e a terra."
+          },
+          {
+            "ref": "Salmos 124.8",
+            "text": "O nosso socorro está no nome do Senhor, que fez os céus e a terra."
+          },
+          {
+            "ref": "Apocalipse 4.11",
+            "text": "\"Tu, Senhor e Deus nosso, és digno de receber a glória, a honra e o poder, porque criaste todas as coisas, e por tua vontade elas existem e foram criadas\"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "De Sião os abençoe o Senhor",
+        "verses": "Salmos 134.3",
+        "text": "Os peregrinos saem de Sião levando a bênção. Quem se encontra com Deus volta abençoado para a vida comum. Em Cristo, fomos abençoados com toda bênção espiritual e enviados como bênção ao mundo.",
+        "refs": [
+          {
+            "ref": "Efésios 1.3",
+            "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo, que nos abençoou com todas as bênçãos espirituais nas regiões celestiais em Cristo."
+          },
+          {
+            "ref": "Números 6.24-26",
+            "text": "\"O Senhor te abençoe e te guarde; o Senhor faça resplandecer o seu rosto sobre ti e te conceda graça; o Senhor volte para ti o seu rosto e te dê paz."
+          },
+          {
+            "ref": "Lucas 24.50-51",
+            "text": "Tendo-os levado até as proximidades de Betânia, Jesus levantou as mãos e os abençoou. Estando ainda a abençoá-los, ele os deixou e foi elevado ao céu."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O louvor não para à noite. Enquanto o mundo dorme, alguém continua bendizendo ao Senhor.",
+      "Os peregrinos lembram de honrar os servos que trabalham no escondido. A gratidão aos irmãos faz parte do culto.",
+      "A peregrinação termina com bênção. Quem sobe para adorar desce abençoado."
+    ],
+    "questions": [
+      "Quem são os \"servos da noite\" da sua igreja, que servem sem ser vistos?",
+      "Você está disposto a servir a Deus em tarefas que ninguém vê?",
+      "Que bênção você leva do culto para a sua vida diária?"
+    ],
+    "application": "Agradeça hoje a alguém que serve na sua igreja nos bastidores, como na limpeza, no som, com as crianças ou na intercessão. Escreva uma mensagem de gratidão e uma bênção para essa pessoa.",
+    "prayer": "Senhor, bendigo o teu nome como os servos que ficavam de noite na tua casa. Levanto as mãos para ti. Obrigado por todos que servem no escondido. Que eu seja fiel mesmo onde ninguém vê. Abençoa-me de Sião, tu que fizeste os céus e a terra. Amém."
+  },
+  {
+    "day": 168,
+    "theme": "Salmo 135 · O Deus que faz tudo o que lhe agrada",
+    "verse": {
+      "text": "Na verdade, sei que o Senhor é grande, que o nosso Soberano é maior do que todos os deuses. O Senhor faz tudo o que lhe agrada, nos céus e na terra, nos mares e em todas as suas profundezas.",
+      "ref": "Salmos 135.5-6"
+    },
+    "context": "O Salmo 135 é um hino de louvor que junta frases de vários outros salmos e livros. Começa e termina com \"Aleluia!\" e chama os servos que estão na casa do Senhor a louvá-lo, \"pois o Senhor é bom\". O motivo inicial é a eleição: \"Porque o Senhor escolheu a Jacó, a Israel como seu tesouro pessoal\". Depois vem a soberania: \"O Senhor faz tudo o que lhe agrada, nos céus e na terra, nos mares e em todas as suas profundezas\". Ele controla as nuvens, os relâmpagos e o vento. Ele agiu na história: feriu o Egito, derrotou Seom e Ogue e deu a terra a Israel. Em contraste, \"Os ídolos das nações não passam de prata e ouro\". O salmo termina chamando todos a bendizer ao Senhor.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Faz tudo o que lhe agrada",
+        "verses": "Salmos 135.5-7",
+        "text": "Deus é soberano sobre a natureza, a história e as nações. Nada limita a sua vontade. Isso não o torna arbitrário, porque ele é bom. A soberania de um Deus bom é a maior segurança do crente.",
+        "refs": [
+          {
+            "ref": "Daniel 4.35",
+            "text": "Todos os povos da terra são como nada diante dele. Ele age como lhe agrada com os exércitos dos céus e com os habitantes da terra. Ninguém é capaz de resistir à sua mão nem de dizer-lhe: \"O que fizeste? \""
+          },
+          {
+            "ref": "Efésios 1.11",
+            "text": "Nele fomos também escolhidos, tendo sido predestinados conforme o plano daquele que faz todas as coisas segundo o propósito da sua vontade,"
+          },
+          {
+            "ref": "Isaías 46.9-10",
+            "text": "Lembrem-se das coisas passadas, das coisas muito antigas! Eu sou Deus, e não há nenhum outro; eu sou Deus, e não há nenhum como eu. Desde o início faço conhecido o fim, desde tempos remotos, o que ainda virá. Digo: Meu propósito ficará de pé, e farei tudo o que me agrada."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Seu tesouro pessoal",
+        "verses": "Salmos 135.4",
+        "text": "Deus escolheu Israel como propriedade especial. Pedro aplica essa linguagem à igreja: povo exclusivo de Deus. A eleição é motivo de louvor e humildade, não de orgulho.",
+        "refs": [
+          {
+            "ref": "Êxodo 19.5",
+            "text": "Agora, se me obedecerem fielmente e guardarem a minha aliança, vocês serão o meu tesouro pessoal dentre todas as nações. Embora toda a terra seja minha,"
+          },
+          {
+            "ref": "1 Pedro 2.9",
+            "text": "Vocês, porém, são geração eleita, sacerdócio real, nação santa, povo exclusivo de Deus, para anunciar as grandezas daquele que os chamou das trevas para a sua maravilhosa luz."
+          },
+          {
+            "ref": "Deuteronômio 7.6-8",
+            "text": "Pois vocês são um povo santo para o Senhor, o seu Deus. O Senhor, o seu Deus, os escolheu dentre todos os povos da face da terra para ser o seu povo, o seu tesouro pessoal. O Senhor não se afeiçoou a vocês nem os escolheu por serem mais numerosos do que os outros povos, pois vocês eram o menor de todos os povos. Mas foi porque o Senhor os amou e por causa do juramento que fez aos seus antepassados. Por isso ele os tirou com mão poderosa e os redimiu da terra da escravidão, do poder do faraó, rei do Egito."
+          }
+        ]
+      },
+      {
+        "topic": "apologetica",
+        "title": "Os ídolos não passam de prata e ouro",
+        "verses": "Salmos 135.15-18",
+        "text": "O salmo repete a crítica do Salmo 115 contra os ídolos. O argumento é que o Deus vivo age na criação e na história, e os ídolos não fazem nada. Quem confia neles se torna como eles: sem vida.",
+        "refs": [
+          {
+            "ref": "Salmos 115.4-8",
+            "text": "Os ídolos deles, de prata e ouro, são feitos por mãos humanas. Têm boca, mas não podem falar, olhos, mas não podem ver; têm ouvidos, mas não podem ouvir, nariz, mas não podem sentir cheiro; têm mãos, mas nada podem apalpar, pés, mas não podem andar; nem emitem som algum com a garganta. Tornem-se como eles aqueles que os fazem e todos os que neles confiam."
+          },
+          {
+            "ref": "Isaías 46.5-7",
+            "text": "\"Com quem vocês me compararão ou a quem me considerarão igual? Com quem vocês me assemelharão para que sejamos comparados? Alguns derramam ouro de suas bolsas e pesam prata na balança; contratam um ourives para transformá-lo num deus, inclinam-se e o adoram. Erguem-no ao ombro e o carregam; põem-no de pé em seu local, e ali ele fica. Daquele local não consegue se mexer. Embora alguém o invoque, ele não responde; é incapaz de salvá-lo de seus problemas."
+          },
+          {
+            "ref": "Atos 19.26",
+            "text": "e estão vendo e ouvindo como este indivíduo, Paulo, está convencendo e desviando grande número de pessoas aqui em Éfeso e em quase toda a província da Ásia. Diz ele que deuses feitos por mãos humanas não são deuses."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "O Senhor defenderá o seu povo",
+        "verses": "Salmos 135.13-14",
+        "text": "O nome de Deus permanece para sempre, e ele defende e tem compaixão dos seus servos. A fidelidade de Deus na história é garantia para hoje. Quem está em Cristo tem um defensor eterno.",
+        "refs": [
+          {
+            "ref": "Deuteronômio 32.36",
+            "text": "O Senhor julgará o seu povo e terá compaixão dos seus servos, quando vir que a força deles se esvaiu e que ninguém sobrou, nem escravo nem livre."
+          },
+          {
+            "ref": "Romanos 8.33-34",
+            "text": "Quem fará alguma acusação contra os escolhidos de Deus? É Deus quem os justifica. Quem os condenará? Foi Cristo Jesus que morreu; e mais, que ressuscitou e está à direita de Deus, e também intercede por nós."
+          },
+          {
+            "ref": "Hebreus 7.25",
+            "text": "Portanto ele é capaz de salvar definitivamente aqueles que, por meio dele, aproximam-se de Deus, pois vive sempre para interceder por eles."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O salmo é feito de frases de outros textos. A Palavra de Deus ecoa dentro de si mesma.",
+      "O Deus que faz tudo o que lhe agrada escolheu se agradar de um povo.",
+      "Bendizem israelitas, sacerdotes, levitas e todos os que temem ao Senhor. Ninguém fica de fora do louvor."
+    ],
+    "questions": [
+      "A soberania de Deus traz medo ou paz ao seu coração? Por quê?",
+      "Como é saber que você é \"tesouro pessoal\" de Deus em Cristo?",
+      "Que \"ídolos de prata e ouro\" ainda atraem o seu coração?"
+    ],
+    "application": "Leia em voz alta os versículos 5 a 7 e liste três situações que estão fora do seu controle. Entregue-as ao Deus que faz tudo o que lhe agrada, confiando que ele é bom.",
+    "prayer": "Aleluia! O Senhor é bom e o seu nome é amável. Sei que és grande e fazes tudo o que te agrada, nos céus e na terra. Obrigado porque me escolheste em Cristo como teu tesouro. Livra-me dos ídolos e defende o teu povo. Bendito sejas desde Sião! Amém."
+  },
+  {
+    "day": 169,
+    "theme": "Salmo 136.1-16 · Criação e libertação: o seu amor dura para sempre",
+    "verse": {
+      "text": "Dêem graças ao Senhor, porque ele é bom. O seu amor dura para sempre!",
+      "ref": "Salmos 136.1"
+    },
+    "context": "O Salmo 136 é um cântico responsivo, chamado de \"Grande Hallel\". Cada verso termina com o mesmo refrão: \"O seu amor dura para sempre!\". Provavelmente um líder cantava a primeira parte e o povo respondia. São vinte e seis repetições. A primeira parte começa com três convites: dar graças ao Senhor, \"ao Deus dos deuses\" e \"ao Senhor dos senhores\". Depois passa pela criação: Deus \"com habilidade fez os céus\", estendeu a terra, fez o sol, a lua e as estrelas. Então vai para o êxodo: matou os primogênitos do Egito, tirou Israel \"com mão poderosa e braço forte\", dividiu o mar Vermelho, fez o povo atravessar e lançou o faraó no mar. E conduziu o povo pelo deserto.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O seu amor dura para sempre",
+        "verses": "Salmos 136.1-3",
+        "text": "A palavra traduzida como \"amor\" é o amor leal da aliança, fiel e persistente. O refrão afirma que esse amor está por trás de cada ato de Deus. Ele é Deus dos deuses e Senhor dos senhores, e o seu amor nunca acaba.",
+        "refs": [
+          {
+            "ref": "Jeremias 31.3",
+            "text": "o Senhor lhe apareceu no passado, dizendo: \"Eu a amei com amor eterno; com amor leal a atrai."
+          },
+          {
+            "ref": "Romanos 8.38-39",
+            "text": "Pois estou convencido de que nem morte nem vida, nem anjos nem demônios, nem o presente nem o futuro, nem quaisquer poderes, nem altura nem profundidade, nem qualquer outra coisa na criação será capaz de nos separar do amor de Deus que está em Cristo Jesus, nosso Senhor."
+          },
+          {
+            "ref": "1 João 4.16",
+            "text": "Assim conhecemos o amor que Deus tem por nós e confiamos nesse amor. Deus é amor. Todo aquele que permanece no amor permanece em Deus, e Deus nele."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Com habilidade fez os céus",
+        "verses": "Salmos 136.4-9",
+        "text": "A criação é narrada como obra do amor de Deus. Sol, lua e estrelas não são deuses, mas criaturas que governam o dia e a noite por ordem dele. O salmo segue Gênesis 1 e interpreta a criação como expressão de amor.",
+        "refs": [
+          {
+            "ref": "Gênesis 1.14-18",
+            "text": "Disse Deus: \"Haja luminares no firmamento do céu para separar o dia da noite. Sirvam eles de sinais para marcar estações, dias e anos, e sirvam de luminares no firmamento do céu para iluminar a terra\". E assim foi. Deus fez os dois grandes luminares: o maior para governar o dia e o menor para governar a noite; fez também as estrelas. Deus os colocou no firmamento do céu para iluminar a terra, governar o dia e a noite, e separar a luz das trevas. E Deus viu que ficou bom."
+          },
+          {
+            "ref": "Jeremias 10.12",
+            "text": "Mas foi Deus quem fez a terra com o seu poder, firmou o mundo com a sua sabedoria e estendeu os céus com o seu entendimento."
+          },
+          {
+            "ref": "Provérbios 3.19",
+            "text": "Por sua sabedoria o Senhor lançou os alicerces da terra, por seu entendimento fixou no lugar os céus;"
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Com mão poderosa e braço forte",
+        "verses": "Salmos 136.10-15",
+        "text": "O êxodo é o grande ato de salvação do Antigo Testamento. O mesmo amor que criou o mundo libertou o povo. A salvação em Cristo é o novo êxodo, ato supremo do amor de Deus que nos tira da escravidão.",
+        "refs": [
+          {
+            "ref": "Êxodo 6.6",
+            "text": "\"Por isso, diga aos israelitas: Eu sou o Senhor. Eu os livrarei do trabalho imposto pelos egípcios. Eu os libertarei da escravidão e os resgatarei com braço forte e com poderosos atos de juízo."
+          },
+          {
+            "ref": "Deuteronômio 4.34",
+            "text": "Ou que deus decidiu tirar uma nação do meio de outra para lhe pertencer, com provas, sinais, maravilhas e lutas, com mão poderosa e braço forte, e com feitos temíveis e grandiosos, conforme tudo o que o Senhor fez por vocês no Egito, como vocês viram com os seus próprios olhos?"
+          },
+          {
+            "ref": "Colossenses 1.13-14",
+            "text": "Pois ele nos resgatou do domínio das trevas e nos transportou para o Reino do seu Filho amado, em quem temos a redenção, a saber, o perdão dos pecados."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Um cântico responsivo",
+        "verses": "Salmos 136.1-16",
+        "text": "O salmo foi feito para ser cantado em conjunto. O povo responde, repete e confessa junto. A igreja também confessa a sua fé em comunidade. Quando um conta, todos respondem: o seu amor dura para sempre.",
+        "refs": [
+          {
+            "ref": "2 Crônicas 7.3,6",
+            "text": "Quando todos os israelitas viram o fogo descendo e a glória do Senhor sobre o templo, ajoelharam-se no pavimento, chegando o rosto ao chão, adoraram e deram graças ao Senhor, dizendo: \"Ele é bom; o seu amor dura para sempre\". Os sacerdotes tomaram seus lugares, bem como os levitas, com os instrumentos musicais do Senhor feitos pelo rei Davi para louvar o Senhor cantando: \"O seu amor dura para sempre\". No outro lado, de frente para os levitas, os sacerdotes tocavam suas cornetas. Todo o povo estava de pé."
+          },
+          {
+            "ref": "Esdras 3.11",
+            "text": "Com louvor e ações de graças, cantaram responsivamente ao Senhor: \"Ele é bom; seu amor a Israel dura para sempre\". E todo o povo louvou ao Senhor em alta voz, pois haviam sido lançados os alicerces do templo do Senhor."
+          },
+          {
+            "ref": "Efésios 5.19",
+            "text": "falando entre si com salmos, hinos e cânticos espirituais, cantando e louvando de coração ao Senhor,"
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Vinte e seis vezes o mesmo refrão. Algumas verdades precisam ser repetidas até entrarem no coração.",
+      "Criação e libertação são ligadas pelo mesmo amor. O Deus que fez as estrelas é o que abriu o mar.",
+      "Até o juízo sobre o Egito é contado como expressão de amor pelo povo oprimido."
+    ],
+    "questions": [
+      "Em que área da sua vida você precisa ouvir de novo: \"o seu amor dura para sempre\"?",
+      "Como a criação revela o amor de Deus para você?",
+      "Qual foi o seu \"êxodo\", o momento em que Deus o libertou?"
+    ],
+    "application": "Leia o salmo em voz alta com alguém, como numa leitura responsiva: um lê a primeira parte de cada verso e o outro responde \"O seu amor dura para sempre!\". Depois acrescentem versos sobre a própria história de vocês.",
+    "prayer": "Dou graças a ti, Senhor, porque és bom. O teu amor dura para sempre! Tu fizeste os céus com habilidade e as estrelas para a noite. O teu amor dura para sempre! Com mão poderosa me libertaste em Cristo. O teu amor dura para sempre! Amém."
+  },
+  {
+    "day": 170,
+    "theme": "Salmo 136.17-26 · Memória, herança e alimento",
+    "verse": {
+      "text": "Àquele que se lembrou de nós quando fomos humilhados O seu amor dura para sempre! e nos livrou dos nossos adversários; O seu amor dura para sempre! Àquele que dá alimento a todos os seres vivos. O seu amor dura para sempre!",
+      "ref": "Salmos 136.23-25"
+    },
+    "context": "A segunda parte do Salmo 136 continua a história. Deus \"feriu grandes reis\" e \"matou reis poderosos\", como Seom, rei dos amorreus, e Ogue, rei de Basã. Ele deu a terra deles \"como herança ao seu servo Israel\". Então a história fica pessoal e chega ao presente: \"Àquele que se lembrou de nós quando fomos humilhados\", \"e nos livrou dos nossos adversários\". Talvez seja uma referência ao exílio e à volta. O salmo amplia o olhar: \"Àquele que dá alimento a todos os seres vivos\". O amor de Deus alcança toda a criação, até o pão de cada dia. E termina como começou: \"Dêem graças ao Deus dos céus. O seu amor dura para sempre!\".",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "Lembrou-se de nós quando fomos humilhados",
+        "verses": "Salmos 136.23-24",
+        "text": "Deus se lembra do seu povo na humilhação. Essa memória divina não é só lembrança, mas ação para salvar. Em Cristo, Deus se lembrou de nós quando estávamos perdidos e nos livrou do maior adversário.",
+        "refs": [
+          {
+            "ref": "Lucas 1.48,54",
+            "text": "pois atentou para a humildade da sua serva. De agora em diante, todas as gerações me chamarão bem-aventurada, Ajudou a seu servo Israel, lembrando-se da sua misericórdia"
+          },
+          {
+            "ref": "Romanos 5.6-8",
+            "text": "De fato, no devido tempo, quando ainda éramos fracos, Cristo morreu pelos ímpios. Dificilmente haverá alguém que morra por um justo; pelo homem bom talvez alguém tenha coragem de morrer. Mas Deus demonstra seu amor por nós: Cristo morreu em nosso favor quando ainda éramos pecadores."
+          },
+          {
+            "ref": "Êxodo 2.24-25",
+            "text": "Ouviu Deus o lamento deles e lembrou-se da aliança que fizera com Abraão, Isaque e Jacó. Deus olhou para os israelitas e viu qual era a situação deles."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Alimento a todos os seres vivos",
+        "verses": "Salmos 136.25",
+        "text": "O amor de Deus alcança toda a criação. Ele sustenta animais e pessoas, justos e injustos. Jesus disse que o Pai alimenta as aves e nos ensinou a pedir o pão de cada dia.",
+        "refs": [
+          {
+            "ref": "Mateus 6.11,26",
+            "text": "Dá-nos hoje o nosso pão de cada dia. Observem as aves do céu: não semeiam nem colhem nem armazenam em celeiros; contudo, o Pai celestial as alimenta. Não têm vocês muito mais valor do que elas?"
+          },
+          {
+            "ref": "Salmos 145.15-16",
+            "text": "Os olhos de todos estão voltados para ti, e tu lhes dás o alimento no devido tempo. Abres a tua mão e satisfazes os desejos de todos os seres vivos."
+          },
+          {
+            "ref": "Atos 14.17",
+            "text": "Contudo, não ficou sem testemunho: mostrou sua bondade, dando-lhes chuva do céu e colheitas no tempo certo, concedendo-lhes sustento com fartura e enchendo de alegria os seus corações\"."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "A herança",
+        "verses": "Salmos 136.21-22",
+        "text": "A terra prometida foi dada como herança. Ela aponta para a herança maior que aguarda o povo de Deus: incorruptível, imaculada e guardada nos céus. Os mansos herdarão a terra renovada.",
+        "refs": [
+          {
+            "ref": "1 Pedro 1.3-4",
+            "text": "Bendito seja o Deus e Pai de nosso Senhor Jesus Cristo! Conforme a sua grande misericórdia, ele nos regenerou para uma esperança viva, por meio da ressurreição de Jesus Cristo dentre os mortos, para uma herança que jamais poderá perecer, macular-se ou perder o seu valor. Herança guardada nos céus para vocês"
+          },
+          {
+            "ref": "Mateus 5.5",
+            "text": "Bem-aventurados os humildes, pois eles receberão a terra por herança."
+          },
+          {
+            "ref": "Hebreus 11.8-10",
+            "text": "Pela fé Abraão, quando chamado, obedeceu e dirigiu-se a um lugar que mais tarde receberia como herança, embora não soubesse para onde estava indo. Pela fé peregrinou na terra prometida como se estivesse em terra estranha; viveu em tendas, bem como Isaque e Jacó, co-herdeiros da mesma promessa. Pois ele esperava a cidade que tem alicerces, cujo arquiteto e edificador é Deus."
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Feriu grandes reis",
+        "verses": "Salmos 136.17-20",
+        "text": "Deus derrotou os reis que se opuseram ao seu povo. O juízo sobre os poderosos rebeldes também é obra do seu amor pelos seus. Nenhum poder humano pode impedir o cumprimento das promessas de Deus.",
+        "refs": [
+          {
+            "ref": "Números 21.21-24,33-35",
+            "text": "Israel enviou mensageiros para dizer a Seom, rei dos amorreus: \"Deixa-nos atravessar a tua terra. Não entraremos em nenhuma plantação, em nenhuma vinha, nem beberemos água de poço algum. Passaremos pela estrada do rei até que tenhamos atravessado o teu território\". Seom, porém, não deixou Israel atravessar o seu território. Convocou todo o seu exército e atacou Israel no deserto. Quando chegou a Jaza, lutou contra Israel. Porém Israel o destruiu com a espada e tomou-lhe as terras desde o Arnom até o Jaboque, até o território dos amonitas, pois Jazar estava na fronteira dos amonitas. Depois voltaram e subiram pelo caminho de Basã, e Ogue, rei de Basã, com todo o seu exército, marchou para enfrentá-los em Edrei. Mas o Senhor disse a Moisés: \"Não tenha medo dele, pois eu o entreguei a você, juntamente com todo o seu exército e com a sua terra. Você fará com ele o que fez com Seom, rei dos amorreus, que habitava em Hesbom\". Então eles o derrotaram, bem como os seus filhos e todo o seu exército, não lhes deixando sobrevivente algum. E tomaram posse da terra dele."
+          },
+          {
+            "ref": "Deuteronômio 2.30-33",
+            "text": "Mas Seom, rei de Hesbom, não quis deixar-nos passar; pois o Senhor, o Deus de vocês, tornou-lhe obstinado o espírito e endureceu-lhe o coração, para entregá-lo nas mãos de vocês, como hoje se vê. O Senhor me disse: \"Estou entregando a você Seom e sua terra. Comece a ocupação, tome posse da terra dele! \" Então Seom saiu à batalha contra nós em Jaza, com todo o seu exército. Mas o Senhor, o nosso Deus, entregou-o a nós, e o derrotamos, a ele, aos seus filhos e a todo o seu exército."
+          },
+          {
+            "ref": "Apocalipse 19.15-16",
+            "text": "De sua boca sai uma espada afiada, com a qual ferirá as nações. \"Ele as governará com cetro de ferro\". Ele pisa o lagar do vinho do furor da ira do Deus todo-poderoso. Em seu manto e em sua coxa está escrito este nome: REI DOS REIS E SENHOR DOS SENHORES."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O salmo passa de \"eles\" para \"nós\". A história de Deus se torna a nossa história.",
+      "O mesmo amor que derrotou reis dá alimento aos animais. Nada é grande ou pequeno demais para o amor de Deus.",
+      "O salmo termina no \"Deus dos céus\". Toda a história aponta para cima."
+    ],
+    "questions": [
+      "Quando Deus se lembrou de você num momento de humilhação?",
+      "Você agradece pelo alimento de cada dia como expressão do amor de Deus?",
+      "Que \"reis poderosos\" Deus já derrotou na sua vida?"
+    ],
+    "application": "Escreva a sua versão do Salmo 136 com pelo menos cinco versos sobre a sua vida, cada um terminando com \"O seu amor dura para sempre!\". Leia na próxima refeição como oração de gratidão.",
+    "prayer": "Deus dos céus, tu te lembraste de nós quando fomos humilhados e nos livraste dos adversários. O teu amor dura para sempre! Tu dás alimento a todos os seres vivos e me sustentas cada dia. O teu amor dura para sempre! Dou graças a ti, em Cristo. Amém."
+  },
+  {
+    "day": 171,
+    "theme": "Salmo 137 · Harpas penduradas nos salgueiros",
+    "verse": {
+      "text": "Junto aos rios da Babilônia nós nos sentamos e choramos com saudade de Sião. Ali, nos salgueiros penduramos as nossas harpas; ali os nossos captores pediam-nos canções, os nossos opressores exigiam canções alegres, dizendo: \"Cantem para nós uma das canções de Sião! \" Como poderíamos cantar as canções do Senhor numa terra estrangeira?",
+      "ref": "Salmos 137.1-4"
+    },
+    "context": "O Salmo 137 nasce no exílio babilônico. \"Junto aos rios da Babilônia nós nos sentamos e choramos com saudade de Sião.\" Os músicos do templo penduraram as harpas nos salgueiros. Os captores zombavam: \"Cantem para nós uma das canções de Sião!\". A resposta é uma pergunta dolorosa: \"Como poderíamos cantar as canções do Senhor numa terra estrangeira?\". Então o salmista faz um juramento de memória: \"Que a minha mão direita definhe, ó Jerusalém, se eu me esquecer de ti!\". O final é chocante. Ele pede a Deus que se lembre dos edomitas, que gritavam \"Arrasem-na!\", e declara feliz quem retribuir à Babilônia o mal que fez, com palavras terríveis sobre os seus filhos. É o grito cru de um povo que viu os seus filhos mortos.",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "Como cantar numa terra estrangeira?",
+        "verses": "Salmos 137.1-4",
+        "text": "Há momentos em que a dor impede o canto. O luto e a saudade são reais e a Bíblia lhes dá espaço. Paulo nos manda chorar com os que choram. A fé não exige alegria artificial no exílio.",
+        "refs": [
+          {
+            "ref": "Romanos 12.15",
+            "text": "Alegrem-se com os que se alegram; chorem com os que choram."
+          },
+          {
+            "ref": "Lamentações 1.1-2",
+            "text": "Como está deserta a cidade, antes tão cheia de gente! Como se parece com uma viúva, a que antes era grandiosa entre as nações! A que era a princesa das províncias agora tornou-se uma escrava. Chora amargamente à noite, as lágrimas rolam por seu rosto. De todos os seus amantes nenhum a consola. Todos os seus amigos a traíram; tornaram-se seus inimigos."
+          },
+          {
+            "ref": "Eclesiastes 3.4",
+            "text": "tempo de chorar e tempo de rir, tempo de prantear e tempo de dançar,"
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Saudade de Sião",
+        "verses": "Salmos 137.5-6",
+        "text": "Os exilados juraram não esquecer Jerusalém. A igreja vive como exilada neste mundo, com saudade da cidade de Deus. Não devemos nos acomodar à Babilônia, mas manter viva a esperança da pátria.",
+        "refs": [
+          {
+            "ref": "Hebreus 13.14",
+            "text": "Pois não temos aqui nenhuma cidade permanente, mas buscamos a que há de vir."
+          },
+          {
+            "ref": "1 Pedro 1.1,17",
+            "text": "Pedro, apóstolo de Jesus Cristo, aos eleitos de Deus, peregrinos dispersos no Ponto, na Galácia, na Capadócia, na província da Ásia e na Bitínia, Uma vez que vocês chamam Pai aquele que julga imparcialmente as obras de cada um, portem-se com temor durante a jornada terrena de vocês."
+          },
+          {
+            "ref": "Jeremias 29.4-7",
+            "text": "Assim diz o Senhor dos Exércitos, o Deus de Israel, a todos os exilados, que deportei de Jerusalém para a Babilônia: \"Construam casas e habitem nelas; plantem jardins e comam de seus frutos. Casem-se e tenham filhos e filhas; escolham mulheres para casar-se com seus filhos e dêem as suas filhas em casamento, para que também tenham filhos e filhas. Multipliquem-se e não diminuam. Busquem a prosperidade da cidade para a qual eu os deportei e orem ao Senhor em favor dela, porque a prosperidade de vocês depende da prosperidade dela\"."
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Lembra-te, Senhor",
+        "verses": "Salmos 137.7-9",
+        "text": "As palavras finais são o grito de vítimas de crueldade extrema. O salmista pede que Deus faça justiça, ecoando a lei de retribuição. Apocalipse mostra a queda de Babilônia como juízo de Deus. O juízo pertence a Deus, não às vítimas.",
+        "refs": [
+          {
+            "ref": "Apocalipse 18.6,20",
+            "text": "Retribuam-lhe na mesma moeda; paguem-lhe em dobro pelo que fez; misturem para ela uma porção dupla no seu próprio cálice. Celebre o que se deu com ela, ó céus! Celebrem, ó santos, apóstolos e profetas! Deus a julgou, retribuindo-lhe o que ela fez a vocês ’ \"."
+          },
+          {
+            "ref": "Obadias 10-15",
+            "text": "Por causa da violenta matança que você fez contra o seu irmão Jacó, você será coberto de vergonha e eliminado para sempre. No dia em que você ficou por perto, quando estrangeiros roubaram os bens dele, e estranhos entraram por suas portas e lançaram sortes sobre Jerusalém, você fez exatamente como eles. Você não devia ter olhado com satisfação o dia da desgraça de seu irmão; nem ter se alegrado com a destruição do povo de Judá; não devia ter falado com arrogância no dia da sua aflição. Não devia ter entrado pelas portas do meu povo no dia da sua calamidade; nem devia ter ficado alegre com o sofrimento dele no dia da sua ruína; nem ter roubado a riqueza dele no dia da sua desgraça. Não devia ter esperado nas encruzilhadas, para matar os que conseguiram escapar; nem ter entregado os sobreviventes no dia da sua aflição. “Pois o dia do SENHOR está próximo para todas as nações. Como você fez, assim lhe será feito. A maldade que você praticou recairá sobre você."
+          },
+          {
+            "ref": "Jeremias 51.24",
+            "text": "\"Retribuirei à Babilônia e a todos os que vivem na Babilônia por toda a maldade que fizeram em Sião diante dos olhos de vocês\", declara o Senhor."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Da vingança à cruz",
+        "verses": "Salmos 137.8-9",
+        "text": "A Bíblia registra este clamor sem nos mandar repeti-lo como prática. Jesus nos ensinou a amar os inimigos e orou pelos que o crucificavam. Na cruz, o justo sofreu a violência e a transformou em perdão. A justiça de Deus foi satisfeita ali.",
+        "refs": [
+          {
+            "ref": "Lucas 23.34",
+            "text": "Jesus disse: \"Pai, perdoa-lhes, pois não sabem o que estão fazendo\". Então eles dividiram as roupas dele, tirando sortes."
+          },
+          {
+            "ref": "Mateus 5.43-45",
+            "text": "\"Vocês ouviram o que foi dito: ‘Ame o seu próximo e odeie o seu inimigo’. Mas eu lhes digo: Amem os seus inimigos e orem por aqueles que os perseguem, para que vocês venham a ser filhos de seu Pai que está nos céus. Porque ele faz raiar o seu sol sobre maus e bons e derrama chuva sobre justos e injustos."
+          },
+          {
+            "ref": "Romanos 12.19-21",
+            "text": "Amados, nunca procurem vingar-se, mas deixem com Deus a ira, pois está escrito: \"Minha é a vingança; eu retribuirei\", diz o Senhor. Pelo contrário: \"Se o seu inimigo tiver fome, dê-lhe de comer; se tiver sede, dê-lhe de beber. Fazendo isso, você amontoará brasas vivas sobre a cabeça dele\". Não se deixem vencer pelo mal, mas vençam o mal com o bem."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "As harpas penduradas são uma imagem de luto sincero. Deus não exige que cantemos quando o coração está partido.",
+      "A memória de Jerusalém mantinha viva a identidade do povo no exílio.",
+      "O final deste salmo é duro. Ele mostra a profundidade da dor humana e a nossa necessidade da cruz."
+    ],
+    "questions": [
+      "Há alguma \"harpa pendurada\" na sua vida, algo que a dor silenciou?",
+      "Como manter viva a saudade da pátria celestial sem se acomodar ao mundo?",
+      "Como a cruz de Cristo transforma o desejo de vingança?"
+    ],
+    "application": "Ore por refugiados e exilados, que vivem longe da terra natal. Se você guarda um desejo de vingança, entregue-o hoje a Deus por escrito e ore pelo seu ofensor, pedindo que a justiça de Deus prevaleça.",
+    "prayer": "Senhor, há momentos em que não consigo cantar. Tu entendes as harpas penduradas. Guarda viva em mim a saudade da tua cidade. Entrego a ti a minha dor e o meu desejo de justiça. Obrigado porque Jesus transformou a violência em perdão. Amém."
+  },
+  {
+    "day": 172,
+    "theme": "Salmo 138 · Ele completará o que começou",
+    "verse": {
+      "text": "Ainda que eu passe por angústias, tu me preservas a vida da ira dos meus inimigos; estendes a tua mão direita e me livras. O Senhor cumprirá o seu propósito para comigo! Teu amor, Senhor, permanece para sempre; não abandones as obras das tuas mãos!",
+      "ref": "Salmos 138.7-8"
+    },
+    "context": "O Salmo 138 abre a última coleção de salmos de Davi (138 a 145). É um cântico de gratidão de todo o coração: \"Eu te louvarei, Senhor, de todo o coração; diante dos deuses cantarei louvores a ti\". Davi agradece pelo amor e pela fidelidade de Deus, que exaltou \"acima de todas as coisas o teu nome e a tua palavra\". \"Quando clamei, tu me respondeste; deste-me força e coragem.\" Ele vê os reis da terra louvando a Deus. Então afirma algo importante: \"Embora esteja nas alturas, o Senhor olha para os humildes\". Mesmo em angústia, Deus preserva a vida. E termina com uma certeza: \"O Senhor cumprirá o seu propósito para comigo! Teu amor, Senhor, permanece para sempre; não abandones as obras das tuas mãos!\".",
+    "doctrines": [
+      {
+        "topic": "salvacao",
+        "title": "Cumprirá o seu propósito",
+        "verses": "Salmos 138.8",
+        "text": "Deus termina o que começa. Ele não abandona as obras das suas mãos. Paulo tinha a mesma certeza: aquele que começou boa obra em vocês vai completá-la até o dia de Cristo Jesus.",
+        "refs": [
+          {
+            "ref": "Filipenses 1.6",
+            "text": "Estou convencido de que aquele que começou boa obra em vocês, vai completá-la até o dia de Cristo Jesus."
+          },
+          {
+            "ref": "Romanos 8.29-30",
+            "text": "Pois aqueles que de antemão conheceu, também os predestinou para serem conformes à imagem de seu Filho, a fim de que ele seja o primogênito entre muitos irmãos. E aos que predestinou, também chamou; aos que chamou, também justificou; aos que justificou, também glorificou."
+          },
+          {
+            "ref": "Hebreus 12.2",
+            "text": "tendo os olhos fitos em Jesus, autor e consumador da nossa fé. Ele, pela alegria que lhe fora proposta, suportou a cruz, desprezando a vergonha, e assentou-se à direita do trono de Deus."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "O teu nome e a tua palavra",
+        "verses": "Salmos 138.2",
+        "text": "Deus exaltou a sua palavra junto com o seu nome. A palavra de Deus revela quem ele é e é tão confiável quanto ele mesmo. Quem confia na Palavra confia em Deus.",
+        "refs": [
+          {
+            "ref": "Isaías 55.10-11",
+            "text": "Assim como a chuva e a neve descem dos céus e não voltam para ele sem regarem a terra e fazerem-na brotar e florescer, para ela produzir semente para o semeador e pão para o que come, assim também ocorre com a palavra que sai da minha boca: Ela não voltará para mim vazia, mas fará o que desejo e atingirá o propósito para o qual a enviei."
+          },
+          {
+            "ref": "João 1.1",
+            "text": "No princípio era aquele que é a Palavra. Ele estava com Deus, e era Deus."
+          },
+          {
+            "ref": "Números 23.19",
+            "text": "Deus não é homem para que minta, nem filho de homem para que se arrependa. Acaso ele fala, e deixa de agir? Acaso promete, e deixa de cumprir?"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Olha para os humildes",
+        "verses": "Salmos 138.6",
+        "text": "Deus está nas alturas, mas atento aos humildes, e reconhece de longe os arrogantes. A grandeza de Deus se mostra na sua atenção aos pequenos. Ele dá graça aos humildes.",
+        "refs": [
+          {
+            "ref": "Isaías 57.15",
+            "text": "Pois assim diz o Alto e Sublime, que vive para sempre, e cujo nome é santo: \"Habito num lugar alto e santo, mas habito também com o contrito e humilde de espírito, para dar novo ânimo ao espírito do humilde e novo alento ao coração do contrito."
+          },
+          {
+            "ref": "Lucas 1.48-52",
+            "text": "pois atentou para a humildade da sua serva. De agora em diante, todas as gerações me chamarão bem-aventurada, pois o Poderoso fez grandes coisas em meu favor; santo é o seu nome. A sua misericórdia estende-se aos que o temem, de geração em geração. Ele realizou poderosos feitos com seu braço; dispersou os que são soberbos no mais íntimo do coração. Derrubou governantes dos seus tronos, mas exaltou os humildes."
+          },
+          {
+            "ref": "Tiago 4.6",
+            "text": "Mas ele nos concede graça maior. Por isso diz a Escritura: \"Deus se opõe aos orgulhosos, mas concede graça aos humildes\"."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Todos os reis da terra",
+        "verses": "Salmos 138.4-5",
+        "text": "Davi vê o dia em que os reis da terra louvarão a Deus por causa das suas promessas. Isso aponta para o reino universal de Cristo, quando os reis trarão a sua glória à cidade de Deus.",
+        "refs": [
+          {
+            "ref": "Isaías 60.3",
+            "text": "As nações virão à sua luz e os reis ao fulgor do sua alvorecer."
+          },
+          {
+            "ref": "Apocalipse 21.24",
+            "text": "As nações andarão em sua luz, e os reis da terra lhe trarão a sua glória."
+          },
+          {
+            "ref": "Salmos 72.11",
+            "text": "Inclinem-se diante dele todos os reis, e sirvam-no todas as nações."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Deste-me força e coragem.\" A resposta de Deus nem sempre muda a situação, mas muda quem a enfrenta.",
+      "Somos \"obras das tuas mãos\". Deus não abandona o que fez.",
+      "Davi louva \"de todo o coração\". Meio coração não basta para um Deus tão fiel."
+    ],
+    "questions": [
+      "Que \"obra\" Deus começou em você e você teme que ele não termine?",
+      "Como Deus tem dado força e coragem nas suas angústias?",
+      "Você louva a Deus de todo o coração ou com reservas?"
+    ],
+    "application": "Escreva uma área em que você sente que Deus ainda não terminou a obra: caráter, família, ministério. Ore Salmos 138.8 sobre ela todos os dias desta semana.",
+    "prayer": "Eu te louvarei, Senhor, de todo o coração. Quando clamei, tu me respondeste e me deste força. Embora estejas nas alturas, olhas para os humildes. Tu cumprirás o teu propósito para comigo. O teu amor permanece para sempre; não abandones a obra das tuas mãos. Amém."
+  },
+  {
+    "day": 173,
+    "theme": "Salmo 139 · Conhecido por inteiro",
+    "verse": {
+      "text": "Tu criaste o íntimo do meu ser e me teceste no ventre de minha mãe. Eu te louvo porque me fizeste de modo especial e admirável. Tuas obras são maravilhosas! Disso tenho plena certeza.",
+      "ref": "Salmos 139.13-14"
+    },
+    "context": "O Salmo 139 é uma das reflexões mais profundas da Bíblia sobre Deus e o ser humano. Começa com o conhecimento de Deus: \"Senhor, tu me sondas e me conheces\". Ele sabe quando me sento e me levanto, conhece os pensamentos e as palavras antes que cheguem à língua. \"Tal conhecimento é maravilhoso demais.\" Depois vem a presença: \"Para onde poderia eu escapar do teu Espírito?\". Nem céus, nem sepultura, nem a extremidade do mar, nem as trevas escondem de Deus. Então a criação: \"Tu criaste o íntimo do meu ser e me teceste no ventre de minha mãe\". \"Eu te louvo porque me fizeste de modo especial e admirável.\" Deus viu o embrião e escreveu os dias. O salmo termina pedindo: \"Sonda-me, ó Deus, e conhece o meu coração\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Tu me sondas e me conheces",
+        "verses": "Salmos 139.1-6",
+        "text": "Deus é onisciente: conhece cada ação, pensamento e palavra. Esse conhecimento não é frio, mas pessoal e amoroso. Ser conhecido por inteiro e amado assim mesmo é o que todo ser humano busca.",
+        "refs": [
+          {
+            "ref": "Hebreus 4.13",
+            "text": "Nada, em toda a criação, está oculto aos olhos de Deus. Tudo está descoberto e exposto diante dos olhos daquele a quem havemos de prestar contas."
+          },
+          {
+            "ref": "Jeremias 17.10",
+            "text": "\"Eu sou o Senhor que sonda o coração e examina a mente, para recompensar a cada um de acordo com a sua conduta, de acordo com as suas obras. \""
+          },
+          {
+            "ref": "João 21.17",
+            "text": "Pela terceira vez, ele lhe disse: \"Simão, filho de João, você me ama? \" Pedro ficou magoado por Jesus lhe ter perguntado pela terceira vez \"Você me ama? \" e lhe disse: \"Senhor, tu sabes todas as coisas e sabes que te amo\". Disse-lhe Jesus: \"Cuide das minhas ovelhas."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Para onde fugir do teu Espírito?",
+        "verses": "Salmos 139.7-12",
+        "text": "Deus é onipresente pelo seu Espírito. Não há lugar, altura, profundidade ou escuridão onde ele não esteja. Para quem foge, isso é alarmante; para quem confia, é o maior consolo: \"mesmo ali a tua mão direita me guiará\".",
+        "refs": [
+          {
+            "ref": "Jeremias 23.23-24",
+            "text": "\"Sou eu apenas um Deus de perto\", pergunta o Senhor, \"e não também um Deus de longe? Poderá alguém esconder-se sem que eu o veja? \", pergunta o Senhor. \"Não sou eu aquele que enche os céus e a terra? \", pergunta o Senhor."
+          },
+          {
+            "ref": "Jonas 1.3,17",
+            "text": "Mas Jonas fugiu da presença do Senhor, dirigindo-se para Társis. Desceu à cidade de Jope, onde encontrou um navio que se destinava àquele porto. Depois de pagar a passagem, embarcou para Társis, para fugir do Senhor. Então o Senhor fez com que um grande peixe engolisse Jonas, e ele ficou dentro do peixe três dias e três noites."
+          },
+          {
+            "ref": "Atos 17.27-28",
+            "text": "Deus fez isso para que os homens o buscassem e talvez, tateando, pudessem encontrá-lo, embora não esteja longe de cada um de nós. ‘Pois nele vivemos, nos movemos e existimos’, como disseram alguns dos poetas de vocês: ‘Também somos descendência dele’."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Modo especial e admirável",
+        "verses": "Salmos 139.13-16",
+        "text": "Cada vida humana é tecida por Deus desde o ventre. Ele vê o embrião e conhece os dias. Isso fundamenta a dignidade de toda vida humana, desde a concepção, e dá a cada pessoa um valor que não depende de capacidade ou aparência.",
+        "refs": [
+          {
+            "ref": "Jeremias 1.5",
+            "text": "\"Antes de formá-lo no ventre eu o escolhi; antes de você nascer, eu o separei e o designei profeta às nações\"."
+          },
+          {
+            "ref": "Gênesis 1.27",
+            "text": "Criou Deus o homem à sua imagem, à imagem de Deus o criou; homem e mulher os criou."
+          },
+          {
+            "ref": "Jó 10.8-12",
+            "text": "\"Foram as tuas mãos que me formaram e me fizeram. Irás agora voltar-te e destruir-me? Lembra-te de que me moldaste como o barro, e agora me farás voltar ao pó? Acaso não me despejaste como leite e não me coalhaste como queijo? Não me vestiste de pele e carne e não me juntaste com ossos e tendões? Deste-me vida e foste bondoso para comigo, e na tua providência cuidaste do meu espírito."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Sonda-me, ó Deus",
+        "verses": "Salmos 139.23-24",
+        "text": "Depois de reconhecer que Deus o conhece, Davi pede para ser examinado. Ele não quer esconder nada. O caminho da santificação passa por permitir que Deus revele o que ofende e nos dirija pelo caminho eterno.",
+        "refs": [
+          {
+            "ref": "Salmos 19.12-14",
+            "text": "Quem pode discernir os próprios erros? Absolve-me dos que desconheço! Também guarda o teu servo dos pecados intencionais; que eles não me dominem! Então serei íntegro, inocente de grande transgressão. Que as palavras da minha boca e a meditação do meu coração sejam agradáveis a ti, Senhor, minha Rocha e meu Resgatador!"
+          },
+          {
+            "ref": "1 Coríntios 4.4-5",
+            "text": "Embora em nada minha consciência me acuse, nem por isso justifico a mim mesmo; o Senhor é quem me julga. Portanto, não julguem nada antes da hora devida; esperem até que o Senhor venha. Ele trará à luz o que está oculto nas trevas e manifestará as intenções dos corações. Nessa ocasião, cada um receberá de Deus a sua aprovação."
+          },
+          {
+            "ref": "Lamentações 3.40",
+            "text": "Examinemos e submetamos à prova os nossos caminhos, e depois voltemos ao Senhor."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Deus conhece as minhas palavras antes que eu as diga. Não preciso impressioná-lo, só ser sincero.",
+      "\"Nem as trevas são escuras para ti.\" Não existe escuridão tão densa que impeça Deus de me ver.",
+      "Davi começa com \"tu me sondas\" e termina com \"sonda-me\". Saber que Deus nos conhece leva a pedir que ele nos examine."
+    ],
+    "questions": [
+      "Ser conhecido por Deus por inteiro traz medo ou paz para você?",
+      "Você já tentou fugir de Deus? O que aconteceu?",
+      "Como este salmo muda a forma de você ver o próprio corpo e a vida de outras pessoas?"
+    ],
+    "application": "Ore os versos 23 e 24 em silêncio e peça que Deus mostre algo que o ofende. Leia também os versos 13 e 14 diante do espelho e agradeça a Deus pela forma como ele o fez.",
+    "prayer": "Senhor, tu me sondas e me conheces. Não posso fugir do teu Espírito, e não quero. Tu me teceste no ventre da minha mãe; eu te louvo porque me fizeste de modo admirável. Sonda-me, ó Deus, e conhece o meu coração. Vê se há em mim algo que te ofende e guia-me pelo caminho eterno. Amém."
+  },
+  {
+    "day": 174,
+    "theme": "Salmo 140 · Veneno de víbora nos lábios",
+    "verse": {
+      "text": "Sei que o Senhor defenderá a causa do necessitado e fará justiça aos pobres. Com certeza os justos darão graças ao teu nome, e os homens íntegros viverão na tua presença.",
+      "ref": "Salmos 140.12-13"
+    },
+    "context": "O Salmo 140 é uma oração por proteção contra pessoas violentas e caluniadoras. \"Livra-me, Senhor, dos maus; protege-me dos violentos.\" Eles tramam no coração e provocam guerra. Davi descreve as palavras deles: \"Afiam a língua como a da serpente; veneno de víbora está em seus lábios\". Paulo citaria este verso em Romanos 3. Os arrogantes armaram redes e ciladas no caminho de Davi. Mas ele faz uma declaração: \"Eu declaro ao Senhor: Tu és o meu Deus\". Deus é o \"meu salvador poderoso\", que protege a cabeça \"no dia da batalha\". Davi pede que a maldade dos ímpios recaia sobre eles. E termina com confiança: \"Sei que o Senhor defenderá a causa do necessitado e fará justiça aos pobres\".",
+    "doctrines": [
+      {
+        "topic": "pecado",
+        "title": "Veneno de víbora",
+        "verses": "Salmos 140.3",
+        "text": "Paulo cita este verso em Romanos 3 ao mostrar que todos estão debaixo do pecado. O veneno nas palavras não é só dos outros; está no coração humano caído. A língua revela a corrupção interior.",
+        "refs": [
+          {
+            "ref": "Romanos 3.13-14",
+            "text": "\"Suas gargantas são um túmulo aberto; com suas línguas enganam\". \"Veneno de serpentes está em seus lábios\". \"Suas bocas estão cheias de maldição e amargura\"."
+          },
+          {
+            "ref": "Tiago 3.8",
+            "text": "a língua, porém, ninguém consegue domar. É um mal incontrolável, cheio de veneno mortífero."
+          },
+          {
+            "ref": "Mateus 15.18-19",
+            "text": "Mas as coisas que saem da boca vêm do coração, e são essas que tornam o homem ‘impuro’. Pois do coração saem os maus pensamentos, os homicídios, os adultérios, as imoralidades sexuais, os roubos, os falsos testemunhos e as calúnias."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Tu és o meu Deus",
+        "verses": "Salmos 140.6-7",
+        "text": "Diante do perigo, Davi faz uma declaração pessoal de fé. Deus é seu salvador poderoso que protege a cabeça no dia da batalha. Paulo fala do capacete da salvação. A proteção de Deus é pessoal.",
+        "refs": [
+          {
+            "ref": "Efésios 6.17",
+            "text": "Usem o capacete da salvação e a espada do Espírito, que é a palavra de Deus."
+          },
+          {
+            "ref": "Salmos 18.2",
+            "text": "O Senhor é a minha rocha, a minha fortaleza e o meu libertador; o meu Deus é o meu rochedo, em quem me refugio. Ele é o meu escudo e o poder que me salva, a minha torre alta."
+          },
+          {
+            "ref": "Isaías 59.17",
+            "text": "Usou a justiça como couraça, pôs na cabeça o capacete da salvação; vestiu-se de vingança e envolveu-se no zelo como numa capa."
+          }
+        ]
+      },
+      {
+        "topic": "condenacao",
+        "title": "Recaia sobre a cabeça deles",
+        "verses": "Salmos 140.9-11",
+        "text": "O mal que os ímpios planejam volta contra eles. Deus permite que o pecado se torne o próprio castigo. Os difamadores e violentos não se estabelecerão. A justiça de Deus é certa, ainda que demore.",
+        "refs": [
+          {
+            "ref": "Provérbios 26.27",
+            "text": "Quem faz uma cova, nela cairá; se alguém rola uma pedra, esta rolará de volta sobre ele."
+          },
+          {
+            "ref": "Ester 7.10",
+            "text": "Assim Hamã morreu na forca que tinha preparado para Mardoqueu; e a ira do rei se acalmou."
+          },
+          {
+            "ref": "Gálatas 6.7",
+            "text": "Não se deixem enganar: de Deus não se zomba. Pois o que o homem semear, isso também colherá."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "A causa do necessitado",
+        "verses": "Salmos 140.12-13",
+        "text": "Deus defende os necessitados e faz justiça aos pobres. Os justos viverão na sua presença. Esta é a esperança dos oprimidos: há um Deus que toma o lado deles e os recebe em sua casa para sempre.",
+        "refs": [
+          {
+            "ref": "Salmos 9.18",
+            "text": "Mas os pobres nunca serão esquecidos, nem se frustrará a esperança dos necessitados."
+          },
+          {
+            "ref": "Lucas 6.20-21",
+            "text": "Olhando para os seus discípulos, ele disse: \"Bem-aventurados vocês os pobres, pois a vocês pertence o Reino de Deus. Bem-aventurados vocês, que agora têm fome, pois serão satisfeitos. Bem-aventurados vocês, que agora choram, pois haverão de rir."
+          },
+          {
+            "ref": "Apocalipse 21.3-4",
+            "text": "Ouvi uma forte voz que vinha do trono e dizia: \"Agora o tabernáculo de Deus está com os homens, com os quais ele viverá. Eles serão os seus povos; o próprio Deus estará com eles e será o seu Deus. Ele enxugará dos seus olhos toda lágrima. Não haverá mais morte, nem tristeza, nem choro, nem dor, pois a antiga ordem já passou\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "A língua da serpente lembra a primeira tentação no Éden. O veneno das palavras é antigo.",
+      "\"Tu és o meu Deus.\" Às vezes a oração mais poderosa é a mais simples.",
+      "O salmo termina não com a queda dos maus, mas com os justos vivendo na presença de Deus."
+    ],
+    "questions": [
+      "Há algum veneno nas suas próprias palavras que precisa ser tratado?",
+      "Como você reage quando é alvo de palavras maldosas?",
+      "Você tem defendido a causa dos necessitados como Deus faz?"
+    ],
+    "application": "Examine as conversas desta semana: houve algo dito com \"veneno\"? Peça perdão a Deus e, se necessário, a quem foi ferido. Ore também por alguém que está sendo caluniado.",
+    "prayer": "Senhor, livra-me dos maus e dos violentos, e livra-me também do veneno das minhas próprias palavras. Tu és o meu Deus, meu salvador poderoso, que protege a minha cabeça no dia da batalha. Sei que defenderás a causa do necessitado. Que eu viva na tua presença. Amém."
+  },
+  {
+    "day": 175,
+    "theme": "Salmo 141 · Oração como incenso",
+    "verse": {
+      "text": "Seja a minha oração como incenso diante de ti, e o levantar das minhas mãos, como a oferta da tarde. Coloca, Senhor, uma guarda à minha boca; vigia a porta de meus lábios.",
+      "ref": "Salmos 141.2-3"
+    },
+    "context": "O Salmo 141 é uma oração da tarde. Davi pede: \"Seja a minha oração como incenso diante de ti, e o levantar das minhas mãos, como a oferta da tarde\". O incenso subia no templo como símbolo da oração. Depois ele pede proteção para a própria boca: \"Coloca, Senhor, uma guarda à minha boca; vigia a porta de meus lábios\". Pede também pelo coração: \"Não permitas que o meu coração se volte para o mal\", e para não participar dos banquetes dos malfeitores. Prefere a correção de um justo à aprovação do ímpio: \"Fira-me o justo com amor leal e me repreenda\". Por fim, fixa os olhos em Deus: \"Mas os meus olhos estão fixos em ti, ó Soberano Senhor; em ti me refugio\".",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Como incenso diante de ti",
+        "verses": "Salmos 141.2",
+        "text": "A oração é comparada ao incenso que sobe a Deus. Em Apocalipse, as taças de incenso são as orações dos santos. Toda oração sincera chega diante do trono como um perfume agradável.",
+        "refs": [
+          {
+            "ref": "Apocalipse 5.8",
+            "text": "Ao recebê-lo, os quatro seres viventes e os vinte e quatro anciãos prostraram-se diante do Cordeiro. Cada um deles tinha uma harpa e taças de ouro cheias de incenso, que são as orações dos santos;"
+          },
+          {
+            "ref": "Apocalipse 8.3-4",
+            "text": "Outro anjo, que trazia um incensário de ouro, aproximou-se e se colocou de pé junto ao altar. A ele foi dado muito incenso para oferecer com as orações de todos os santos sobre o altar de ouro diante do trono. E da mão do anjo subiu diante de Deus a fumaça do incenso juntamente com as orações dos santos."
+          },
+          {
+            "ref": "Lucas 1.9-10",
+            "text": "Ele foi escolhido por sorteio, de acordo com o costume do sacerdócio, para entrar no santuário do Senhor e oferecer incenso. Chegando a hora de oferecer incenso, o povo todo estava orando do lado de fora."
+          }
+        ]
+      },
+      {
+        "topic": "pecado",
+        "title": "Uma guarda à minha boca",
+        "verses": "Salmos 141.3-4",
+        "text": "Davi sabe que não consegue controlar sozinho a língua e o coração. Ele pede que Deus vigie a porta dos lábios. O domínio da língua é sinal de maturidade, e o coração precisa ser guardado porque dele procedem as fontes da vida.",
+        "refs": [
+          {
+            "ref": "Tiago 1.26",
+            "text": "Se alguém se considera religioso, mas não refreia a sua língua, engana-se a si mesmo. Sua religião não tem valor algum!"
+          },
+          {
+            "ref": "Tiago 3.2",
+            "text": "Todos tropeçamos de muitas maneiras. Se alguém não tropeça no falar, tal homem é perfeito, sendo também capaz de dominar todo o seu corpo."
+          },
+          {
+            "ref": "Provérbios 4.23",
+            "text": "Acima de tudo, guarde o seu coração, pois dele depende toda a sua vida."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Fira-me o justo",
+        "verses": "Salmos 141.5",
+        "text": "Receber correção é sinal de sabedoria. Davi prefere a repreensão de um justo à bajulação dos ímpios. Leais são as feridas feitas pelo amigo. O sábio ama quem o corrige.",
+        "refs": [
+          {
+            "ref": "Provérbios 27.6",
+            "text": "Quem fere por amor mostra lealdade, mas o inimigo multiplica beijos."
+          },
+          {
+            "ref": "Provérbios 9.8-9",
+            "text": "Não repreenda o zombador, caso contrário ele o odiará; repreenda o sábio, e ele o amará. Instrua o homem sábio, e ele será ainda mais sábio; ensine o homem justo, e ele aumentará o seu saber."
+          },
+          {
+            "ref": "Gálatas 6.1",
+            "text": "Irmãos, se alguém for surpreendido em algum pecado, vocês, que são espirituais deverão restaurá-lo com mansidão. Cuide-se, porém, cada um para que também não seja tentado."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Os meus olhos estão fixos em ti",
+        "verses": "Salmos 141.8",
+        "text": "No meio das armadilhas, Davi não olha para os perigos, mas para Deus. A segurança vem de fixar o olhar nele. Hebreus nos chama a correr olhando firmemente para Jesus, autor e consumador da fé.",
+        "refs": [
+          {
+            "ref": "Hebreus 12.1-2",
+            "text": "Portanto, também nós, uma vez que estamos rodeados por tão grande nuvem de testemunhas, livremo-nos de tudo o que nos atrapalha e do pecado que nos envolve, e corramos com perseverança a corrida que nos é proposta, tendo os olhos fitos em Jesus, autor e consumador da nossa fé. Ele, pela alegria que lhe fora proposta, suportou a cruz, desprezando a vergonha, e assentou-se à direita do trono de Deus."
+          },
+          {
+            "ref": "Isaías 26.3",
+            "text": "Tu guardarás em perfeita paz aquele cujo propósito está firme, porque em ti confia."
+          },
+          {
+            "ref": "2 Crônicas 20.12",
+            "text": "Ó nosso Deus, não irás tu julgá-los? Pois não temos força para enfrentar esse exército imenso que está nos atacando. Não sabemos o que fazer, mas os nossos olhos se voltam para ti\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O incenso sobe devagar e perfuma o ambiente. A oração também transforma o lugar onde é feita.",
+      "Davi pede guarda para a boca antes de pedir proteção contra os inimigos. O maior perigo às vezes está em nós.",
+      "Aceitar correção é difícil, mas é um presente de quem nos ama."
+    ],
+    "questions": [
+      "As suas orações sobem a Deus como incenso ou têm sido raras e apressadas?",
+      "Que palavras você precisa que Deus \"vigie\" na porta dos seus lábios?",
+      "Você aceita a correção de pessoas justas que o amam?"
+    ],
+    "application": "Faça hoje uma oração da tarde, num horário fixo, usando o versículo 2. Antes de uma conversa difícil, ore o versículo 3. Agradeça a alguém que já o corrigiu com amor.",
+    "prayer": "Senhor, seja a minha oração como incenso diante de ti, e o levantar das minhas mãos como a oferta da tarde. Coloca uma guarda à minha boca. Não deixes o meu coração se voltar para o mal. Dá-me humildade para receber correção. Os meus olhos estão fixos em ti. Amém."
+  },
+  {
+    "day": 176,
+    "theme": "Salmo 142 · Ninguém se importa comigo",
+    "verse": {
+      "text": "Olha para a minha direita e vê; ninguém se preocupa comigo. Não tenho abrigo seguro; ninguém se importa com a minha vida. Clamo a ti, Senhor, e digo: \"Tu és o meu refúgio; és tudo o que tenho que na terra dos viventes.",
+      "ref": "Salmos 142.4-5"
+    },
+    "context": "O título situa o Salmo 142 quando Davi estava na caverna, fugindo de Saul. Ele está sozinho e encurralado. \"Em alta voz clamo ao Senhor.\" \"Derramo diante dele o meu lamento.\" Davi confia mesmo desanimado: \"Quando o meu espírito se desanima, és tu quem conhece o caminho que devo seguir\". Então descreve a solidão com dor: \"Olha para a minha direita e vê; ninguém se preocupa comigo. Não tenho abrigo seguro; ninguém se importa com a minha vida\". O lugar à direita era o do defensor, e estava vazio. Mas Davi encontra o que precisa: \"Tu és o meu refúgio; és tudo o que tenho\". Ele pede libertação \"da prisão\" e imagina os justos ao seu redor celebrando a bondade de Deus.",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "Ninguém se importa comigo",
+        "verses": "Salmos 142.4",
+        "text": "A solidão é uma das dores mais profundas. Davi, ungido rei, se sentiu completamente sozinho. A Bíblia leva a sério o abandono. Paulo também escreveu: \"ninguém apareceu para me apoiar; todos me abandonaram\".",
+        "refs": [
+          {
+            "ref": "2 Timóteo 4.16-17",
+            "text": "Na minha primeira defesa, ninguém apareceu para me apoiar; todos me abandonaram. Que isso não lhes cobrado. Mas o Senhor permaneceu ao meu lado e me deu forças, para que por mim a mensagem fosse plenamente proclamada, e todos os gentios a ouvissem. E eu fui libertado da boca do leão."
+          },
+          {
+            "ref": "Salmos 88.18",
+            "text": "Tiraste de mim os meus amigos e os meus companheiros; as trevas são a minha única companhia."
+          },
+          {
+            "ref": "1 Reis 19.10",
+            "text": "Ele respondeu: \"Tenho sido muito zeloso pelo Senhor, Deus dos Exércitos. Os israelitas rejeitaram a tua aliança, quebraram os teus altares, e mataram os teus profetas à espada. Sou o único que sobrou, e agora também estão procurando matar-me\"."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "És tudo o que tenho",
+        "verses": "Salmos 142.5",
+        "text": "Quando tudo falta, Deus é suficiente. Ele é refúgio e porção. Os levitas não tinham terra porque o Senhor era a sua herança. Quem tem Deus tem tudo o que realmente precisa.",
+        "refs": [
+          {
+            "ref": "Lamentações 3.24",
+            "text": "Digo a mim mesmo: A minha porção é o Senhor; portanto, nele porei a minha esperança."
+          },
+          {
+            "ref": "Números 18.20",
+            "text": "Disse ainda o Senhor a Arão: \"Você não terá herança na terra deles, nem terá porção entre eles; eu sou a sua porção e a sua herança entre os israelitas."
+          },
+          {
+            "ref": "Salmos 73.25-26",
+            "text": "A quem tenho nos céus senão a ti? E na terra, nada mais desejo além de estar junto a ti. O meu corpo e o meu coração poderão fraquejar, mas Deus é a força do meu coração e a minha herança para sempre."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Sozinho na caverna",
+        "verses": "Salmos 142.4,6",
+        "text": "Jesus experimentou abandono ainda maior: os discípulos fugiram, e na cruz ele clamou ao Pai. Por isso ele pode estar ao lado de todos os que se sentem sem ninguém. Ele prometeu nunca nos deixar.",
+        "refs": [
+          {
+            "ref": "Mateus 26.56",
+            "text": "Mas tudo isso aconteceu para que se cumprissem as Escrituras dos profetas\". Então todos os discípulos o abandonaram e fugiram."
+          },
+          {
+            "ref": "Hebreus 13.5",
+            "text": "Conservem-se livres do amor ao dinheiro e contentem-se com o que vocês têm, porque Deus mesmo disse: \"Nunca o deixarei, nunca o abandonarei\"."
+          },
+          {
+            "ref": "João 16.32",
+            "text": "Aproxima-se a hora, e já chegou, quando vocês serão espalhados cada um para a sua casa. Vocês me deixarão sozinho. Mas, eu não estou sozinho, pois meu Pai está comigo."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Os justos se reunirão à minha volta",
+        "verses": "Salmos 142.7",
+        "text": "Davi espera que a solidão termine em comunhão. De fato, logo depois muitos se juntaram a ele na caverna de Adulão. Deus usa a sua igreja para cercar os solitários e celebrar juntos a sua bondade.",
+        "refs": [
+          {
+            "ref": "1 Samuel 22.1-2",
+            "text": "Davi fugiu da cidade de Gate e foi para a caverna de Adulão. Quando seus irmãos e a família de seu pai souberam disso, foram até lá para encontrá-lo. Também juntaram-se a ele todos os que estavam em dificuldades, os endividados e os descontentes; e ele se tornou o líder deles. Havia cerca de quatrocentos homens com ele."
+          },
+          {
+            "ref": "Salmos 68.6",
+            "text": "Deus dá um lar aos solitários, liberta os presos para a prosperidade, mas os rebeldes vivem em terra árida."
+          },
+          {
+            "ref": "Hebreus 10.24-25",
+            "text": "E consideremo-nos uns aos outros para incentivar-nos ao amor e às boas obras. Não deixemos de reunir-nos como igreja, segundo o costume de alguns, mas encorajemo-nos uns aos outros, ainda mais quando vocês vêem que se aproxima o Dia."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Davi não esconde a solidão. Ele a derrama diante de Deus.",
+      "\"Tu conheces o caminho.\" Mesmo quando eu não sei para onde ir, Deus sabe.",
+      "A caverna não foi o fim. Deus transformou a solidão de Davi em comunidade."
+    ],
+    "questions": [
+      "Você já sentiu que ninguém se importava com você? O que fez?",
+      "Pode dizer a Deus com sinceridade: \"És tudo o que tenho\"?",
+      "Quem ao seu redor pode estar se sentindo sozinho na caverna?"
+    ],
+    "application": "Se você se sente só, derrame hoje esse sentimento diante de Deus e procure uma pessoa da igreja para conversar. Se não, procure alguém que pode estar isolado e faça contato hoje.",
+    "prayer": "Senhor, em alta voz clamo a ti. Quando o meu espírito se desanima, tu conheces o meu caminho. Às vezes parece que ninguém se importa comigo, mas tu és o meu refúgio e tudo o que tenho. Liberta-me da prisão e cerca-me dos teus filhos. Amém."
+  },
+  {
+    "day": 177,
+    "theme": "Salmo 143 · Terra árida, sede de Deus",
+    "verse": {
+      "text": "Estendo as minhas mãos para ti; como a terra árida, tenho sede de ti. Pausa Apressa-te em responder-me, Senhor! O meu espírito se abate. Não escondas de mim o teu rosto, ou serei como os que descem à cova. Faze-me ouvir do teu amor leal pela manhã, pois em ti confio. Mostra-me o caminho que devo seguir, pois a ti elevo a minha alma.",
+      "ref": "Salmos 143.6-8"
+    },
+    "context": "O Salmo 143 é o último dos sete salmos penitenciais. Davi pede que Deus o ouça \"por tua fidelidade e por tua justiça\". Mas logo reconhece: \"não leves o teu servo a julgamento, pois ninguém é justo diante de ti\". O inimigo o esmagou e o fez morar nas trevas. \"O meu espírito se desanima; o meu coração está em pânico.\" O que ele faz? Lembra: \"Eu me recordo dos tempos antigos; medito em todas as tuas obras\". E se estende para Deus: \"Estendo as minhas mãos para ti; como a terra árida, tenho sede de ti\". Pede que Deus fale cedo: \"Faze-me ouvir do teu amor leal pela manhã\". E faz um pedido precioso: \"Ensina-me a fazer a tua vontade, pois tu és o meu Deus; que o teu bondoso Espírito me conduza por terreno plano\".",
+    "doctrines": [
+      {
+        "topic": "pecado",
+        "title": "Ninguém é justo diante de ti",
+        "verses": "Salmos 143.2",
+        "text": "Paulo cita este verso para mostrar que ninguém será justificado pelas obras da lei. Se Deus nos julgasse pelos nossos méritos, ninguém escaparia. Por isso precisamos da justiça que vem de Deus pela fé em Cristo.",
+        "refs": [
+          {
+            "ref": "Romanos 3.20",
+            "text": "Portanto, ninguém será declarado justo diante dele baseando-se na obediência à lei, pois é mediante a lei que nos tornamos plenamente conscientes do pecado."
+          },
+          {
+            "ref": "Gálatas 2.16",
+            "text": "sabemos que o ninguém é justificado pela prática da lei, mas mediante a fé em Jesus Cristo. Assim, nós também cremos em Cristo Jesus para sermos justificados pela fé em Cristo, e não pela prática da lei, porque pela prática da lei ninguém será justificado."
+          },
+          {
+            "ref": "Jó 9.2",
+            "text": "\"Bem sei que isso é verdade. Mas como pode o mortal ser justo diante de Deus?"
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Por tua justiça",
+        "verses": "Salmos 143.1,11",
+        "text": "Davi pede livramento pela justiça de Deus, não pela sua. Parece contraditório, mas é o centro do Evangelho: a justiça de Deus em Cristo justifica o pecador que crê. Deus é justo e justificador.",
+        "refs": [
+          {
+            "ref": "Romanos 3.21-26",
+            "text": "Mas agora se manifestou uma justiça que provém de Deus, independente da lei, da qual testemunham a Lei e os Profetas, justiça de Deus mediante a fé em Jesus Cristo para todos os que crêem. Não há distinção, pois todos pecaram e estão destituídos da glória de Deus, sendo justificados gratuitamente por sua graça, por meio da redenção que há em Cristo Jesus. Deus o ofereceu como sacrifício para propiciação mediante a fé, pelo seu sangue, demonstrando a sua justiça. Em sua tolerância, havia deixado impunes os pecados anteriormente cometidos; mas, no presente, demonstrou a sua justiça, a fim de ser justo e justificador daquele que tem fé em Jesus."
+          },
+          {
+            "ref": "Romanos 1.17",
+            "text": "Porque no evangelho é revelada a justiça de Deus, uma justiça que do princípio ao fim é pela fé, como está escrito: \"O justo viverá pela fé\"."
+          },
+          {
+            "ref": "2 Coríntios 5.21",
+            "text": "Deus tornou pecado por nós aquele que não tinha pecado, para que nele nos tornássemos justiça de Deus."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "O teu bondoso Espírito me conduza",
+        "verses": "Salmos 143.10",
+        "text": "Davi pede que o Espírito de Deus o ensine e o guie. O Espírito é bom e leva por terreno plano. Paulo diz que os que são guiados pelo Espírito de Deus são filhos de Deus.",
+        "refs": [
+          {
+            "ref": "Romanos 8.14",
+            "text": "porque todos os que são guiados pelo Espírito de Deus são filhos de Deus."
+          },
+          {
+            "ref": "Gálatas 5.16,25",
+            "text": "Por isso digo: vivam pelo Espírito, e de modo nenhum satisfarão os desejos da carne. Se vivemos pelo Espírito, andemos também pelo Espírito."
+          },
+          {
+            "ref": "Neemias 9.20",
+            "text": "Deste o teu bom Espírito para instruí-los. Não retiveste o teu maná que os alimentava, e deste-lhes água para matar a sede."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Como a terra árida",
+        "verses": "Salmos 143.6",
+        "text": "A alma humana tem sede de Deus como a terra seca tem sede de chuva. Essa sede é sinal de que fomos feitos para ele. Jesus promete saciar os que têm fome e sede de justiça.",
+        "refs": [
+          {
+            "ref": "Mateus 5.6",
+            "text": "Bem-aventurados os que têm fome e sede de justiça, pois serão satisfeitos."
+          },
+          {
+            "ref": "Salmos 63.1",
+            "text": "Ó Deus, tu és o meu Deus, eu te busco intensamente; a minha alma tem sede de ti! Todo o meu ser anseia por ti, numa terra seca, exausta e sem água."
+          },
+          {
+            "ref": "João 4.14",
+            "text": "mas quem beber da água que eu lhe der nunca mais terá sede. Pelo contrário, a água que eu lhe der se tornará nele uma fonte de água a jorrar para a vida eterna\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Davi pede para não ser julgado e, ao mesmo tempo, apela à justiça de Deus. Só a cruz resolve essa tensão.",
+      "Quando o presente está escuro, ele olha para o passado e medita nas obras de Deus.",
+      "\"Ensina-me a fazer a tua vontade.\" Não só \"mostra-me\", mas \"ensina-me a fazer\"."
+    ],
+    "questions": [
+      "Você tem buscado ser aceito por Deus pelas suas obras ou pela justiça de Cristo?",
+      "O que você faz quando o seu espírito se desanima?",
+      "Você está aberto a ser ensinado e conduzido pelo Espírito?"
+    ],
+    "application": "Amanhã cedo, antes de qualquer outra coisa, ore o versículo 8: \"Faze-me ouvir do teu amor leal pela manhã\". Depois leia um trecho da Bíblia buscando essa palavra de amor.",
+    "prayer": "Senhor, não me leves a julgamento, pois ninguém é justo diante de ti. Salva-me pela tua justiça em Cristo. Estendo as mãos para ti; como a terra árida, tenho sede de ti. Faze-me ouvir do teu amor pela manhã. Ensina-me a fazer a tua vontade, e que o teu bondoso Espírito me conduza. Amém."
+  },
+  {
+    "day": 178,
+    "theme": "Salmo 144 · Um sopro que Deus treina",
+    "verse": {
+      "text": "Senhor, que é o homem para que te importes com ele, ou o filho do homem para que por ele te interesses? O homem é como um sopro; seus dias são como uma sombra passageira.",
+      "ref": "Salmos 144.3-4"
+    },
+    "context": "O Salmo 144 é um salmo real de Davi, que retoma partes do Salmo 18. Começa com louvor ao Deus que treina: \"Bendito seja o Senhor, a minha Rocha, que treina as minhas mãos para a guerra\". Deus é aliado, fortaleza, torre, libertador e escudo. Então Davi se espanta: \"Senhor, que é o homem para que te importes com ele?\". \"O homem é como um sopro; seus dias são como uma sombra passageira.\" Mesmo assim, Deus se importa. Davi pede que Deus desça dos céus e o livre de estrangeiros de \"lábios mentirosos\". Promete: \"Cantarei uma nova canção a ti\". O salmo termina com uma visão de paz: filhos viçosos, celeiros cheios, rebanhos multiplicados e ruas sem gritos de aflição. \"Como é feliz o povo cujo Deus é o Senhor!\"",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "Que é o homem?",
+        "verses": "Salmos 144.3-4",
+        "text": "O ser humano é um sopro, uma sombra que passa. E mesmo assim Deus se importa com ele. A pergunta do Salmo 8 volta aqui com mais humildade. A dignidade humana não vem da nossa grandeza, mas da atenção de Deus.",
+        "refs": [
+          {
+            "ref": "Salmos 8.3-5",
+            "text": "Quando contemplo os teus céus, obra dos teus dedos, a lua e as estrelas que ali firmaste, pergunto: Que é o homem, para que com ele te importes? E o filho do homem, para que com ele te preocupes? Tu o fizeste um pouco menor do que os seres celestiais e o coroaste de glória e de honra."
+          },
+          {
+            "ref": "Hebreus 2.6-9",
+            "text": "mas alguém em certo lugar testemunhou, dizendo: \"Que é o homem, para que com ele te importes? E o filho do homem, para que com ele te preocupes? Tu o fizeste um pouco menor do que os anjos e o coroaste de glória e de honra; tudo sujeitaste debaixo dos seus pés\". Ao lhe sujeitar todas as coisas, nada deixou que não lhe estivesse sujeito. Agora, porém, ainda não vemos que todas as coisas lhe estejam sujeitas. Vemos, todavia, aquele que por um pouco foi feito menor do que os anjos, Jesus, coroado de honra e glória por ter sofrido a morte, para que, pela graça de Deus, em favor de todos, experimentasse a morte."
+          },
+          {
+            "ref": "Jó 7.17",
+            "text": "\"Que é o homem, para que lhe dês importância e atenção,"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Que treina as minhas mãos",
+        "verses": "Salmos 144.1-2",
+        "text": "Deus não só luta por Davi; ele o prepara para lutar. Deus capacita o seu povo para as tarefas que dá. Hoje, a nossa batalha é espiritual, e Deus nos dá a armadura e a força para ela.",
+        "refs": [
+          {
+            "ref": "Efésios 6.10-13",
+            "text": "Finalmente, fortaleçam-se no Senhor e no seu forte poder. Vistam toda a armadura de Deus, para poderem ficar firmes contra as ciladas do diabo, pois a nossa luta não é contra pessoas, mas contra os poderes e autoridades, contra os dominadores deste mundo de trevas, contra as forças espirituais do mal nas regiões celestiais. Por isso, vistam toda a armadura de Deus, para que possam resistir no dia mau e permanecer inabaláveis, depois de terem feito tudo."
+          },
+          {
+            "ref": "2 Coríntios 10.3-5",
+            "text": "Pois, embora vivamos como homens, não lutamos segundo os padrões humanos. As armas com as quais lutamos não são humanas; pelo contrário, são poderosas em Deus para destruir fortalezas. Destruímos argumentos e toda pretensão que se levanta contra o conhecimento de Deus, e levamos cativo todo pensamento, para torná-lo obediente a Cristo."
+          },
+          {
+            "ref": "2 Timóteo 2.3-4",
+            "text": "Suporte comigo os sofrimentos, como bom soldado de Cristo Jesus. Nenhum soldado se deixa envolver pelos negócios da vida civil, já que deseja agradar aquele que o alistou."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Estende os céus e desce",
+        "verses": "Salmos 144.5-7",
+        "text": "Davi pede que Deus desça dos céus para salvá-lo. Isaías também pediu: \"Ah, se rompesses os céus e descesses!\". Na encarnação, Deus desceu de fato. Jesus veio do céu para nos livrar das águas profundas.",
+        "refs": [
+          {
+            "ref": "Isaías 64.1",
+            "text": "Ah, se rompesses os céus e descesses! Os montes tremeriam diante de ti!"
+          },
+          {
+            "ref": "João 3.13",
+            "text": "Ninguém jamais subiu ao céu, a não ser aquele que veio do céu: o Filho do homem."
+          },
+          {
+            "ref": "João 6.38",
+            "text": "Pois desci do céu, não para fazer a minha vontade, mas para fazer a vontade daquele que me enviou."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Não haverá gritos de aflição",
+        "verses": "Salmos 144.12-15",
+        "text": "A visão final é de paz, fartura e famílias florescendo. É um retrato do reino de Deus. A promessa final é que não haverá mais morte, nem tristeza, nem choro, nem dor. Feliz o povo cujo Deus é o Senhor.",
+        "refs": [
+          {
+            "ref": "Apocalipse 21.4",
+            "text": "Ele enxugará dos seus olhos toda lágrima. Não haverá mais morte, nem tristeza, nem choro, nem dor, pois a antiga ordem já passou\"."
+          },
+          {
+            "ref": "Isaías 65.19-23",
+            "text": "Por Jerusalém me regozijarei e em meu povo terei prazer; nunca mais se ouvirão nela voz de pranto e choro de tristeza. \"Nunca mais haverá nela uma criança que viva poucos dias, e um idoso que não complete os seus anos de idade; quem morrer aos cem anos ainda será jovem, e quem não chegar aos cem será maldito. Construirão casas e nelas habitarão; plantarão vinhas e comerão do seu fruto. Já não construirão casas para outros ocuparem, nem plantarão para outros comerem. Pois o meu povo terá vida longa como as árvores; os meus escolhidos esbanjarão o fruto do seu trabalho. Não labutarão inutilmente, nem gerarão filhos para a infelicidade; pois serão um povo abençoado pelo Senhor, eles e os seus descendentes."
+          },
+          {
+            "ref": "Miquéias 4.4",
+            "text": "Todo homem poderá sentar-se debaixo da sua videira e debaixo da sua figueira, e ninguém os incomodará, pois assim falou o Senhor dos Exércitos."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Davi era rei e guerreiro, mas sabia que era só um sopro. A verdadeira grandeza começa na humildade.",
+      "Deus treina as mãos. Cada desafio pode ser um treinamento.",
+      "A bênção final não é só para o rei, mas para todo o povo. A paz de Deus é comunitária."
+    ],
+    "questions": [
+      "Como a brevidade da vida muda a forma de você ver o cuidado de Deus?",
+      "Para que \"batalha\" Deus tem treinado você ultimamente?",
+      "Como seria a sua família e a sua cidade se fossem um \"povo cujo Deus é o Senhor\"?"
+    ],
+    "application": "Identifique uma luta atual e veja-a como treinamento de Deus. Ore pedindo que ele capacite as suas mãos. Depois ore pela sua cidade usando os versículos 12 a 15.",
+    "prayer": "Bendito sejas, Senhor, minha Rocha, que treinas as minhas mãos. Que é o homem para que te importes com ele? Sou um sopro, mas tu te importas comigo. Obrigado porque desceste em Jesus para me salvar. Feliz o povo cujo Deus é o Senhor! Amém."
+  },
+  {
+    "day": 179,
+    "theme": "Salmo 145 · Bondoso para com todos",
+    "verse": {
+      "text": "O Senhor é misericordioso e compassivo, paciente e transbordante de amor. O Senhor é bom para todos; a sua compaixão alcança todas as suas criaturas.",
+      "ref": "Salmos 145.8-9"
+    },
+    "context": "O Salmo 145 é o último salmo atribuído a Davi e o único com o título \"Um cântico de louvor\". É um acróstico: cada verso começa com uma letra do alfabeto hebraico. Davi promete: \"Todos os dias te bendirei\". \"Grande é o Senhor e digno de ser louvado; sua grandeza não tem limites.\" As gerações contarão umas às outras os feitos de Deus. Então ele resume o caráter de Deus: \"O Senhor é misericordioso e compassivo, paciente e transbordante de amor. O Senhor é bom para todos\". O reino de Deus é eterno. \"O Senhor ampara todos os que caem e levanta todos os que estão prostrados.\" \"Os olhos de todos estão voltados para ti.\" E uma promessa preciosa: \"O Senhor está perto de todos os que o invocam\".",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Misericordioso e compassivo",
+        "verses": "Salmos 145.8-9,17",
+        "text": "Davi repete a revelação de Êxodo 34 e acrescenta: Deus é bom para todos e a sua compaixão alcança todas as criaturas. A bondade de Deus é universal na sua providência, mesmo para os que não o conhecem.",
+        "refs": [
+          {
+            "ref": "Êxodo 34.6",
+            "text": "E passou diante de Moisés, proclamando: \"Senhor, Senhor, Deus compassivo e misericordioso, paciente, cheio de amor e de fidelidade,"
+          },
+          {
+            "ref": "Mateus 5.45",
+            "text": "para que vocês venham a ser filhos de seu Pai que está nos céus. Porque ele faz raiar o seu sol sobre maus e bons e derrama chuva sobre justos e injustos."
+          },
+          {
+            "ref": "Lucas 6.35",
+            "text": "Amem, porém, os seus inimigos, façam-lhes o bem e emprestem a eles, sem esperar receber nada de volta. Então, a recompensa que terão será grande e vocês serão filhos do Altíssimo, porque ele é bondoso para com os ingratos e maus."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "O teu reino é reino eterno",
+        "verses": "Salmos 145.11-13",
+        "text": "Os fiéis anunciam a glória do reino de Deus, que permanece para sempre. Daniel viu um reino que jamais será destruído. Jesus anunciou que o Reino chegou e ensinou a orar: venha o teu Reino.",
+        "refs": [
+          {
+            "ref": "Daniel 7.14",
+            "text": "A ele foram dados autoridade, glória e reino; todos os povos, nações e homens de todas as línguas o adoraram. Seu domínio é um domínio eterno que não acabará, e seu reino jamais será destruído."
+          },
+          {
+            "ref": "Mateus 6.10,13",
+            "text": "Venha o teu Reino; seja feita a tua vontade, assim na terra como no céu. E não nos deixes cair em tentação, mas livra-nos do mal, porque teu é o Reino, o poder e a glória para sempre. Amém’."
+          },
+          {
+            "ref": "Apocalipse 11.15",
+            "text": "O sétimo anjo tocou a sua trombeta, e houve altas vozes no céu que diziam: \"O reino do mundo se tornou de nosso Senhor e do seu Cristo, e ele reinará para todo o sempre\"."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Ampara os que caem",
+        "verses": "Salmos 145.14,18-19",
+        "text": "Deus levanta os caídos e está perto dos que o invocam com sinceridade. Ele ouve o grito por socorro e salva. Todo aquele que invocar o nome do Senhor será salvo.",
+        "refs": [
+          {
+            "ref": "Romanos 10.13",
+            "text": "porque \"todo aquele que invocar o nome do Senhor será salvo\"."
+          },
+          {
+            "ref": "Salmos 37.23-24",
+            "text": "O Senhor firma os passos de um homem, quando a conduta deste o agrada; ainda que tropece, não cairá, pois o Senhor o toma pela mão."
+          },
+          {
+            "ref": "Atos 2.21",
+            "text": "E todo aquele que invocar o nome do Senhor será salvo! ’"
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Uma geração contará à outra",
+        "verses": "Salmos 145.4-7",
+        "text": "A transmissão da fé é responsabilidade de cada geração. Os mais velhos contam, os mais novos proclamam. A igreja é uma corrente de testemunhas que passa adiante a memória dos feitos de Deus.",
+        "refs": [
+          {
+            "ref": "Salmos 78.4-6",
+            "text": "Não os esconderemos dos nossos filhos; contaremos à próxima geração os louváveis feitos do Senhor, o seu poder e as maravilhas que fez. Ele decretou estatutos para Jacó, e em Israel estabeleceu a lei, e ordenou aos nossos antepassados que a ensinassem aos seus filhos, de modo que a geração seguinte a conhecesse, e também os filhos que ainda nasceriam, e eles, por sua vez, contassem aos seus próprios filhos."
+          },
+          {
+            "ref": "2 Timóteo 2.2",
+            "text": "E as coisas que me ouviu dizer na presença de muitas testemunhas, confie a homens fiéis que sejam também capazes de ensinar a outros."
+          },
+          {
+            "ref": "Joel 1.3",
+            "text": "Contem o que aconteceu aos seus filhos, e eles aos seus netos, e os seus netos, à geração seguinte."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Davi louva a Deus de A a Z. O louvor completo usa todas as letras.",
+      "\"Todos os dias te bendirei.\" O louvor não é evento ocasional, mas rotina diária.",
+      "A palavra \"todos\" se repete muitas vezes: todos os que caem, todos os seres vivos, todos os que o invocam. A bondade de Deus é ampla."
+    ],
+    "questions": [
+      "Qual dos atributos de Deus no versículo 8 você mais precisa lembrar hoje?",
+      "Você está caído ou prostrado em alguma área? Como Deus quer levantá-lo?",
+      "A que pessoa da próxima geração você tem contado sobre Deus?"
+    ],
+    "application": "Escreva o seu próprio \"acróstico de louvor\" com as letras do seu nome, cada uma iniciando uma frase sobre Deus. Compartilhe com um jovem ou uma criança e conte um feito de Deus na sua vida.",
+    "prayer": "Eu te exaltarei, meu Deus e meu Rei; todos os dias te bendirei. Tu és misericordioso e compassivo, paciente e transbordante de amor. Ampara-me quando caio e levanta-me quando estou prostrado. Estás perto de todos os que te invocam. Teu reino é eterno. Amém."
+  },
+  {
+    "day": 180,
+    "theme": "Salmo 146 · Não confiem em príncipes",
+    "verse": {
+      "text": "Não confiem em príncipes, em meros mortais, incapazes de salvar. Quando o espírito deles se vai, voltam ao pó; naquele mesmo dia acabam-se os seus planos. Como é feliz aquele cujo auxílio é o Deus de Jacó, cuja esperança está no Senhor, no seu Deus,",
+      "ref": "Salmos 146.3-5"
+    },
+    "context": "O Salmo 146 abre o grande final do Saltério: os cinco últimos salmos começam e terminam com \"Aleluia!\". \"Aleluia! Louve, ó minha alma ao Senhor. Louvarei ao Senhor por toda a minha vida.\" Então vem um aviso: \"Não confiem em príncipes, em meros mortais, incapazes de salvar\". Quando morrem, \"naquele mesmo dia acabam-se os seus planos\". Em contraste: \"Como é feliz aquele cujo auxílio é o Deus de Jacó\", o Criador que \"mantém a sua fidelidade para sempre\". O salmo lista as obras de Deus: defende os oprimidos, alimenta os famintos, liberta os presos, dá vista aos cegos, levanta os abatidos, protege o estrangeiro, sustém o órfão e a viúva. \"O Senhor reina para sempre!\"",
+    "doctrines": [
+      {
+        "topic": "homem",
+        "title": "Incapazes de salvar",
+        "verses": "Salmos 146.3-4",
+        "text": "Líderes humanos, por melhores que sejam, morrem e seus planos acabam. Colocar a esperança final neles é idolatria. Devemos honrar e orar pelas autoridades, mas a salvação não vem delas.",
+        "refs": [
+          {
+            "ref": "Jeremias 17.5",
+            "text": "Assim diz o Senhor: \"Maldito é o homem que confia nos homens, que faz da humanidade mortal a sua força, mas cujo coração se afasta do Senhor."
+          },
+          {
+            "ref": "Isaías 2.22",
+            "text": "Parem de confiar no homem, cuja vida não passa de um sopro em suas narinas. Que valor ele tem?"
+          },
+          {
+            "ref": "1 Timóteo 2.1-2",
+            "text": "Antes de tudo, recomendo que se façam súplicas, orações, intercessões e ação de graças por todos os homens; pelos reis e por todos os que exercem autoridade, para que tenhamos uma vida tranqüila e pacífica, com toda a piedade e dignidade."
+          }
+        ]
+      },
+      {
+        "topic": "cristo",
+        "title": "Dá vista aos cegos",
+        "verses": "Salmos 146.7-9",
+        "text": "A lista de obras de Deus parece a descrição do ministério de Jesus. Ele deu vista aos cegos, libertou os presos, alimentou os famintos e levantou os abatidos. Quando João Batista perguntou se ele era o Messias, Jesus apontou para essas obras.",
+        "refs": [
+          {
+            "ref": "Lucas 4.18-19",
+            "text": "\"O Espírito do Senhor está sobre mim, porque ele me ungiu para pregar boas novas aos pobres. Ele me enviou para proclamar liberdade aos presos e recuperação da vista aos cegos, para libertar os oprimidos e proclamar o ano da graça do Senhor\"."
+          },
+          {
+            "ref": "Mateus 11.4-5",
+            "text": "Jesus respondeu: \"Voltem e anunciem a João o que vocês estão ouvindo e vendo: os cegos vêem, os mancos andam, os leprosos são purificados, os surdos ouvem, os mortos são ressuscitados, e as boas novas são pregadas aos pobres;"
+          },
+          {
+            "ref": "Lucas 7.21-22",
+            "text": "Naquele momento Jesus curou muitos que tinham males, doenças graves e espíritos malignos, e concedeu visão a muitos que eram cegos. Então ele respondeu aos mensageiros: \"Voltem e anunciem a João o que vocês viram e ouviram: os cegos vêem, os aleijados andam, os leprosos são purificados, os surdos ouvem, os mortos são ressuscitados e as boas novas são pregadas aos pobres;"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Mantém a sua fidelidade para sempre",
+        "verses": "Salmos 146.5-6,10",
+        "text": "Diferente dos príncipes que morrem, Deus é Criador e reina para sempre. A sua fidelidade não tem prazo. Por isso a esperança nele é segura. Ele é o mesmo de geração em geração.",
+        "refs": [
+          {
+            "ref": "Lamentações 5.19",
+            "text": "Tu, Senhor, reinas para sempre; teu trono permanece de geração a geração."
+          },
+          {
+            "ref": "Hebreus 13.8",
+            "text": "Jesus Cristo é o mesmo, ontem, hoje e para sempre."
+          },
+          {
+            "ref": "Deuteronômio 7.9",
+            "text": "Saibam, portanto, que o Senhor, o seu Deus, é Deus; ele é o Deus fiel, que mantém a aliança e a bondade por mil gerações daqueles que o amam e guardam os seus mandamentos."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "O estrangeiro, o órfão e a viúva",
+        "verses": "Salmos 146.9",
+        "text": "Deus se importa especialmente com os mais vulneráveis. A igreja que conhece esse Deus reflete o seu cuidado. A religião pura é cuidar dos órfãos e das viúvas e acolher o estrangeiro.",
+        "refs": [
+          {
+            "ref": "Tiago 1.27",
+            "text": "A religião que Deus, o nosso Pai aceita como pura e imaculada é esta: cuidar dos órfãos e das viúvas em suas dificuldades e não se deixar corromper pelo mundo."
+          },
+          {
+            "ref": "Deuteronômio 10.18-19",
+            "text": "Ele defende a causa do órfão e da viúva e ama o estrangeiro, dando-lhe alimento e roupa. Amem os estrangeiros, pois vocês mesmos foram estrangeiros no Egito."
+          },
+          {
+            "ref": "Mateus 25.35-40",
+            "text": "Pois eu tive fome, e vocês me deram de comer; tive sede, e vocês me deram de beber; fui estrangeiro, e vocês me acolheram; necessitei de roupas, e vocês me vestiram; estive enfermo, e vocês cuidaram de mim; estive preso, e vocês me visitaram’. \"Então os justos lhe responderão: ‘Senhor, quando te vimos com fome e te demos de comer, ou com sede e te demos de beber? Quando te vimos como estrangeiro e te acolhemos, ou necessitado de roupas e te vestimos? Quando te vimos enfermo ou preso e fomos te visitar? ’ \"O Rei responderá: ‘Digo-lhes a verdade: o que vocês fizeram a algum dos meus menores irmãos, a mim o fizeram’."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "\"Por toda a minha vida.\" O louvor começa agora e não tem data para terminar.",
+      "Os planos dos príncipes morrem com eles. Os planos de Deus permanecem.",
+      "Cada linha da lista começa com \"o Senhor\". Quem faz tudo isso é ele, não nós."
+    ],
+    "questions": [
+      "Em que \"príncipe\" você tem colocado a sua esperança: um político, um patrão, você mesmo?",
+      "Qual das obras de Deus nos versículos 7 a 9 você mais precisa experimentar hoje?",
+      "Como você pode refletir o cuidado de Deus pelo estrangeiro, pelo órfão e pela viúva?"
+    ],
+    "application": "Faça hoje um gesto concreto por um dos grupos do versículo 9: visite uma viúva, ajude um imigrante ou apoie um projeto com órfãos. Ore também pelas autoridades, sem colocar nelas a sua esperança.",
+    "prayer": "Aleluia! Louvarei ao Senhor por toda a minha vida. Não quero confiar em príncipes, incapazes de salvar. Feliz sou porque o meu auxílio é o Deus de Jacó. Tu dás vista aos cegos, libertas os presos e levantas os abatidos, como Jesus fez. O Senhor reina para sempre! Aleluia!"
+  },
+  {
+    "day": 181,
+    "theme": "Salmo 147 · Quem conta as estrelas cura corações",
+    "verse": {
+      "text": "Só ele cura os de coração quebrantado e cuida das suas feridas. Ele determina o número de estrelas e chama cada uma pelo nome. Grande é o nosso Soberano e tremendo é o seu poder; é impossível medir o seu entendimento.",
+      "ref": "Salmos 147.3-5"
+    },
+    "context": "O Salmo 147 provavelmente foi escrito depois da volta do exílio. \"Aleluia! Como é bom cantar louvores ao nosso Deus!\" Deus \"edifica Jerusalém\" e \"reúne os exilados\". Então vem uma justaposição bonita: \"Só ele cura os de coração quebrantado e cuida das suas feridas. Ele determina o número de estrelas e chama cada uma pelo nome\". O Deus das galáxias é o médico dos corações. Ele cobre o céu de nuvens, dá chuva e alimenta até os filhotes dos corvos. Mas ele não se impressiona com força: \"o Senhor se agrada dos que o temem, dos que colocam a esperança no seu amor leal\". A palavra de Deus corre veloz, traz neve e gelo, e depois os derrete. E Deus revelou a sua palavra a Israel.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "Chama cada estrela pelo nome",
+        "verses": "Salmos 147.4-5",
+        "text": "Deus conhece cada estrela pelo nome, e o seu entendimento é impossível de medir. O mesmo Deus que governa o universo conhece cada ferida do coração. A sua grandeza não o torna distante, mas atento.",
+        "refs": [
+          {
+            "ref": "Isaías 40.26-29",
+            "text": "Ergam os olhos e olhem para as alturas. Quem criou tudo isso? Aquele que põe em marcha cada estrela do seu exército celestial, e a todas chama pelo nome. Tão grande é o seu poder e tão imensa a sua força, que nenhuma delas deixa de comparecer! Por que você reclama, ó Jacó, e por que se queixa, ó Israel: \"O Senhor não se interessa pela minha situação; o meu Deus não considera a minha causa\"? Será que você não sabe? Nunca ouviu falar? O Senhor é o Deus eterno, o Criador de toda a terra. Ele não se cansa nem fica exausto, sua sabedoria é insondável. Ele fortalece ao cansado e dá grande vigor ao que está sem forças."
+          },
+          {
+            "ref": "Mateus 10.29-31",
+            "text": "Não se vendem dois pardais por uma moedinha? Contudo, nenhum deles cai no chão sem o consentimento do Pai de vocês. Até os cabelos da cabeça de vocês estão todos contados. Portanto, não tenham medo; vocês valem mais do que muitos pardais!"
+          },
+          {
+            "ref": "Romanos 11.33",
+            "text": "Ó profundidade da riqueza da sabedoria e do conhecimento de Deus! Quão insondáveis são os seus juízos, e inescrutáveis os seus caminhos!"
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Cura os de coração quebrantado",
+        "verses": "Salmos 147.2-3",
+        "text": "Deus reúne exilados e cura os quebrantados. Jesus leu Isaías na sinagoga e disse que veio curar os quebrantados de coração. A salvação inclui a cura das feridas mais profundas da alma.",
+        "refs": [
+          {
+            "ref": "Isaías 61.1",
+            "text": "O Espírito do Soberano Senhor está sobre mim porque o Senhor ungiu-me para levar boas notícias aos pobres. Enviou-me para cuidar dos que estão com o coração quebrantado, anunciar liberdade aos cativos e libertação das trevas aos prisioneiros,"
+          },
+          {
+            "ref": "Lucas 4.18",
+            "text": "\"O Espírito do Senhor está sobre mim, porque ele me ungiu para pregar boas novas aos pobres. Ele me enviou para proclamar liberdade aos presos e recuperação da vista aos cegos, para libertar os oprimidos"
+          },
+          {
+            "ref": "Salmos 34.18",
+            "text": "O Senhor está perto dos que têm o coração quebrantado e salva os de espírito abatido."
+          }
+        ]
+      },
+      {
+        "topic": "homem",
+        "title": "Não a força do cavalo",
+        "verses": "Salmos 147.10-11",
+        "text": "Deus não se impressiona com força física ou habilidade humana. Ele se agrada de quem o teme e espera no seu amor. O valor humano diante de Deus está na dependência, não na potência.",
+        "refs": [
+          {
+            "ref": "1 Samuel 16.7",
+            "text": "O Senhor, contudo, disse a Samuel: \"Não considere a sua aparência nem sua altura, pois eu o rejeitei. O Senhor não vê como o homem: o homem vê a aparência, mas o Senhor vê o coração\"."
+          },
+          {
+            "ref": "1 Coríntios 1.26-29",
+            "text": "Irmãos, pensem no que vocês eram quando foram chamados. Poucos eram sábios segundo os padrões humanos; poucos eram poderosos; poucos eram de nobre nascimento. Mas Deus escolheu as coisas loucas do mundo para envergonhar os sábios, e escolheu as coisas fracas do mundo para envergonhar as fortes. Ele escolheu as coisas insignificantes do mundo, as desprezadas e as que nada são, para reduzir a nada as que são, para que ninguém se vanglorie diante dele."
+          },
+          {
+            "ref": "Jeremias 9.23-24",
+            "text": "Assim diz o Senhor: \"Não se glorie o sábio em sua sabedoria nem o forte em sua força nem o rico em sua riqueza, mas quem se gloriar, glorie-se nisto: em compreender-me e conhecer-me, pois eu sou o Senhor, e ajo com lealdade, com justiça e com retidão sobre a terra, pois é dessas coisas que me agrado\", declara o Senhor."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Ele revela a sua palavra a Jacó",
+        "verses": "Salmos 147.15-20",
+        "text": "A mesma palavra que comanda a neve e o gelo foi revelada a Israel como lei. Ter a Palavra de Deus é privilégio imenso. Paulo diz que aos judeus foram confiadas as palavras de Deus, e hoje elas foram dadas a todas as nações em Cristo.",
+        "refs": [
+          {
+            "ref": "Romanos 3.1-2",
+            "text": "Que vantagem há então em ser judeu, ou que utilidade há na circuncisão? Muita, em todos os sentidos! Principalmente porque aos judeus foram confiadas as palavras de Deus."
+          },
+          {
+            "ref": "Deuteronômio 4.7-8",
+            "text": "Pois, que grande nação tem um Deus tão próximo como o Senhor, o nosso Deus, sempre que o invocamos? Ou, que grande nação tem decretos e preceitos tão justos como esta lei que estou apresentando a vocês hoje?"
+          },
+          {
+            "ref": "Hebreus 1.1-2",
+            "text": "Há muito tempo Deus falou muitas vezes e de várias maneiras aos nossos antepassados por meio dos profetas, mas nestes últimos dias falou-nos por meio do Filho, a quem constituiu herdeiro de todas as coisas e por meio de quem fez o universo."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Estrelas e corações partidos no mesmo fôlego. Nenhum é grande ou pequeno demais para Deus.",
+      "Deus alimenta até os filhotes de corvo que gritam. Ele ouve o grito dos fracos.",
+      "A palavra que traz o gelo é a que o derrete. Deus tem poder sobre as estações da alma."
+    ],
+    "questions": [
+      "Que ferida do seu coração você precisa entregar ao Deus que cura?",
+      "Em que você tem confiado, em força ou na esperança no amor de Deus?",
+      "Você valoriza o privilégio de ter a Palavra de Deus?"
+    ],
+    "application": "Hoje à noite, olhe para o céu e lembre que Deus chama cada estrela pelo nome. Entregue a ele uma ferida específica do seu coração, pedindo cura. Agradeça pela Bíblia que você tem.",
+    "prayer": "Aleluia! Como é bom cantar louvores a ti! Tu chamas cada estrela pelo nome e curas os de coração quebrantado. Cuida das minhas feridas. Não confio na minha força, mas espero no teu amor leal. Obrigado pela tua palavra revelada. Amém."
+  },
+  {
+    "day": 182,
+    "theme": "Salmo 148 · Coro de toda a criação",
+    "verse": {
+      "text": "moços e moças, velhos e crianças. Louvem todos o nome do Senhor, pois somente o seu nome é exaltado; a sua majestade está acima da terra e dos céus.",
+      "ref": "Salmos 148.12-13"
+    },
+    "context": "O Salmo 148 é um grande coral cósmico. Ele chama primeiro os céus: \"Aleluia! Louvem o Senhor desde os céus\". Anjos, exércitos celestiais, sol, lua, estrelas e \"as águas acima do firmamento\" são convidados a louvar, \"pois ordenou, e eles foram criados\". Depois o salmo desce à terra: serpentes marinhas e profundezas, relâmpagos, granizo, neve, vendavais, montanhas, árvores, animais selvagens e domésticos, aves. Por fim, chega à humanidade: \"reis da terra e todas as nações\", governantes, \"moços e moças, velhos e crianças\". Todos são chamados: \"Louvem todos o nome do Senhor, pois somente o seu nome é exaltado\". O salmo termina com o povo de Deus, \"povo a quem tanto ama\".",
+    "doctrines": [
+      {
+        "topic": "anjos",
+        "title": "Louvem-no todos os seus anjos",
+        "verses": "Salmos 148.2",
+        "text": "Os anjos foram criados para louvar a Deus e servi-lo. Isaías e João os viram adorando continuamente. O louvor da igreja na terra se une ao louvor dos anjos no céu.",
+        "refs": [
+          {
+            "ref": "Apocalipse 5.11-12",
+            "text": "Então olhei e ouvi a voz de muitos anjos, milhares de milhares e milhões de milhões. Eles rodeavam o trono, bem como os seres viventes e os anciãos, e cantavam em alta voz: \"Digno é o Cordeiro que foi morto de receber poder, riqueza, sabedoria, força, honra, glória e louvor! \""
+          },
+          {
+            "ref": "Lucas 2.13-14",
+            "text": "De repente, uma grande multidão do exército celestial apareceu com o anjo, louvando a Deus e dizendo: \"Glória a Deus nas alturas, e paz na terra aos homens aos quais ele concede o seu favor\"."
+          },
+          {
+            "ref": "Hebreus 12.22",
+            "text": "Mas vocês chegaram ao monte Sião, à Jerusalém celestial, à cidade do Deus vivo. Chegaram aos milhares de milhares de anjos em alegre reunião,"
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Pois ordenou, e eles foram criados",
+        "verses": "Salmos 148.5-6",
+        "text": "Toda a criação deve louvor ao Criador porque existe pela sua palavra. Ele estabeleceu as leis da natureza com um decreto que não muda. A ordem do universo é obra da sua palavra.",
+        "refs": [
+          {
+            "ref": "Gênesis 1.3,6",
+            "text": "Disse Deus: \"Haja luz\", e houve luz. Depois disse Deus: \"Haja entre as águas um firmamento que separe águas de águas\"."
+          },
+          {
+            "ref": "Hebreus 11.3",
+            "text": "Pela fé entendemos que o universo foi formado pela palavra de Deus, de modo que o que se vê não foi feito do que é visível."
+          },
+          {
+            "ref": "Colossenses 1.16-17",
+            "text": "pois nele foram criadas todas as coisas nos céus e na terra, as visíveis e as invisíveis, sejam tronos ou soberanias, poderes ou autoridades; todas as coisas foram criadas por ele e para ele. Ele é antes de todas as coisas, e nele tudo subsiste."
+          }
+        ]
+      },
+      {
+        "topic": "igreja",
+        "title": "Moços e moças, velhos e crianças",
+        "verses": "Salmos 148.11-12",
+        "text": "Ninguém está excluído do louvor: reis e pessoas comuns, jovens e idosos, homens e mulheres. A igreja é uma comunidade de todas as gerações. Joel profetizou o Espírito derramado sobre filhos, filhas, jovens e velhos.",
+        "refs": [
+          {
+            "ref": "Joel 2.28-29",
+            "text": "\"E, depois disso, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os velhos terão sonhos, os jovens terão visões. Até sobre os servos e as servas derramarei do meu Espírito naqueles dias."
+          },
+          {
+            "ref": "Atos 2.17-18",
+            "text": "‘Nos últimos dias, diz Deus, derramarei do meu Espírito sobre todos os povos. Os seus filhos e as suas filhas profetizarão, os jovens terão visões, os velhos terão sonhos. Sobre os meus servos e as minhas servas derramarei do meu Espírito naqueles dias, e eles profetizarão."
+          },
+          {
+            "ref": "Mateus 21.15-16",
+            "text": "Mas quando os chefes dos sacerdotes e os mestres da lei viram as coisas maravilhosas que Jesus fazia e as crianças gritando no templo: \"Hosana ao Filho de Davi\", ficaram indignados, e lhe perguntaram: \"Não estás ouvindo o que estas crianças estão dizendo? \" Respondeu Jesus: \"Sim, vocês nunca leram: ‘dos lábios das crianças e dos recém-nascidos suscitaste louvor’? \""
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "Todas as criaturas louvarão",
+        "verses": "Salmos 148.7-13",
+        "text": "O salmo antecipa a visão de Apocalipse 5, onde toda criatura no céu, na terra e no mar louva o Cordeiro. A criação inteira, hoje gemendo, um dia cantará plenamente a glória de Deus.",
+        "refs": [
+          {
+            "ref": "Apocalipse 5.13",
+            "text": "Depois ouvi todas as criaturas existentes no céu, na terra, debaixo da terra e no mar, e tudo o que neles há, que diziam: \"Àquele que está assentado no trono e ao Cordeiro sejam o louvor, a honra, a glória e o poder, para todo o sempre! \""
+          },
+          {
+            "ref": "Romanos 8.21-22",
+            "text": "de que a própria natureza criada será libertada da escravidão da decadência em que se encontra para a gloriosa liberdade dos filhos de Deus. Sabemos que toda a natureza criada geme até agora, como em dores de parto."
+          },
+          {
+            "ref": "Filipenses 2.10-11",
+            "text": "para que ao nome de Jesus se dobre todo joelho, no céu, na terra e debaixo da terra, e toda língua confesse que Jesus Cristo é o Senhor, para a glória de Deus Pai."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O salmo vai do céu mais alto ao fundo do mar. Não há lugar onde o louvor não caiba.",
+      "Vendavais \"cumprem o que ele determina\". Até a tempestade obedece a Deus.",
+      "Velhos e crianças no mesmo coro. O louvor une as gerações."
+    ],
+    "questions": [
+      "Você vê a natureza ao seu redor como um coro louvando a Deus?",
+      "Como a sua igreja inclui todas as gerações no louvor?",
+      "O que significa para você fazer parte de um coro que inclui anjos e estrelas?"
+    ],
+    "application": "Faça um \"passeio de louvor\": observe o céu, as plantas, os animais e as pessoas, e para cada coisa diga \"Louve o Senhor!\". Se puder, louve hoje junto com alguém de outra geração.",
+    "prayer": "Aleluia! Que os céus te louvem, os anjos e as estrelas. Que a terra te louve, os mares, os montes e os animais. Que reis e nações, moços e moças, velhos e crianças louvem o teu nome. Somente o teu nome é exaltado. Junto a minha voz a esse coro, em Cristo. Amém."
+  },
+  {
+    "day": 183,
+    "theme": "Salmo 149 · Deus se agrada do seu povo",
+    "verse": {
+      "text": "O Senhor agrada-se do seu povo; ele coroa de vitória os oprimidos.",
+      "ref": "Salmos 149.4"
+    },
+    "context": "O Salmo 149 chama o povo de Deus a uma celebração: \"Aleluia! Cantem ao Senhor uma nova canção, louvem-no na assembléia dos fiéis\". Israel deve se alegrar \"no seu criador\" e exultar \"no seu rei\". O louvor envolve danças, tamborim e harpa. Então vem o motivo central: \"O Senhor agrada-se do seu povo; ele coroa de vitória os oprimidos\". Os fiéis cantam até em seus leitos. Na segunda parte, o salmo fala de \"Altos louvores\" nos lábios e de \"uma espada de dois gumes\" nas mãos para executar o juízo de Deus sobre as nações rebeldes. Para Israel, isso se referia a guerras históricas. Para a igreja, a espada é a Palavra de Deus, e o juízo final pertence a Cristo.",
+    "doctrines": [
+      {
+        "topic": "deus",
+        "title": "O Senhor se agrada do seu povo",
+        "verses": "Salmos 149.4",
+        "text": "Deus não apenas tolera o seu povo; ele se agrada dele. Sofonias diz que Deus se regozija sobre o seu povo com cânticos. Em Cristo, o Pai olha para nós com o mesmo prazer com que olha para o Filho.",
+        "refs": [
+          {
+            "ref": "Sofonias 3.17",
+            "text": "O Senhor, o seu Deus, está em seu meio, poderoso para salvar. Ele se regozijará em você, com o seu amor a renovará, ele se regozijará em você com brados de alegria\"."
+          },
+          {
+            "ref": "Mateus 3.17",
+            "text": "Então uma voz dos céus disse: \"Este é o meu Filho amado, em quem me agrado\"."
+          },
+          {
+            "ref": "Efésios 1.5-6",
+            "text": "Em amor nos predestinou para sermos adotados como filhos por meio de Jesus Cristo, conforme o bom propósito da sua vontade, para o louvor da sua gloriosa graça, a qual nos deu gratuitamente no Amado."
+          }
+        ]
+      },
+      {
+        "topic": "salvacao",
+        "title": "Coroa de vitória os oprimidos",
+        "verses": "Salmos 149.4-5",
+        "text": "Os humildes e oprimidos recebem a coroa. Deus honra os que confiam nele, não os orgulhosos. Jesus prometeu a coroa da vida aos que forem fiéis até a morte.",
+        "refs": [
+          {
+            "ref": "Apocalipse 2.10",
+            "text": "Não tenha medo do que você está prestes a sofrer. Saibam que o diabo lançará alguns de vocês na prisão para prová-los, e vocês sofrerão perseguição durante dez dias. Seja fiel até a morte, e eu lhe darei a coroa da vida."
+          },
+          {
+            "ref": "Tiago 1.12",
+            "text": "Feliz é o homem que persevera na provação, porque depois de aprovado receberá a coroa da vida que Deus prometeu aos que o amam."
+          },
+          {
+            "ref": "Mateus 5.5",
+            "text": "Bem-aventurados os humildes, pois eles receberão a terra por herança."
+          }
+        ]
+      },
+      {
+        "topic": "escrituras",
+        "title": "Espada de dois gumes",
+        "verses": "Salmos 149.6",
+        "text": "Para a igreja, a espada não é de ferro, mas a Palavra de Deus, mais afiada que qualquer espada de dois gumes. A nossa luta não é contra carne e sangue. Louvor nos lábios e Palavra nas mãos são as armas do povo de Deus.",
+        "refs": [
+          {
+            "ref": "Hebreus 4.12",
+            "text": "Pois a palavra de Deus é viva e eficaz, e mais afiada que qualquer espada de dois gumes; ela penetra ao ponto de dividir alma e espírito, juntas e medulas, e julga os pensamentos e intenções do coração."
+          },
+          {
+            "ref": "Efésios 6.12,17",
+            "text": "pois a nossa luta não é contra pessoas, mas contra os poderes e autoridades, contra os dominadores deste mundo de trevas, contra as forças espirituais do mal nas regiões celestiais. Usem o capacete da salvação e a espada do Espírito, que é a palavra de Deus."
+          },
+          {
+            "ref": "Apocalipse 1.16",
+            "text": "Tinha em sua mão direita sete estrelas, e da sua boca saía uma espada afiada de dois gumes. Sua face era como o sol quando brilha em todo o seu fulgor."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "A sentença escrita",
+        "verses": "Salmos 149.7-9",
+        "text": "O juízo sobre os poderes rebeldes está escrito e será executado. Paulo diz que os santos julgarão o mundo. Mas a execução final pertence a Cristo, que vem com a espada da sua boca. A igreja não faz guerra; aguarda o Juiz.",
+        "refs": [
+          {
+            "ref": "1 Coríntios 6.2",
+            "text": "Vocês não sabem que os santos hão de julgar o mundo? Se vocês hão de julgar o mundo, acaso não são capazes de julgar as causas de menor importância?"
+          },
+          {
+            "ref": "Apocalipse 19.15",
+            "text": "De sua boca sai uma espada afiada, com a qual ferirá as nações. \"Ele as governará com cetro de ferro\". Ele pisa o lagar do vinho do furor da ira do Deus todo-poderoso."
+          },
+          {
+            "ref": "Judas 14-15",
+            "text": "Enoque, o sétimo a partir de Adão, profetizou acerca deles: \"Vejam, o Senhor vem com milhares de milhares de seus santos, para julgar a todos e convencer a todos os ímpios a respeito de todos os atos de impiedade que eles cometeram impiamente e acerca de todas as palavras insolentes que os pecadores ímpios falaram contra ele\"."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "Deus se agrada de nós. Que verdade para quem se sente rejeitado!",
+      "\"Em seus leitos cantem alegremente.\" O louvor pode acontecer antes de dormir e ao acordar.",
+      "Louvor e Palavra andam juntos. Um sem o outro fica incompleto."
+    ],
+    "questions": [
+      "Você consegue crer que Deus se agrada de você em Cristo?",
+      "Qual seria a sua \"nova canção\" a Deus hoje?",
+      "Como você tem usado a \"espada\" da Palavra na sua vida espiritual?"
+    ],
+    "application": "Antes de dormir hoje, cante ou ore em louvor \"no seu leito\". Medite em Sofonias 3.17 e receba a verdade de que Deus se alegra com você em Cristo.",
+    "prayer": "Aleluia! Canto a ti uma nova canção, meu Criador e meu Rei. Obrigado porque te agradas do teu povo e coroas os oprimidos. Que altos louvores estejam nos meus lábios e a tua Palavra nas minhas mãos. Aguardo o dia em que Cristo fará justiça. Aleluia!"
+  },
+  {
+    "day": 184,
+    "theme": "Salmo 150 · Tudo o que tem fôlego",
+    "verse": {
+      "text": "Tudo o que tem vida louve o Senhor! Aleluia!",
+      "ref": "Salmos 150.6"
+    },
+    "context": "O Salmo 150 encerra o Livro V e todo o Saltério. Ele não traz pedidos, lamentos ou explicações, só louvor. São treze ordens de louvar em seis versos. Onde louvar: \"no seu santuário\" e \"no seu poderoso firmamento\", na terra e no céu. Por que louvar: \"pelos seus feitos poderosos\" e \"segundo a imensidão de sua grandeza\". Como louvar: com trombeta, lira, harpa, tamborins, danças, instrumentos de cordas, flautas e címbalos. Todas as formas de música são chamadas. Quem deve louvar: \"Tudo o que tem vida louve o Senhor! Aleluia!\". O livro que começou com \"Como é feliz\" termina com \"Aleluia\". Toda lágrima, pergunta e lamento dos 150 salmos desemboca em louvor.",
+    "doctrines": [
+      {
+        "topic": "igreja",
+        "title": "Louvem com todos os instrumentos",
+        "verses": "Salmos 150.3-5",
+        "text": "O louvor a Deus usa toda a variedade de sons e expressões. Sopro, cordas, percussão e dança: tudo é convidado. A igreja é livre para usar os dons musicais a serviço da adoração, com reverência e alegria.",
+        "refs": [
+          {
+            "ref": "2 Samuel 6.5,14",
+            "text": "Davi e todos os israelitas iam cantando e dançando perante o Senhor, ao som de todo o tipo de instrumentos de pinho, harpas, liras, tamborins, chocalhos e címbalos. Davi, vestindo o colete sacerdotal de linho, foi dançando com todas as suas forças perante o Senhor,"
+          },
+          {
+            "ref": "1 Crônicas 15.16",
+            "text": "Davi também ordenou aos líderes dos levitas que encarregassem os músicos que havia entre eles de cantar músicas alegres, acompanhados por instrumentos musicais: liras, harpas e címbalos sonoros."
+          },
+          {
+            "ref": "Colossenses 3.16",
+            "text": "Habite ricamente em vocês a palavra de Cristo; ensinem e aconselhem-se uns aos outros com toda a sabedoria, e cantem salmos, hinos e cânticos espirituais com gratidão a Deus em seus corações."
+          }
+        ]
+      },
+      {
+        "topic": "deus",
+        "title": "Pela imensidão de sua grandeza",
+        "verses": "Salmos 150.1-2",
+        "text": "Louvamos a Deus pelo que ele faz e pelo que ele é. Os seus feitos revelam a sua grandeza, que é imensa e inesgotável. A eternidade não será suficiente para esgotar os motivos de louvor.",
+        "refs": [
+          {
+            "ref": "Salmos 145.3",
+            "text": "Grande é o Senhor e digno de ser louvado; sua grandeza não tem limites."
+          },
+          {
+            "ref": "Apocalipse 4.11",
+            "text": "\"Tu, Senhor e Deus nosso, és digno de receber a glória, a honra e o poder, porque criaste todas as coisas, e por tua vontade elas existem e foram criadas\"."
+          },
+          {
+            "ref": "Romanos 11.36",
+            "text": "Pois dele, por ele e para ele são todas as coisas. A ele seja a glória para sempre! Amém."
+          }
+        ]
+      },
+      {
+        "topic": "espirito",
+        "title": "Tudo o que tem fôlego",
+        "verses": "Salmos 150.6",
+        "text": "O fôlego de vida veio de Deus na criação, e o mesmo fôlego deve voltar a ele em louvor. O Espírito é o sopro de Deus que dá vida. Enquanto houver fôlego, há motivo e oportunidade para louvar.",
+        "refs": [
+          {
+            "ref": "Gênesis 2.7",
+            "text": "Então o Senhor Deus formou o homem do pó da terra e soprou em suas narinas o fôlego de vida, e o homem se tornou um ser vivente."
+          },
+          {
+            "ref": "Jó 33.4",
+            "text": "O Espírito de Deus me fez; o sopro do Todo-poderoso me dá vida."
+          },
+          {
+            "ref": "Atos 17.25",
+            "text": "Ele não é servido por mãos de homens, como se necessitasse de algo, porque ele mesmo dá a todos a vida, o fôlego e as demais coisas."
+          }
+        ]
+      },
+      {
+        "topic": "escatologia",
+        "title": "O fim de tudo é Aleluia",
+        "verses": "Salmos 150.1-6",
+        "text": "O Saltério passa por lamentos, dúvidas e lágrimas, mas termina em louvor. Assim também a história: Apocalipse mostra a multidão gritando \"Aleluia!\" diante do trono. O destino final de tudo o que vive é glorificar a Deus.",
+        "refs": [
+          {
+            "ref": "Apocalipse 19.1-6",
+            "text": "Depois disso ouvi no céu algo semelhante à voz de uma grande multidão, que exclamava: \"Aleluia! A salvação, a glória e o poder pertencem ao nosso Deus, pois verdadeiros e justos são os seus juízos. Ele condenou a grande prostituta que corrompia a terra com a sua prostituição. Ele cobrou dela o sangue dos seus servos\". E mais uma vez a multidão exclamou: \"Aleluia! A fumaça que dela vem, sobe para todo o sempre\". Os vinte e quatro anciãos e os quatro seres viventes prostraram-se e adoraram a Deus, que estava assentado no trono, e exclamaram: \"Amém, Aleluia! \" Então veio do trono uma voz, conclamando: \"Louvem o nosso Deus, todos vocês, seus servos, vocês que o temem, tanto pequenos como grandes! \" Então ouvi algo semelhante ao som de uma grande multidão, como o estrondo de muitas águas e fortes trovões, que bradava: \"Aleluia! pois reina o Senhor, o nosso Deus, o Todo-poderoso."
+          },
+          {
+            "ref": "Apocalipse 5.13",
+            "text": "Depois ouvi todas as criaturas existentes no céu, na terra, debaixo da terra e no mar, e tudo o que neles há, que diziam: \"Àquele que está assentado no trono e ao Cordeiro sejam o louvor, a honra, a glória e o poder, para todo o sempre! \""
+          },
+          {
+            "ref": "Isaías 66.23",
+            "text": "De uma lua nova a outra e de um sábado a outro, toda a humanidade virá e se inclinará diante de mim\", diz o Senhor."
+          }
+        ]
+      }
+    ],
+    "meditation": [
+      "O último salmo não explica nada; só louva. Há um momento em que as perguntas dão lugar à adoração.",
+      "Céu e terra, instrumentos e danças, tudo o que respira. O louvor de Deus não tem fronteiras.",
+      "Você tem fôlego agora? Então você está incluído no último verso da Bíblia dos salmos."
+    ],
+    "questions": [
+      "Olhando para trás nestes 184 dias, quais salmos mais marcaram você?",
+      "Como o caminho do lamento ao louvor se repetiu na sua própria vida?",
+      "De que forma nova você pode louvar a Deus hoje?"
+    ],
+    "application": "Celebre o fim desta jornada nos Salmos com um tempo especial de louvor: cante, toque um instrumento, dance ou simplesmente diga \"Aleluia!\" com todo o fôlego. Escreva o salmo que mais marcou você e compartilhe com alguém.",
+    "prayer": "Aleluia! Eu te louvo no teu santuário e no teu firmamento, pelos teus feitos poderosos e pela imensidão da tua grandeza. Com tudo o que tenho e com todo o meu fôlego, eu te louvo. Obrigado por me acompanhar em cada salmo, das lágrimas à alegria. Tudo o que tem vida louve o Senhor! Aleluia!"
   }
 ];
