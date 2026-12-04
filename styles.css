@@ -1655,3 +1655,4 @@ a.atlas-cap:hover { border-color: var(--accent); }
 .leitor-controls .leitor-play { flex: 1; }
 .leitor-status { min-height: 14px; margin: 8px 0 0; font-size: 0.625rem; letter-spacing: .06em; color: var(--ink-3); }
 .leitor-lendo { background: color-mix(in oklch, var(--accent) 16%, transparent); border-radius: 4px; box-shadow: 0 0 0 4px color-mix(in oklch, var(--accent) 16%, transparent); }
+.leitor-controls[hidden] { display: none; }

@@ -1,6 +1,8 @@
 // Leitor em voz alta das jornadas, com as vozes do próprio aparelho (Web Speech API, sem custo).
 // Lê o que está na tela do dia, então vale para qualquer modo de devocional.
 (function () {
+  // Não roda nos iframes ocultos que a página de jornadas usa para as estatísticas.
+  if (window.top !== window) return;
   var synth = window.speechSynthesis;
   if (!synth || !window.SpeechSynthesisUtterance) return;
 
@@ -34,9 +36,16 @@
   var MALE = /\bmale|masculin|antonio|antônio|daniel|felipe|julio|júlio|fabio|fábio|donato|humberto|nicolau|valerio|valério|duarte|cristiano|ricardo/i;
   var genderOf = function (v) { return FEMALE.test(v.name) ? 'f' : MALE.test(v.name) ? 'm' : ''; };
   var isBR = function (v) { return /pt[-_]br/i.test(v.lang); };
+  var quality = function (v) {
+    var id = v.name + ' ' + v.voiceURI;
+    if (/espeak|speech-?dispatcher|compact|eloquence/i.test(id)) return 0;
+    if (/natural|neural|premium|enhanced|aprimorad|siri/i.test(id)) return 3;
+    if (/online|google|network/i.test(id) || v.localService === false) return 2;
+    return 1;
+  };
   var voices = function () {
     return synth.getVoices().filter(function (v) { return /^pt/i.test(v.lang); }).sort(function (a, b) {
-      return (isBR(b) - isBR(a)) || (/natural|online|neural/i.test(b.name) - /natural|online|neural/i.test(a.name)) || a.name.localeCompare(b.name);
+      return (isBR(b) - isBR(a)) || (quality(b) - quality(a)) || a.name.localeCompare(b.name);
     });
   };
   var pickVoice = function () {
@@ -46,7 +55,7 @@
     var match = list.filter(function (v) { return genderOf(v) === prefs.gender; })[0];
     if (match) return { voice: match, pitch: 1 };
     // sem voz do gênero pedido: usa a primeira em português e ajusta o tom
-    return { voice: list[0] || null, pitch: prefs.gender === 'm' ? 0.7 : 1.15, fallback: true };
+    return { voice: list[0] || null, pitch: prefs.gender === 'm' ? 0.9 : 1.05, fallback: true };
   };
 
   // ---------- texto ----------
@@ -170,6 +179,15 @@
     if (playing) { halt(); speak(); }
   };
 
+  // Preferências alteradas em outra aba valem aqui também.
+  window.addEventListener('storage', function (e) {
+    if (e.key !== KEY || !e.newValue) return;
+    try { prefs = Object.assign(prefs, JSON.parse(e.newValue)); } catch (err) { return; }
+    Array.prototype.forEach.call(document.querySelectorAll('.leitor [data-part]'), function (c) { c.checked = !!prefs.parts[c.dataset.part]; });
+    var rate = document.querySelector('.leitor [data-f="rate"]'); if (rate) rate.value = String(prefs.rate);
+    renderVoices();
+  });
+
   // ---------- interface ----------
   var root = document.createElement('div');
   root.className = 'leitor';
@@ -195,6 +213,13 @@
     '</div>' +
     '<button type="button" class="leitor-fab" data-a="open" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15v3a2 2 0 0 1-2 2h-2v-7h2a2 2 0 0 1 2 2zM3 15v3a2 2 0 0 0 2 2h2v-7H5a2 2 0 0 0-2 2z"/></svg><span>Ouvir</span></button>';
   document.body.appendChild(root);
+  var settingsOnly = !!document.getElementById('jfilter');
+  if (settingsOnly) {
+    root.querySelector('.leitor-controls').hidden = true;
+    root.querySelector('.leitor-fab span').textContent = 'Voz';
+    root.querySelector('.leitor-head strong').textContent = 'Voz e leitura';
+    root.querySelector('.leitor-status').textContent = 'Vale para todas as jornadas.';
+  }
 
   var el = function (s) { return root.querySelector(s); };
   var panel = el('.leitor-panel'), fab = el('.leitor-fab'), select = el('[data-f="voice"]');
@@ -218,7 +243,7 @@
     el('.leitor-note').textContent = !list.length
       ? 'Nenhuma voz em português encontrada neste aparelho. Instale uma nas configurações de voz do sistema.'
       : pv.fallback ? 'Não identifiquei voz ' + (prefs.gender === 'f' ? 'feminina' : 'masculina') + ' neste aparelho. Usando ' + pv.voice.name + ' com o tom ajustado. Se houver outra na lista, escolha-a.'
-      : 'Voz em uso: ' + pv.voice.name;
+      : 'Voz em uso: ' + pv.voice.name + (quality(pv.voice) ? '' : '. Esta é uma voz sintética simples; instale uma voz melhor no aparelho ou use outro navegador.');
   };
   el('[data-f="rate"]').value = String(prefs.rate);
   renderVoices();
@@ -231,6 +256,7 @@
     if (b.dataset.g) { prefs.gender = b.dataset.g; prefs.voice = ''; renderVoices(); return refresh(false); }
     var a = b.dataset.a;
     if (a === 'open') open(panel.hidden);
+    else if (settingsOnly && a !== 'close' && a !== 'test') return;
     else if (a === 'close') open(false);
     else if (a === 'play') { if (playing) pause(); else play(); }
     else if (a === 'stop') stop('');
@@ -245,7 +271,7 @@
   });
   root.addEventListener('change', function (e) {
     var t = e.target;
-    if (t.dataset.part) { prefs.parts[t.dataset.part] = t.checked; return refresh(true); }
+    if (t.dataset.part) { prefs.parts[t.dataset.part] = t.checked; refresh(true); if (settingsOnly) update('Salvo para todas as jornadas.'); return; }
     if (t.dataset.f === 'voice') { prefs.voice = t.value; renderVoices(); return refresh(false); }
     if (t.dataset.f === 'rate') { prefs.rate = +t.value; return refresh(false); }
   });
@@ -255,7 +281,7 @@
 
   // O botão só aparece na tela do dia; trocar de dia ou de aba encerra a leitura.
   setInterval(function () {
-    var has = !!document.querySelector('.reader');
+    var has = settingsOnly || !!document.querySelector('.reader');
     if (root.hidden === has) root.hidden = !has;
     if (queue.length && dayNow() !== dayKey) stop('');
   }, 600);
