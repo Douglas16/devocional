@@ -30,10 +30,13 @@
   };
 
   function get() {
+    var link = window.LectioDeepLink;
+    if (link && link.mode) return link.mode;
     try { return localStorage.getItem(KEY) || 'classico'; } catch (e) { return 'classico'; }
   }
 
   function set(mode) {
+    if (window.LectioDeepLink) window.LectioDeepLink.mode = null;
     try { localStorage.setItem(KEY, mode); } catch (e) {}
     document.dispatchEvent(new CustomEvent('lectio-mode', { detail: mode }));
   }

@@ -1586,3 +1586,44 @@ body::before {
 .doctrine-ref-text { font-size: 0.875rem; line-height: 1.55; color: var(--ink-2); font-style: italic; }
 .doctrine-ref-ref { font-size: 0.6875rem; color: var(--ink-3); letter-spacing: 0.04em; }
 @media (max-width: 480px) { .doctrine-card { padding: 16px 16px; } }
+
+/* ============ ATLAS DAS DOUTRINAS ============ */
+.atlas-crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; font-size: 0.6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.atlas-crumbs a { color: var(--accent); text-decoration: none; }
+.atlas-crumbs a:hover { text-decoration: underline; }
+.atlas-crumbs i { font-style: normal; opacity: .4; }
+.atlas-sub { margin-bottom: 36px; }
+.atlas-areas { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); column-gap: 32px; }
+.atlas-area { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 12px; padding: 22px 0 18px; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.atlas-area-name { grid-column: 1; font-size: 1.25rem; transition: color .15s; }
+.atlas-area-meta { grid-column: 1; grid-row: 2; font-size: 0.625rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.atlas-area-count { grid-column: 2; grid-row: 1 / 3; font-size: 1.75rem; font-weight: 700; color: var(--accent); }
+.atlas-area .atlas-spectrum { grid-column: 1 / -1; margin-top: 10px; }
+.atlas-area:hover { border-top-color: var(--accent); }
+.atlas-area:hover .atlas-area-name { color: var(--accent); }
+.atlas-spectrum { display: flex; align-items: flex-end; gap: 1px; height: 28px; }
+.atlas-spectrum.is-big { height: 110px; gap: 2px; }
+.atlas-bar { flex: 1; min-width: 0; height: var(--h); background: color-mix(in oklch, var(--accent) 65%, transparent); border-radius: 1px; }
+.atlas-bar.is-empty { height: 2px; background: var(--line); }
+.atlas-bar.is-nt-start { margin-left: 6px; }
+a.atlas-bar:hover, a.atlas-bar:focus-visible { background: var(--accent); outline: 0; box-shadow: 0 0 0 1px var(--accent); }
+.atlas-axis { display: flex; justify-content: space-between; margin-top: 8px; font-size: 0.5625rem; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-3); }
+.atlas-h2 { margin: 36px 0 12px; font-size: 0.6875rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.atlas-books { display: flex; flex-wrap: wrap; gap: 8px; }
+.atlas-book { display: inline-flex; align-items: baseline; gap: 10px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 100px; background: var(--bg-elev); color: var(--ink); text-decoration: none; transition: border-color .15s, color .15s; }
+.atlas-book:hover { border-color: var(--accent); color: var(--accent); }
+.atlas-num { font-size: 0.625rem; color: var(--ink-3); }
+.atlas-caps { display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px; }
+.atlas-cap { display: flex; align-items: center; justify-content: center; aspect-ratio: 1; border-radius: 8px; border: 1px solid transparent; background: color-mix(in oklch, var(--accent) var(--heat, 0%), var(--bg-elev)); color: var(--ink); font-family: var(--font-mono); font-size: 0.75rem; text-decoration: none; }
+a.atlas-cap:hover { border-color: var(--accent); }
+.atlas-cap.is-active { background: var(--accent); color: #fff; }
+.atlas-cap.is-off { border: 1px dashed var(--line); background: transparent; color: var(--ink-3); opacity: .35; }
+.atlas-all { display: inline-block; margin-top: 14px; font-size: 0.6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.atlas-entry { display: block; padding: 14px 0; border-top: 1px solid var(--line); color: var(--ink); text-decoration: none; }
+.atlas-entry-ref, .atlas-entry-meta { display: block; font-size: 0.625rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+.atlas-entry-title { display: block; margin: 4px 0; font-size: 1.125rem; transition: color .15s; }
+.atlas-entry:hover .atlas-entry-title { color: var(--accent); }
+.atlas-link { display: inline-block; margin: 0 0 20px 14px; vertical-align: top; padding-top: 12px; font-family: var(--font-mono); font-size: 0.6875rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); text-decoration: none; }
+.atlas-link:hover { text-decoration: underline; }
+@media (max-width: 480px) { .atlas-link { margin-left: 4px; padding-top: 0; } .atlas-spectrum.is-big { height: 80px; gap: 1px; } }
+.doctrine-card.doctrine-flash { animation: verseFlash 3s ease-out; }
