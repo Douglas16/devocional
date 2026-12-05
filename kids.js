@@ -50,11 +50,13 @@
   var AVENTURAS = {
     'joao.html': ['aventura.html?livro=joao', 'João: Jesus, meu amigo', 'lectio-joao-kids-v1', 27, '❤️', true],
     'genesis.html': ['aventura.html?livro=genesis', 'Gênesis: No começo de tudo', 'lectio-genesis-kids-v1', 30, '🌍', true],
-    'daniel.html': ['aventura.html?livro=daniel', 'Daniel: Coragem com Deus', 'lectio-daniel-kids-v1', 12, '🦁', true]
+    'daniel.html': ['aventura.html?livro=daniel', 'Daniel: Coragem com Deus', 'lectio-daniel-kids-v1', 12, '🦁', true],
+    'salmos.html': ['aventura.html?livro=salmos', 'Salmos: Cantando com Deus', 'lectio-salmos-kids-v1', 30, '🎵', true],
+    'sinoticos.html': ['aventura.html?livro=sinoticos', 'Jesus: A vida do meu Salvador', 'lectio-sinoticos-kids-v1', 40, '✝️', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
-    kids: ['aventura.html?livro=genesis', 'aventura.html?livro=joao', 'aventura.html?livro=daniel', 'salmos.html'],
+    kids: ['aventura.html?livro=sinoticos', 'aventura.html?livro=genesis', 'aventura.html?livro=daniel', 'aventura.html?livro=salmos'],
     teen: ['joao.html', 'index.html', '1-samuel.html', 'atos.html']
   };
 
