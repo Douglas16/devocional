@@ -48,7 +48,7 @@
 
   window.LectioKids = {
     // Jornadas com versão infantil em data/kids/<id>.js (id = nome da página).
-    BOOKS: ['joao', 'genesis', 'daniel', 'salmos', 'sinoticos'],
+    BOOKS: ['joao', 'genesis', 'daniel', 'salmos', 'sinoticos', 'atos', 'exodo-deuteronomio'],
     profile: profile,
     // Cria ou edita o perfil. Sem senha nova, mantém a atual.
     saveProfile: function (name, age, password) {

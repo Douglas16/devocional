@@ -52,7 +52,9 @@
     'genesis.html': ['aventura.html?livro=genesis', 'Gênesis: No começo de tudo', 'lectio-genesis-kids-v1', 30, '🌍', true],
     'daniel.html': ['aventura.html?livro=daniel', 'Daniel: Coragem com Deus', 'lectio-daniel-kids-v1', 12, '🦁', true],
     'salmos.html': ['aventura.html?livro=salmos', 'Salmos: Cantando com Deus', 'lectio-salmos-kids-v1', 30, '🎵', true],
-    'sinoticos.html': ['aventura.html?livro=sinoticos', 'Jesus: A vida do meu Salvador', 'lectio-sinoticos-kids-v1', 40, '✝️', true]
+    'sinoticos.html': ['aventura.html?livro=sinoticos', 'Jesus: A vida do meu Salvador', 'lectio-sinoticos-kids-v1', 40, '✝️', true],
+    'atos.html': ['aventura.html?livro=atos', 'Atos: A igreja cheia do Espírito', 'lectio-atos-kids-v1', 26, '🔥', true],
+    'exodo-deuteronomio.html': ['aventura.html?livro=exodo-deuteronomio', 'Moisés: Deus liberta o seu povo', 'lectio-exodo-deuteronomio-kids-v1', 29, '🌊', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
