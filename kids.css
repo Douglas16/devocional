@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&family=Space+Grotesk:wght@400;500;700&display=swap');
+/* Modo Bíblia Kids — dois visuais: html[data-kids="kids"] e html[data-kids="teen"].
+   Vale para kids.html e, via variáveis do styles.css, para as páginas das jornadas. */
+
+html[data-kids="kids"] {
+  --bg: #fff8e7; --bg-elev: #ffffff; --bg-sunk: #ffefc7;
+  --ink: #2c2350; --ink-2: #463c70; --ink-3: #6f679a; --ink-4: #b4aed0;
+  --line: #ffdf9a; --line-strong: #ffc95c;
+  --accent: #e8518d; --accent-2: #ff7aad; --accent-soft: #ffe1ee; --highlight: rgba(255, 214, 64, .55);
+  --shadow: 0 6px 0 rgba(44, 35, 80, .08);
+  --font-sans: 'Baloo 2', 'Nunito Sans', 'Comic Sans MS', system-ui, sans-serif;
+  --font-serif: 'Nunito Sans', system-ui, sans-serif;
+  --font-display: 'Baloo 2', 'Nunito Sans', system-ui, sans-serif;
+  --texture-opacity: 0;
+}
+html[data-kids="teen"] {
+  --bg: #0e0d1a; --bg-elev: #19172b; --bg-sunk: #121122;
+  --ink: #f2f0ff; --ink-2: #cdc9e8; --ink-3: #928db5; --ink-4: #5d5880;
+  --line: #2c2947; --line-strong: #443f6b;
+  --accent: #a98bff; --accent-2: #5ee7d0; --accent-soft: #2a2250; --highlight: rgba(94, 231, 208, .28);
+  --shadow: 0 10px 30px rgba(0, 0, 0, .4);
+  --font-sans: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-serif: 'Inter', system-ui, sans-serif;
+  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --texture-opacity: 0;
+}
+
+/* Nas jornadas: sem atalhos para o modo adulto */
+html[data-kids] .study-menu,
+html[data-kids] .theme-menu,
+html[data-kids] .mode-menu,
+html[data-kids] .share-btn { display: none !important; }
+
+.kids-float { position: fixed; right: 16px; bottom: 16px; z-index: 90; display: flex; gap: 8px; }
+.kids-float a, .kids-float button { font: 700 .9375rem var(--font-display); padding: 10px 16px; border-radius: 100px; border: 2px solid var(--accent); background: var(--bg-elev); color: var(--ink); text-decoration: none; box-shadow: var(--shadow); cursor: pointer; }
+.kids-float .kids-float-home { background: var(--accent); color: #fff; }
+
+/* ---------- tela inicial ---------- */
+html[data-kids="kids"] .only-teen, html[data-kids="teen"] .only-kids { display: none !important; }
+.kids-body { font-family: var(--font-sans); }
+html[data-kids="kids"] .kids-body { background: radial-gradient(circle at 12% 18%, #ffe0ef 0 12%, transparent 13%), radial-gradient(circle at 90% 60%, #d8f3ff 0 14%, transparent 15%), radial-gradient(circle at 20% 88%, #e2fbd5 0 11%, transparent 12%), var(--bg); background-attachment: fixed; }
+html[data-kids="teen"] .kids-body { background: radial-gradient(60rem 40rem at 90% -10%, #3b2080 0, transparent 60%), radial-gradient(50rem 36rem at -10% 40%, #0b4f52 0, transparent 60%), var(--bg); background-attachment: fixed; }
+
+.kids-top { position: relative; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; max-width: 960px; margin: 0 auto; padding: 16px 20px 0; }
+.kids-brand { font: 800 1.375rem var(--font-display); color: var(--accent); }
+.kids-tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.kids-seg { display: inline-flex; align-items: center; gap: 2px; padding: 4px; background: var(--bg-elev); border: 2px solid var(--line); border-radius: 100px; }
+.kids-seg button, .kids-lock { font: 700 .875rem var(--font-display); border: 0; border-radius: 100px; padding: 7px 13px; background: transparent; color: var(--ink-2); cursor: pointer; }
+.kids-seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+.kids-size { min-width: 3.2em; text-align: center; font-size: .75rem; color: var(--ink-3); }
+.kids-lock { background: var(--bg-elev); border: 2px solid var(--line); }
+
+.kids-main { position: relative; z-index: 1; max-width: 960px; margin: 0 auto; padding: 20px 20px 80px; }
+.kids-hello { font: 800 clamp(1.9rem, 6vw, 3rem)/1.15 var(--font-display); text-align: center; overflow-wrap: anywhere; }
+.kids-sub { text-align: center; color: var(--ink-3); margin-bottom: 14px; }
+.kids-scene { position: relative; border: 6px solid #fff; border-radius: 32px; overflow: hidden; box-shadow: 0 12px 0 rgba(44, 35, 80, .1); line-height: 0; }
+.kids-scene svg { width: 100%; height: auto; }
+.kids-tap { cursor: pointer; }
+.kids-tap:hover, .kids-tap:focus-visible { filter: brightness(1.15) drop-shadow(0 0 6px #fff); outline: none; }
+.kids-bubble { position: absolute; left: 50%; top: 10px; transform: translateX(-50%); width: max-content; max-width: 90%; padding: 10px 18px; background: #fff; color: #2c2350; border: 3px solid #ffc95c; border-radius: 22px; font: 700 1rem/1.35 var(--font-display); text-align: center; animation: kidsPop .25s ease; }
+.kids-bubble[hidden] { display: none; }
+.kids-cloud { animation: kidsDrift 9s ease-in-out infinite alternate; }
+.kids-cloud-2 { animation-duration: 13s; animation-direction: alternate-reverse; }
+.kids-ark { animation: kidsBob 4s ease-in-out infinite; }
+.kids-dove { animation: kidsBob 3s ease-in-out infinite; }
+.kids-fish { animation: kidsBob 2.4s ease-in-out infinite; }
+.kids-wave { animation: kidsWave 6s linear infinite; }
+@keyframes kidsDrift { to { transform: translateX(60px); } }
+@keyframes kidsBob { 50% { transform: translateY(-8px); } }
+@keyframes kidsWave { to { transform: translateX(80px); } }
+@keyframes kidsPop { from { opacity: 0; scale: .7; } }
+@media (prefers-reduced-motion: reduce) { .kids-scene *, .kids-card { animation: none !important; transition: none !important; } }
+
+.kids-hero-teen { padding: 40px 0 12px; }
+.teen-kicker { font: 500 .75rem var(--font-display); letter-spacing: .2em; text-transform: uppercase; color: var(--accent-2); margin-bottom: 14px; }
+.teen-hello { font: 700 clamp(2.4rem, 9vw, 4.8rem)/1.02 var(--font-display); letter-spacing: -.03em; overflow-wrap: anywhere; }
+.teen-hello em { font-style: normal; background: linear-gradient(90deg, #a98bff, #5ee7d0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.teen-sub { margin-top: 14px; color: var(--ink-3); }
+
+.kids-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 24px 0; }
+.kids-stat { text-align: center; padding: 12px 6px; background: var(--bg-elev); border: 2px solid var(--line); border-radius: 20px; }
+.kids-stat b { display: block; font: 800 1.875rem/1.1 var(--font-display); color: var(--accent); }
+.kids-stat span { font-size: .75rem; color: var(--ink-3); }
+.kids-stat i { font-style: normal; }
+
+.kids-tabs { display: flex; gap: 10px; margin-bottom: 8px; }
+.kids-tabs button { flex: 1; font: 800 1.0625rem var(--font-display); padding: 14px 10px; border-radius: 20px; border: 2px solid var(--line); background: var(--bg-elev); color: var(--ink-2); cursor: pointer; }
+.kids-tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.kids-h2 { font: 800 1.25rem var(--font-display); margin: 24px 0 12px; }
+
+.kids-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 14px; }
+.kids-card { display: flex; flex-direction: column; gap: 6px; padding: 18px; text-decoration: none; color: var(--ink); border-radius: 24px; transition: transform .15s; overflow-wrap: anywhere; }
+.kids-card-emoji { font-size: 2.75rem; line-height: 1.1; }
+.kids-card-title { font: 800 1.0625rem/1.2 var(--font-display); }
+.kids-card-meta { font-size: .75rem; margin-top: auto; }
+.kids-bar { display: block; height: 10px; border-radius: 10px; overflow: hidden; }
+.kids-bar span { display: block; height: 100%; border-radius: 10px; }
+
+html[data-kids="kids"] .tone-0 { --tone: #ff6b8b; --soft: #ffdbe3; }
+html[data-kids="kids"] .tone-1 { --tone: #ff9f1c; --soft: #ffe9c4; }
+html[data-kids="kids"] .tone-2 { --tone: #f2c200; --soft: #fff5b8; }
+html[data-kids="kids"] .tone-3 { --tone: #3fbf5f; --soft: #d6f7d9; }
+html[data-kids="kids"] .tone-4 { --tone: #2f9ee0; --soft: #d3eeff; }
+html[data-kids="kids"] .tone-5 { --tone: #9b6bf0; --soft: #e9ddff; }
+html[data-kids="kids"] .kids-card { background: var(--soft); border: 3px solid var(--tone); box-shadow: 0 6px 0 var(--tone); }
+html[data-kids="kids"] .kids-card:hover { transform: translateY(-4px) rotate(-1.5deg); }
+html[data-kids="kids"] .kids-bar { background: #fff; }
+html[data-kids="kids"] .kids-bar span { background: var(--tone); }
+
+html[data-kids="teen"] .tone-0, html[data-kids="teen"] .tone-3 { --tone: #a98bff; }
+html[data-kids="teen"] .tone-1, html[data-kids="teen"] .tone-4 { --tone: #5ee7d0; }
+html[data-kids="teen"] .tone-2, html[data-kids="teen"] .tone-5 { --tone: #ff8fb1; }
+html[data-kids="teen"] .kids-card { background: linear-gradient(150deg, color-mix(in srgb, var(--tone) 18%, transparent), rgba(255, 255, 255, .03)); border: 1px solid var(--line); border-radius: 16px; }
+html[data-kids="teen"] .kids-card:hover { transform: translateY(-3px); border-color: var(--tone); }
+html[data-kids="teen"] .kids-card-emoji { font-size: 1.75rem; }
+html[data-kids="teen"] .kids-bar { height: 4px; background: var(--line); }
+html[data-kids="teen"] .kids-bar span { background: var(--tone); }
+html[data-kids="teen"] .kids-stat, html[data-kids="teen"] .kids-tabs button { border-width: 1px; border-radius: 14px; }
+html[data-kids="teen"] .kids-tabs button[aria-selected="true"] { color: #0e0d1a; }
+html[data-kids="teen"] .kids-seg button[aria-pressed="true"] { color: #0e0d1a; }
+
+.kids-pray { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; padding: 18px; background: var(--bg-elev); border: 2px solid var(--line); border-radius: 24px; }
+.kids-pray label { font: 800 1.0625rem var(--font-display); }
+.kids-pray textarea { font: 500 1rem var(--font-sans); padding: 12px; border-radius: 14px; border: 2px solid var(--line); background: var(--bg-sunk); color: var(--ink); resize: vertical; }
+.kids-pray button { align-self: flex-end; font: 800 1rem var(--font-display); padding: 11px 22px; border: 0; border-radius: 100px; background: var(--accent); color: #fff; cursor: pointer; }
+html[data-kids="teen"] .kids-pray button { color: #0e0d1a; }
+.kids-prayers { display: grid; gap: 12px; }
+.kids-prayer { padding: 16px 18px; background: var(--bg-elev); border: 2px solid var(--line); border-left: 10px solid var(--tone); border-radius: 18px; }
+.kids-prayer p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.kids-prayer small { color: var(--ink-3); }
+.kids-prayer.is-answered { background: var(--accent-soft); }
+.kids-prayer div { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+.kids-prayer button { font: 700 .8125rem var(--font-display); padding: 7px 13px; border-radius: 100px; border: 1px solid var(--line-strong); background: transparent; color: var(--ink-2); cursor: pointer; }
+.kids-empty { text-align: center; color: var(--ink-3); padding: 24px; }
+
+/* Campos dos modais (cadastro e senha) */
+.kids-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; font-size: .8125rem; color: var(--ink-2); }
+.kids-field input { font: inherit; font-size: 1rem; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--bg-sunk); color: var(--ink); }
+.kids-error { color: var(--accent); font-size: .8125rem; margin-bottom: 12px; }
+.kids-erase { display: block; margin-bottom: 14px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-size: .75rem; text-decoration: underline; cursor: pointer; }
+.kids-home-actions { flex-wrap: wrap; }
+
+/* Botão em jornadas.html, acima dos ícones */
+.journeys-actions.has-kids { flex-wrap: wrap; justify-content: flex-end; max-width: 200px; }
+.kids-trigger { flex-basis: 100%; font: 800 .875rem 'Baloo 2', 'Nunito Sans', system-ui, sans-serif; padding: 8px 14px; border: 0; border-radius: 100px; color: #fff; background: linear-gradient(90deg, #ff6b8b, #ff9f1c, #3fbf5f, #2f9ee0, #9b6bf0); text-shadow: 0 1px 2px rgba(0, 0, 0, .35); box-shadow: var(--shadow); cursor: pointer; transition: transform .15s; }
+.kids-trigger:hover { transform: scale(1.04); }
+.journeys-actions.has-kids ~ .journeys-page { padding-top: 124px; }
