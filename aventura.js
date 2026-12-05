@@ -122,7 +122,8 @@
       $('avDay').scrollIntoView({ behavior: 'smooth' });
     };
 
-    $('avTitle').textContent = study.emoji + ' ' + study.title;
+    $('avArt').innerHTML = window.kidsBookImages(book + '.html', 'av-art');
+    $('avTitle').textContent = study.title;
     $('avMap').addEventListener('click', function (e) {
       var b = e.target.closest('[data-day]');
       if (b) go(+b.dataset.day);

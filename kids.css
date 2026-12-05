@@ -172,3 +172,15 @@ html[data-kids="teen"] .kids-pray button { color: #0e0d1a; }
 .av-box .av-prayer { font-weight: 700; }
 .av-party { text-align: center; font: 800 1.25rem var(--font-display); margin-bottom: 14px; animation: kidsPop .35s ease; }
 .av-party[hidden] { display: none; }
+
+/* Ilustrações dos livros (img/kids, recortadas das pranchas em data/kids/imagens) */
+.kids-card-art { display: flex; flex-wrap: wrap; justify-content: center; gap: 2px; margin: -4px -4px 2px; }
+.kids-card-art img { width: 100%; max-width: 150px; height: auto; filter: drop-shadow(0 3px 0 rgba(44, 35, 80, .12)); }
+.kids-card-art.n2 img { width: calc(50% - 2px); }
+.kids-card-art.n3 img { width: calc(33.3% - 2px); }
+.kids-card-art.n4 img { width: calc(50% - 2px); }
+html[data-kids="teen"] .kids-card-art img { max-width: 120px; filter: saturate(.9); }
+html[data-kids="teen"] .kids-card-art.n1 { justify-content: flex-start; }
+.av-art { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-bottom: 4px; }
+.av-art img { width: 200px; max-width: 46vw; height: auto; filter: drop-shadow(0 5px 0 rgba(44, 35, 80, .12)); }
+.av-art.n2 img, .av-art.n3 img, .av-art.n4 img { width: 130px; max-width: 28vw; }

@@ -82,7 +82,7 @@
     var index = JOURNEYS.indexOf(j);
     var percent = Math.min(100, Math.round(readCount(j) / j[3] * 100));
     return '<a class="kids-card tone-' + (index % 6) + '" href="' + j[0] + '">' +
-      '<span class="kids-card-emoji" aria-hidden="true">' + j[4] + '</span>' +
+      window.kidsBookImages(j[0].indexOf('livro=') >= 0 ? j[0].split('livro=')[1] + '.html' : j[0], 'kids-card-art') +
       '<span class="kids-card-title">' + j[1] + '</span>' +
       (j[5] ? '<span class="kids-card-new">✨ feita para você</span>' : '') +
       '<span class="kids-card-meta">' + j[3] + ' dias · ' + (percent === 100 ? '🏆 completa' : percent + '%') + '</span>' +
