@@ -46,7 +46,6 @@ html[data-kids="teen"] .kids-body { background: radial-gradient(60rem 40rem at 9
 .kids-tools { display: flex; flex-wrap: wrap; gap: 8px; }
 .kids-seg { display: inline-flex; align-items: center; gap: 2px; padding: 4px; background: var(--bg-elev); border: 2px solid var(--line); border-radius: 100px; }
 .kids-seg button, .kids-lock { font: 700 .875rem var(--font-display); border: 0; border-radius: 100px; padding: 7px 13px; background: transparent; color: var(--ink-2); cursor: pointer; }
-.kids-seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
 .kids-size { min-width: 3.2em; text-align: center; font-size: .75rem; color: var(--ink-3); }
 .kids-lock { background: var(--bg-elev); border: 2px solid var(--line); }
 
@@ -93,6 +92,7 @@ html[data-kids="teen"] .kids-body { background: radial-gradient(60rem 40rem at 9
 .kids-card-emoji { font-size: 2.75rem; line-height: 1.1; }
 .kids-card-title { font: 800 1.0625rem/1.2 var(--font-display); }
 .kids-card-meta { font-size: .75rem; margin-top: auto; }
+.kids-card-new { align-self: flex-start; padding: 2px 9px; border-radius: 100px; background: #fff; font: 800 .6875rem var(--font-display); }
 .kids-bar { display: block; height: 10px; border-radius: 10px; overflow: hidden; }
 .kids-bar span { display: block; height: 100%; border-radius: 10px; }
 
@@ -117,7 +117,6 @@ html[data-kids="teen"] .kids-bar { height: 4px; background: var(--line); }
 html[data-kids="teen"] .kids-bar span { background: var(--tone); }
 html[data-kids="teen"] .kids-stat, html[data-kids="teen"] .kids-tabs button { border-width: 1px; border-radius: 14px; }
 html[data-kids="teen"] .kids-tabs button[aria-selected="true"] { color: #0e0d1a; }
-html[data-kids="teen"] .kids-seg button[aria-pressed="true"] { color: #0e0d1a; }
 
 .kids-pray { display: flex; flex-direction: column; gap: 10px; margin: 20px 0; padding: 18px; background: var(--bg-elev); border: 2px solid var(--line); border-radius: 24px; }
 .kids-pray label { font: 800 1.0625rem var(--font-display); }
@@ -145,3 +144,31 @@ html[data-kids="teen"] .kids-pray button { color: #0e0d1a; }
 .kids-trigger { flex-basis: 100%; font: 800 .875rem 'Baloo 2', 'Nunito Sans', system-ui, sans-serif; padding: 8px 14px; border: 0; border-radius: 100px; color: #fff; background: linear-gradient(90deg, #ff6b8b, #ff9f1c, #3fbf5f, #2f9ee0, #9b6bf0); text-shadow: 0 1px 2px rgba(0, 0, 0, .35); box-shadow: var(--shadow); cursor: pointer; transition: transform .15s; }
 .kids-trigger:hover { transform: scale(1.04); }
 .journeys-actions.has-kids ~ .journeys-page { padding-top: 124px; }
+
+/* ---------- Aventura Kids (aventura.html) ---------- */
+.av { max-width: 720px; padding-bottom: 120px; }
+.av-map { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 20px; }
+.av-dot { width: 2.75rem; height: 2.75rem; border-radius: 50%; border: 3px solid var(--tone); background: var(--soft); color: var(--ink); font: 800 .9375rem var(--font-display); cursor: pointer; }
+.av-dot[aria-current] { background: var(--tone); transform: scale(1.18); box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--tone); }
+#avDay { scroll-margin-top: 12px; }
+.av-title { text-align: center; margin: 24px 0 16px; }
+.av-title span { display: block; font-size: 4rem; line-height: 1.2; }
+.av-title small { color: var(--ink-3); }
+.av-title h2 { font: 800 1.75rem/1.2 var(--font-display); }
+.av-box { margin-bottom: 18px; padding: 20px; background: var(--soft); border: 3px solid var(--tone); border-radius: 26px; }
+.av-box h3 { font: 800 1.125rem var(--font-display); margin-bottom: 10px; }
+.av-box p { font-size: 1.0625rem; line-height: 1.65; margin-bottom: 10px; }
+.av-box p:last-child { margin-bottom: 0; }
+.av-box .av-verse { font: 800 1.375rem/1.7 var(--font-display); text-align: center; }
+.av-box .av-ref { text-align: center; font-size: .875rem; color: var(--ink-2); }
+.av-box .av-hint { text-align: center; font-size: .8125rem; color: var(--ink-3); }
+.av-gap { min-width: 1.6em; font: inherit; color: transparent; background: #fff; border: 0; border-bottom: 4px solid var(--tone); border-radius: 8px; cursor: pointer; user-select: none; }
+.av-actions, .av-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 10px; }
+.av-actions button, .av-nav button { font: 700 .9375rem var(--font-display); padding: 10px 16px; border-radius: 100px; border: 2px solid var(--line-strong); background: var(--bg-elev); color: var(--ink); cursor: pointer; }
+.av-actions button[aria-pressed="true"], .av-nav button[aria-pressed="true"] { background: #2f9e57; border-color: #2f9e57; color: #fff; }
+.av-nav #avDone[aria-pressed="false"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.av-nav button:disabled { opacity: .4; cursor: default; }
+.av-box textarea { width: 100%; font: 500 1rem var(--font-sans); padding: 12px; border-radius: 16px; border: 2px solid var(--tone); background: #fff; color: var(--ink); resize: vertical; }
+.av-box .av-prayer { font-weight: 700; }
+.av-party { text-align: center; font: 800 1.25rem var(--font-display); margin-bottom: 14px; animation: kidsPop .35s ease; }
+.av-party[hidden] { display: none; }

@@ -4,10 +4,6 @@
 <header class="kids-top">
   <div class="kids-brand"><span class="only-kids">🌈 Bíblia Kids</span><span class="only-teen">✦ Bíblia Teen</span></div>
   <div class="kids-tools">
-    <div class="kids-seg" role="group" aria-label="Visual">
-      <button type="button" data-style="kids">🧸 Kids</button>
-      <button type="button" data-style="teen">🎧 Teen</button>
-    </div>
     <div class="kids-seg" role="group" aria-label="Tamanho da letra">
       <button type="button" data-step="-1" aria-label="Diminuir letra">A−</button>
       <span class="kids-size" id="kidsSize"></span>
@@ -120,8 +116,8 @@
 
 <div class="reset-modal-overlay" id="exitOverlay" hidden>
   <div class="reset-modal" role="dialog" aria-modal="true" aria-labelledby="exitTitle">
-    <h2 class="reset-modal-title" id="exitTitle">🔒 Sair do modo Kids</h2>
-    <p class="reset-modal-sub">Chame um adulto para digitar a senha.</p>
+    <h2 class="reset-modal-title" id="exitTitle">🔒 <span class="only-kids">Sair do modo Kids</span><span class="only-teen">Sair do modo Teen</span></h2>
+    <p class="reset-modal-sub"><span class="only-kids">Chame um adulto para digitar a senha.</span><span class="only-teen">Peça a um responsável para digitar a senha.</span></p>
     <form id="exitForm">
       <label class="kids-field"><span>Senha</span><input type="password" id="exitPass" autocomplete="off"></label>
       <p class="kids-error" id="exitError" role="alert" hidden>Senha incorreta.</p>

@@ -47,6 +47,8 @@
   };
 
   window.LectioKids = {
+    // Jornadas com versão infantil em data/kids/<id>.js (id = nome da página).
+    BOOKS: ['joao', 'genesis', 'daniel'],
     profile: profile,
     // Cria ou edita o perfil. Sem senha nova, mantém a atual.
     saveProfile: function (name, age, password) {
@@ -57,7 +59,6 @@
         age: age,
         salt: salt,
         hash: password ? hash(salt + password) : old.hash,
-        style: old && old.age === age ? old.style : styleForAge(age),
         active: false
       });
     },
@@ -80,12 +81,10 @@
       location.replace('jornadas.html');
       return true;
     },
-    setStyle: function (style) {
+    // O visual vem só da idade: a criança não alcança o Teen, nem o adolescente o Kids.
+    style: function () {
       var p = profile();
-      if (!p) return;
-      p.style = style;
-      save(p);
-      document.documentElement.setAttribute('data-kids', style);
+      return p ? styleForAge(p.age) : 'kids';
     },
     erase: function () {
       removeChildData();
@@ -107,7 +106,7 @@
   window.addEventListener('storage', function (e) { if (e.key === PROFILE) recheck(); });
 
   if (!active) {
-    if (/^kids(\.html)?$/.test(page)) location.replace('jornadas.html');
+    if (/^(kids|aventura)(\.html)?$/.test(page)) location.replace('jornadas.html');
     return;
   }
 
@@ -122,13 +121,18 @@
   proto.setItem = function (k, v) { return rawSet.call(this, map(this, k), v); };
   proto.removeItem = function (k) { return rawRemove.call(this, map(this, k)); };
 
-  if (ADULT.test(page)) {
+  var leave = function (to) {
     document.documentElement.style.display = 'none';
-    location.replace('kids.html');
-    return;
-  }
+    location.replace(to);
+  };
+  var isKid = styleForAge(current.age) === 'kids';
+  var aventura = /^aventura(\.html)?$/.test(page);
+  if (ADULT.test(page) || (aventura && !isKid)) return leave('kids.html');
+  // Jornadas que já têm versão infantil: o visual Kids nunca abre o texto adulto.
+  var kidsBook = page.replace(/\.html$/, '');
+  if (isKid && window.LectioKids.BOOKS.indexOf(kidsBook) >= 0) return leave('aventura.html?livro=' + kidsBook);
 
-  document.documentElement.setAttribute('data-kids', current.style);
+  document.documentElement.setAttribute('data-kids', isKid ? 'kids' : 'teen');
   var css = document.createElement('link');
   css.rel = 'stylesheet';
   css.href = 'kids.css';

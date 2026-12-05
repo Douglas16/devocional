@@ -52,7 +52,7 @@
         field('kidsAge', 'Idade', 'type="number" min="3" max="17" inputmode="numeric"') +
         field('kidsPass', p ? 'Nova senha (opcional)' : 'Senha dos pais', 'type="password" maxlength="32" autocomplete="new-password"') +
         field('kidsPass2', 'Repita a senha', 'type="password" maxlength="32" autocomplete="new-password"') +
-        '<p class="reset-modal-sub">Até 11 anos abre o visual Kids; de 12 em diante, o visual Teen. Guarde bem a senha.</p>' +
+        '<p class="reset-modal-sub">A idade define o visual: até 11 anos, só Kids; de 12 em diante, só Teen. Para mudar, edite o perfil com a senha. Guarde bem a senha.</p>' +
         (p ? '<button type="button" class="kids-erase" id="kidsErase">Apagar perfil e histórico da criança</button>' : '') +
         actions('Cancelar', p ? 'Salvar e entrar' : 'Entrar no modo Kids') +
       '</form>';

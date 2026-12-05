@@ -1,4 +1,4 @@
-// Tela inicial do modo Bíblia Kids (kids.html): visual, letra, jornadas e orações.
+// Tela inicial do modo Bíblia Kids (kids.html): letra, jornadas e orações.
 // Todo acesso a "lectio-*" aqui já é redirecionado para os dados da criança (kids-guard.js).
 (function () {
   var Kids = window.LectioKids;
@@ -46,8 +46,15 @@
     ['pedro.html', '1 e 2 Pedro', 'lectio-pedro-v1', 14, '🎣'],
     ['apocalipse.html', 'Apocalipse', 'lectio-apocalipse-v1', 14, '🌈']
   ];
+  // No visual Kids, as jornadas com texto infantil substituem as originais.
+  var AVENTURAS = {
+    'joao.html': ['aventura.html?livro=joao', 'João: Jesus, meu amigo', 'lectio-joao-kids-v1', 27, '❤️', true],
+    'genesis.html': ['aventura.html?livro=genesis', 'Gênesis: No começo de tudo', 'lectio-genesis-kids-v1', 30, '🌍', true],
+    'daniel.html': ['aventura.html?livro=daniel', 'Daniel: Coragem com Deus', 'lectio-daniel-kids-v1', 12, '🦁', true]
+  };
+  if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
-    kids: ['genesis.html', 'sinoticos.html', 'daniel.html', 'salmos.html'],
+    kids: ['aventura.html?livro=genesis', 'aventura.html?livro=joao', 'aventura.html?livro=daniel', 'salmos.html'],
     teen: ['joao.html', 'index.html', '1-samuel.html', 'atos.html']
   };
 
@@ -73,6 +80,7 @@
     return '<a class="kids-card tone-' + (index % 6) + '" href="' + j[0] + '">' +
       '<span class="kids-card-emoji" aria-hidden="true">' + j[4] + '</span>' +
       '<span class="kids-card-title">' + j[1] + '</span>' +
+      (j[5] ? '<span class="kids-card-new">✨ feita para você</span>' : '') +
       '<span class="kids-card-meta">' + j[3] + ' dias · ' + (percent === 100 ? '🏆 completa' : percent + '%') + '</span>' +
       '<span class="kids-bar"><span style="width:' + percent + '%"></span></span></a>';
   };
@@ -146,7 +154,7 @@
       });
   });
 
-  // ---------- abas, visual e letra ----------
+  // ---------- abas e letra ----------
   all('[data-tab]').forEach(function (b) {
     b.addEventListener('click', function () {
       all('[data-tab]').forEach(function (other) {
@@ -154,15 +162,6 @@
         $('tab-' + other.dataset.tab).hidden = other !== b;
       });
     });
-  });
-
-  var applyStyle = function (style) {
-    Kids.setStyle(style);
-    all('[data-style]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.style === style)); });
-    renderJourneys(style);
-  };
-  all('[data-style]').forEach(function (b) {
-    b.addEventListener('click', function () { applyStyle(b.dataset.style); });
   });
 
   var showSize = function () {
@@ -207,12 +206,12 @@
     }
   });
 
-  applyStyle(profile.style);
+  renderJourneys(Kids.style());
   showSize();
   renderPrayers();
   // Ao voltar de uma jornada (cache do navegador), atualiza o progresso.
   window.addEventListener('pageshow', function () {
-    renderJourneys(Kids.profile().style);
+    renderJourneys(Kids.style());
     renderStats();
   });
 })();
