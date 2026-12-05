@@ -58,7 +58,11 @@
     'josue.html': ['aventura.html?livro=josue', 'Josué: Forte e corajoso', 'lectio-josue-kids-v1', 12, '🎺', true],
     'juizes.html': ['aventura.html?livro=juizes', 'Juízes: Heróis que Deus levantou', 'lectio-juizes-kids-v1', 12, '🛡️', true],
     '1-samuel.html': ['aventura.html?livro=1-samuel', '1 Samuel: Deus vê o coração', 'lectio-1-samuel-kids-v1', 17, '🪨', true],
-    '2-samuel.html': ['aventura.html?livro=2-samuel', '2 Samuel: O rei Davi', 'lectio-2-samuel-kids-v1', 12, '🏰', true]
+    '2-samuel.html': ['aventura.html?livro=2-samuel', '2 Samuel: O rei Davi', 'lectio-2-samuel-kids-v1', 12, '🏰', true],
+    'rute-ester-canticos.html': ['aventura.html?livro=rute-ester-canticos', 'Rute, Ester e a canção do amor', 'lectio-rute-ester-canticos-kids-v1', 12, '👑', true],
+    '1-reis.html': ['aventura.html?livro=1-reis', 'Salomão e Elias: Reis e profetas', 'lectio-1-reis-kids-v1', 14, '🏛️', true],
+    '2-reis.html': ['aventura.html?livro=2-reis', 'Eliseu e os reis: Deus nunca desiste', 'lectio-2-reis-kids-v1', 14, '🐎', true],
+    'profetas-menores-2.html': ['aventura.html?livro=profetas-menores-2', 'Jonas e os profetas: Deus perdoa', 'lectio-profetas-menores-2-kids-v1', 12, '🐳', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
