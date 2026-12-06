@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🌟",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Jesus veio morar com a gente",
    "reading": "João 1.1-18",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "👣",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Venha ver!",
    "reading": "João 1.19-51",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🍇",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A festa e o templo",
    "reading": "João 2",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "❤️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O maior amor do mundo",
    "reading": "João 3.1-21",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "💧",
+   "image": "img/kids/dias/arca.webp",
    "title": "A água que mata a sede",
    "reading": "João 4.1-42",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🏊",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Levante-se e ande!",
    "reading": "João 5",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🍞",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Pão para todo mundo",
    "reading": "João 6.1-40",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🤝",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Eu vou ficar com Jesus",
    "reading": "João 6.41-71",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "💡",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "A luz do mundo",
    "reading": "João 7–8",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "👀",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Agora eu vejo!",
    "reading": "João 9",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🐑",
+   "image": "img/kids/dias/pastor.webp",
    "title": "O bom pastor",
    "reading": "João 10",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🌅",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Lázaro, venha para fora!",
    "reading": "João 11",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "🌱",
+   "image": "img/kids/dias/jardim.webp",
    "title": "A sementinha",
    "reading": "João 12",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "🧼",
+   "image": "img/kids/dias/reino.webp",
    "title": "O Rei que lava pés",
    "reading": "João 13",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "emoji": "🏡",
+   "image": "img/kids/dias/familia.webp",
    "title": "O caminho para a casa do Pai",
    "reading": "João 14",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "emoji": "🌿",
+   "image": "img/kids/dias/jardim.webp",
    "title": "A árvore de uvas",
    "reading": "João 15",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "emoji": "🕊️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "O Ajudador e a oração de Jesus",
    "reading": "João 16–17",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "emoji": "✝️",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Jesus deu a vida por nós",
    "reading": "João 18–19",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "emoji": "🎉",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Jesus está vivo!",
    "reading": "João 20",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "emoji": "🐟",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Você me ama?",
    "reading": "João 21",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "emoji": "🔦",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Andando na luz",
    "reading": "1 João 1.1 – 2.6",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "emoji": "🧡",
+   "image": "img/kids/dias/arca.webp",
    "title": "Amar é ficar na luz",
    "reading": "1 João 2.7-27",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "emoji": "👨‍👩‍👧",
+   "image": "img/kids/dias/familia.webp",
    "title": "Somos filhos de Deus",
    "reading": "1 João 2.28 – 3.24",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "emoji": "💖",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Deus é amor",
    "reading": "1 João 4",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "emoji": "🏆",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A fé que vence",
    "reading": "1 João 5",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "emoji": "🚶",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Caminhando no amor",
    "reading": "2 João",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "emoji": "🏠",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Portas abertas",
    "reading": "3 João",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "✨",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Jesus brilhando",
    "reading": "Apocalipse 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🚪",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Jesus bate na porta",
    "reading": "Apocalipse 2–3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🌈",
+   "image": "img/kids/dias/criacao.webp",
    "title": "O trono no céu",
    "reading": "Apocalipse 4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🐑",
+   "image": "img/kids/dias/pastor.webp",
    "title": "O Cordeiro é digno",
    "reading": "Apocalipse 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🌴",
+   "image": "img/kids/dias/familia.webp",
    "title": "Uma multidão de todos os povos",
    "reading": "Apocalipse 6–7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🐉",
+   "image": "img/kids/dias/reino.webp",
    "title": "O dragão é derrotado",
    "reading": "Apocalipse 12–19",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🏙️",
+   "image": "img/kids/dias/reino.webp",
    "title": "Tudo novo!",
    "reading": "Apocalipse 21",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🌳",
+   "image": "img/kids/dias/reino.webp",
    "title": "Vem, Senhor Jesus!",
    "reading": "Apocalipse 22",
    "verse": {

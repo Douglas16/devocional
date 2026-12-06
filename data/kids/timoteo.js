@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🦸",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Jesus veio salvar pecadores",
    "reading": "1 Timóteo 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "⭐",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Seja exemplo",
    "reading": "1 Timóteo 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "😊",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Contentes com o que temos",
    "reading": "1 Timóteo 5–6",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "👵",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A fé da vovó e da mamãe",
    "reading": "2 Timóteo 1–2",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "📖",
+   "image": "img/kids/dias/familia.webp",
    "title": "Desde criança",
    "reading": "2 Timóteo 3",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🏁",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Terminei a corrida",
    "reading": "2 Timóteo 4",
    "verse": {

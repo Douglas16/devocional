@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "👼",
+   "image": "img/kids/dias/arca.webp",
    "title": "Um anjo visita Maria",
    "reading": "Lucas 1.26-38",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🪚",
+   "image": "img/kids/dias/reino.webp",
    "title": "O nome Jesus",
    "reading": "Mateus 1.18-25",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "⭐",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Nasceu o Salvador!",
    "reading": "Lucas 2.1-20",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🌠",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Os magos seguem a estrela",
    "reading": "Mateus 2",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🏛️",
+   "image": "img/kids/dias/reino.webp",
    "title": "Jesus menino no templo",
    "reading": "Lucas 2.41-52",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🕊️",
+   "image": "img/kids/dias/arca.webp",
    "title": "O batismo de Jesus",
    "reading": "Mateus 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🏜️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Jesus vence a tentação",
    "reading": "Mateus 4.1-11",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🎣",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Pescadores de gente",
    "reading": "Lucas 5.1-11",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "🏠",
+   "image": "img/kids/dias/criacao.webp",
    "title": "O amigo que desceu pelo teto",
    "reading": "Marcos 2.1-12",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "💡",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Sal e luz",
    "reading": "Mateus 5.1-16",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🙏",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Jesus ensina a orar",
    "reading": "Mateus 6.5-15",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🐦",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Os passarinhos e as flores",
    "reading": "Mateus 6.25-34",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "🏗️",
+   "image": "img/kids/dias/familia.webp",
    "title": "A casa na rocha",
    "reading": "Mateus 7.24-29",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "🌊",
+   "image": "img/kids/dias/arca.webp",
    "title": "Jesus acalma a tempestade",
    "reading": "Marcos 4.35-41",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "emoji": "👧",
+   "image": "img/kids/dias/familia.webp",
    "title": "Menina, levante-se!",
    "reading": "Marcos 5.21-43",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "emoji": "🌱",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A história do semeador",
    "reading": "Mateus 13.1-23",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "emoji": "🩹",
+   "image": "img/kids/dias/arca.webp",
    "title": "O bom samaritano",
    "reading": "Lucas 10.25-37",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "emoji": "👂",
+   "image": "img/kids/dias/arca.webp",
    "title": "Marta e Maria",
    "reading": "Lucas 10.38-42",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "emoji": "🌊",
+   "image": "img/kids/dias/arca.webp",
    "title": "Pedro anda sobre as águas",
    "reading": "Mateus 14.22-33",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "emoji": "🧒",
+   "image": "img/kids/dias/familia.webp",
    "title": "Deixem vir as crianças",
    "reading": "Marcos 10.13-16",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "emoji": "🐑",
+   "image": "img/kids/dias/pastor.webp",
    "title": "A ovelha perdida",
    "reading": "Lucas 15.1-7",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "emoji": "🤗",
+   "image": "img/kids/dias/familia.webp",
    "title": "O pai que correu",
    "reading": "Lucas 15.11-32",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "emoji": "🙌",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O único que voltou",
    "reading": "Lucas 17.11-19",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "emoji": "🌳",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Zaqueu desce da árvore",
    "reading": "Lucas 19.1-10",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "emoji": "👁️",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Bartimeu grita por Jesus",
    "reading": "Marcos 10.46-52",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "emoji": "🙋",
+   "image": "img/kids/dias/reino.webp",
    "title": "Quem é Jesus?",
    "reading": "Mateus 16.13-20",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "emoji": "✨",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Jesus brilha no monte",
    "reading": "Mateus 17.1-8",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "emoji": "🔢",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Perdoar quantas vezes?",
    "reading": "Mateus 18.21-35",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "emoji": "🪙",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "As duas moedinhas",
    "reading": "Marcos 12.41-44",
    "verse": {
@@ -560,7 +560,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 30,
-   "emoji": "🧑‍🤝‍🧑",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Fizeram a mim",
    "reading": "Mateus 25.31-40",
    "verse": {
@@ -579,7 +579,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 31,
-   "emoji": "🤲",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O publicano que pediu misericórdia",
    "reading": "Lucas 18.9-14",
    "verse": {
@@ -598,7 +598,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 32,
-   "emoji": "🌿",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Hosana ao Rei!",
    "reading": "Mateus 21.1-11",
    "verse": {
@@ -617,7 +617,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 33,
-   "emoji": "🍞",
+   "image": "img/kids/dias/reino.webp",
    "title": "A última ceia",
    "reading": "Mateus 26.17-30",
    "verse": {
@@ -636,7 +636,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 34,
-   "emoji": "🌙",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Jesus ora no jardim",
    "reading": "Mateus 26.36-46",
    "verse": {
@@ -655,7 +655,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 35,
-   "emoji": "🐓",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Pedro e o galo",
    "reading": "Lucas 22.54-62",
    "verse": {
@@ -674,7 +674,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 36,
-   "emoji": "⚖️",
+   "image": "img/kids/dias/reino.webp",
    "title": "Jesus no lugar de Barrabás",
    "reading": "Lucas 23.1-25",
    "verse": {
@@ -693,7 +693,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 37,
-   "emoji": "✝️",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Hoje você estará comigo",
    "reading": "Lucas 23.26-49",
    "verse": {
@@ -712,7 +712,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 38,
-   "emoji": "🎉",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Ele está vivo!",
    "reading": "Mateus 28.1-10",
    "verse": {
@@ -731,7 +731,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 39,
-   "emoji": "🚶‍♂️",
+   "image": "img/kids/dias/jornada.webp",
    "title": "No caminho de Emaús",
    "reading": "Lucas 24.13-35",
    "verse": {
@@ -750,7 +750,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 40,
-   "emoji": "🌍",
+   "image": "img/kids/dias/familia.webp",
    "title": "Vão e contem a todos!",
    "reading": "Mateus 28.16-20; Lucas 24.50-53",
    "verse": {

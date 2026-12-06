@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🌱",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Uma esperança viva",
    "reading": "1 Pedro 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "💎",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Pedras vivas",
    "reading": "1 Pedro 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "💬",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Prontos para responder",
    "reading": "1 Pedro 3–4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🦁",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Ele cuida de você",
    "reading": "1 Pedro 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🪜",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Uma escada de virtudes",
    "reading": "2 Pedro 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "⏰",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Deus é paciente",
    "reading": "2 Pedro 3",
    "verse": {

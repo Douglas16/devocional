@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🌟",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Uma igreja exemplo",
    "reading": "1 Tessalonicenses 1–3",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🎺",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "A trombeta de Deus",
    "reading": "1 Tessalonicenses 4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "😃",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Alegrem-se sempre",
    "reading": "1 Tessalonicenses 5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🛡️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O Senhor é fiel",
    "reading": "2 Tessalonicenses 1–2",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🛠️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Não se cansem de fazer o bem",
    "reading": "2 Tessalonicenses 3",
    "verse": {

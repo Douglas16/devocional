@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "⛰️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Obadias: o orgulho cai",
    "reading": "Obadias",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🚢",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Jonas foge de Deus",
    "reading": "Jonas 1",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🐳",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Oração dentro do peixe",
    "reading": "Jonas 2",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🏙️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Nínive se arrepende",
    "reading": "Jonas 3",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🌿",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A plantinha de Jonas",
    "reading": "Jonas 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "⭐",
+   "image": "img/kids/dias/reino.webp",
    "title": "Um Rei nascerá em Belém",
    "reading": "Miqueias 1–5",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🌊",
+   "image": "img/kids/dias/arca.webp",
    "title": "Pecados no fundo do mar",
    "reading": "Miqueias 6–7",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🏰",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Naum: Deus é um refúgio",
    "reading": "Naum",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "❓",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Habacuque pergunta a Deus",
    "reading": "Habacuque 1–2",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🦌",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Alegre mesmo assim",
    "reading": "Habacuque 3",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🎵",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Deus canta de alegria por você",
    "reading": "Sofonias",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🧱",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Ageu: Coragem, vamos construir!",
    "reading": "Ageu",
    "verse": {

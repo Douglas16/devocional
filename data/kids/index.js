@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🦉",
+   "image": "img/kids/dias/palavra.webp",
    "title": "O começo da sabedoria",
    "reading": "Provérbios 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🧭",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Confie de todo o coração",
    "reading": "Provérbios 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "❤️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Guarde o seu coração",
    "reading": "Provérbios 4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🐜",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Aprenda com a formiga",
    "reading": "Provérbios 6",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🗣️",
+   "image": "img/kids/dias/palavra.webp",
    "title": "A resposta calma",
    "reading": "Provérbios 15",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🤝",
+   "image": "img/kids/dias/palavra.webp",
    "title": "O amigo de verdade",
    "reading": "Provérbios 17–18",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "👦",
+   "image": "img/kids/dias/familia.webp",
    "title": "Ensine a criança",
    "reading": "Provérbios 20–22",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "💎",
+   "image": "img/kids/dias/palavra.webp",
    "title": "A mulher de valor",
    "reading": "Provérbios 30–31",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "🪨",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Alegria nas provas",
    "reading": "Tiago 1",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🪑",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Sem favoritos",
    "reading": "Tiago 2",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🔥",
+   "image": "img/kids/dias/palavra.webp",
    "title": "A língua pequena",
    "reading": "Tiago 3",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🙇",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Aproximem-se de Deus",
    "reading": "Tiago 4",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "🌧️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A oração tem poder",
    "reading": "Tiago 5",
    "verse": {

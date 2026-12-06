@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "📯",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Não me envergonho",
    "reading": "Romanos 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🎯",
+   "image": "img/kids/dias/familia.webp",
    "title": "Todos erraram o alvo",
    "reading": "Romanos 2–3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "⭐",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Abraão creu",
    "reading": "Romanos 4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "💝",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Amados quando ainda éramos pecadores",
    "reading": "Romanos 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🎁",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "O presente da vida eterna",
    "reading": "Romanos 6–7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🛡️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Nada nos separa",
    "reading": "Romanos 8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🗣️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Quem invocar será salvo",
    "reading": "Romanos 9–11",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🎨",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Não se molde ao mundo",
    "reading": "Romanos 12",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "🤗",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O amor cumpre a lei",
    "reading": "Romanos 13–14",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🌈",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Cheios de esperança",
    "reading": "Romanos 15–16",
    "verse": {

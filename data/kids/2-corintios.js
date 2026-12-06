@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🤗",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Consolados para consolar",
    "reading": "2 Coríntios 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🏺",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Tesouro em vasos de barro",
    "reading": "2 Coríntios 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🦋",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Nova criação",
    "reading": "2 Coríntios 5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🎁",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Deus ama quem dá com alegria",
    "reading": "2 Coríntios 8–9",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "⚔️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Armas de Deus",
    "reading": "2 Coríntios 10–11",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🌹",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A minha graça basta",
    "reading": "2 Coríntios 12–13",
    "verse": {

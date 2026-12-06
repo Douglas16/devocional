@@ -48,7 +48,7 @@
       var words = d.verse.text.split(/\s+/);
       var hidden = {};
       $('avDay').innerHTML =
-        '<div class="av-title"><span aria-hidden="true">' + d.emoji + '</span><small>Dia ' + d.day + ' · ' + d.reading + '</small><h2>' + text(d.title) + '</h2></div>' +
+        '<div class="av-title">' + (d.image ? '<img class="av-day-art" src="' + escapeHtml(d.image) + '" alt="Ilustração: ' + text(d.title) + '" loading="eager" decoding="async">' : '') + '<small>Dia ' + d.day + ' · ' + d.reading + '</small><h2>' + text(d.title) + '</h2></div>' +
         '<section class="av-box tone-4"><h3>📖 A história</h3>' + d.story.map(function (p) { return '<p>' + text(p) + '</p>'; }).join('') + '</section>' +
         '<section class="av-box tone-2"><h3>💎 Versículo para decorar</h3><p class="av-verse" id="avVerse"></p><p class="av-ref">' + d.verse.ref + ' (NVI)</p>' +
           '<div class="av-actions"><button type="button" id="avHide">🙈 Esconder palavras</button><button type="button" id="avShow">👀 Mostrar tudo</button>' +

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "💨",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Como correr atrás do vento",
    "reading": "Eclesiastes 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🕰️",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Tempo para tudo",
    "reading": "Eclesiastes 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🧵",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Melhor dois do que um",
    "reading": "Eclesiastes 4–5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🌳",
+   "image": "img/kids/dias/palavra.webp",
    "title": "O fim é melhor que o começo",
    "reading": "Eclesiastes 6–8",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🍞",
+   "image": "img/kids/dias/arca.webp",
    "title": "Lance o pão sobre as águas",
    "reading": "Eclesiastes 9–11",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🧒",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Lembre-se de Deus enquanto é jovem",
    "reading": "Eclesiastes 12",
    "verse": {

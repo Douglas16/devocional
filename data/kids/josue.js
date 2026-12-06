@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "💪",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Seja forte e corajoso!",
    "reading": "Josué 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🧵",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Raabe e o cordão vermelho",
    "reading": "Josué 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🪨",
+   "image": "img/kids/dias/arca.webp",
    "title": "O rio para e as pedras lembram",
    "reading": "Josué 3–4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "⚔️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "O comandante do exército de Deus",
    "reading": "Josué 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🎺",
+   "image": "img/kids/dias/reino.webp",
    "title": "Os muros de Jericó",
    "reading": "Josué 6",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🙈",
+   "image": "img/kids/dias/coragem.webp",
    "title": "O pecado escondido",
    "reading": "Josué 7–8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🥖",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Os pães velhos",
    "reading": "Josué 9",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "☀️",
+   "image": "img/kids/dias/criacao.webp",
    "title": "O dia em que o sol parou",
    "reading": "Josué 10–12",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "⛰️",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Calebe quer a montanha",
    "reading": "Josué 13–19",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🏠",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Nenhuma promessa falhou",
    "reading": "Josué 20–22",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "👴",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Josué se despede",
    "reading": "Josué 23",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🏡",
+   "image": "img/kids/dias/familia.webp",
    "title": "Eu e a minha família",
    "reading": "Josué 24",
    "verse": {

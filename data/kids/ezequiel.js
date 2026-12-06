@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🌈",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A visão das rodas",
    "reading": "Ezequiel 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "📜",
+   "image": "img/kids/dias/palavra.webp",
    "title": "O rolo doce como mel",
    "reading": "Ezequiel 2–3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🎭",
+   "image": "img/kids/dias/oracao.webp",
    "title": "O profeta que fazia teatro",
    "reading": "Ezequiel 4–24",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🐑",
+   "image": "img/kids/dias/pastor.webp",
    "title": "Deus é o bom pastor",
    "reading": "Ezequiel 34",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "💗",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Um coração novo",
    "reading": "Ezequiel 36",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🦴",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O vale dos ossos secos",
    "reading": "Ezequiel 37",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🏞️",
+   "image": "img/kids/dias/arca.webp",
    "title": "O rio que dá vida",
    "reading": "Ezequiel 40–47",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🏙️",
+   "image": "img/kids/dias/reino.webp",
    "title": "O Senhor está aqui",
    "reading": "Ezequiel 48",
    "verse": {

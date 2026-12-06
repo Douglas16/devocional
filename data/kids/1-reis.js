@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🎶",
+   "image": "img/kids/dias/arca.webp",
    "title": "Davi traz a arca cantando",
    "reading": "1 Crônicas 13–16",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🎁",
+   "image": "img/kids/dias/reino.webp",
    "title": "Tudo vem de ti",
    "reading": "1 Crônicas 22–29",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "💡",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Salomão pede sabedoria",
    "reading": "1 Reis 1–3.15",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "👶",
+   "image": "img/kids/dias/familia.webp",
    "title": "As duas mães e o bebê",
    "reading": "1 Reis 3.16-28",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🦜",
+   "image": "img/kids/dias/criacao.webp",
    "title": "O rei que sabia tudo dos bichos",
    "reading": "1 Reis 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🏛️",
+   "image": "img/kids/dias/reino.webp",
    "title": "O templo de Deus",
    "reading": "1 Reis 5–8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "👸",
+   "image": "img/kids/dias/reino.webp",
    "title": "A rainha que veio de longe",
    "reading": "1 Reis 9–10",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "💔",
+   "image": "img/kids/dias/oracao.webp",
    "title": "O coração dividido",
    "reading": "1 Reis 11",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "✂️",
+   "image": "img/kids/dias/reino.webp",
    "title": "O reino se divide",
    "reading": "1 Reis 12–16",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🐦‍⬛",
+   "image": "img/kids/dias/reino.webp",
    "title": "Elias, os corvos e a viúva",
    "reading": "1 Reis 17",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🔥",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Fogo do céu no monte Carmelo",
    "reading": "1 Reis 18",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🍃",
+   "image": "img/kids/dias/reino.webp",
    "title": "O sussurro suave",
    "reading": "1 Reis 19",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "🍇",
+   "image": "img/kids/dias/jardim.webp",
    "title": "A vinha de Nabote",
    "reading": "1 Reis 20–21",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "🗣️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Micaías fala a verdade",
    "reading": "1 Reis 22",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🌍",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Deus criou tudo!",
    "reading": "Gênesis 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🌳",
+   "image": "img/kids/dias/jardim.webp",
    "title": "O jardim do Éden",
    "reading": "Gênesis 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🍎",
+   "image": "img/kids/dias/jardim.webp",
    "title": "A primeira desobediência",
    "reading": "Gênesis 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🐑",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Caim e Abel",
    "reading": "Gênesis 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🚶",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Enoque andava com Deus",
    "reading": "Gênesis 5",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🔨",
+   "image": "img/kids/dias/arca.webp",
    "title": "Noé constrói a arca",
    "reading": "Gênesis 6",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🚢",
+   "image": "img/kids/dias/arca.webp",
    "title": "Dentro da arca",
    "reading": "Gênesis 7–8",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🌈",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A promessa do arco-íris",
    "reading": "Gênesis 9",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "🧱",
+   "image": "img/kids/dias/coragem.webp",
    "title": "A torre de Babel",
    "reading": "Gênesis 10–11",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🐪",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Deus chama Abrão",
    "reading": "Gênesis 12",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🤝",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Abrão escolhe a paz",
    "reading": "Gênesis 13–14",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "✨",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Conte as estrelas",
    "reading": "Gênesis 15",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "👁️",
+   "image": "img/kids/dias/jardim.webp",
    "title": "O Deus que me vê",
    "reading": "Gênesis 16",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "😂",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Nada é impossível para Deus",
    "reading": "Gênesis 17–18.15",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "emoji": "🙏",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Abraão ora pela cidade",
    "reading": "Gênesis 18.16 – 19",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "emoji": "👶",
+   "image": "img/kids/dias/familia.webp",
    "title": "Isaque, o filho da alegria",
    "reading": "Gênesis 20–21",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "emoji": "🐏",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Deus vai providenciar",
    "reading": "Gênesis 22",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "emoji": "🐫",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Uma noiva para Isaque",
    "reading": "Gênesis 23–24",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "emoji": "💧",
+   "image": "img/kids/dias/arca.webp",
    "title": "Gêmeos e poços",
    "reading": "Gênesis 25–26",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "emoji": "🪜",
+   "image": "img/kids/dias/criacao.webp",
    "title": "A escada até o céu",
    "reading": "Gênesis 27–28",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "emoji": "💍",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Jacó e Raquel",
    "reading": "Gênesis 29–30",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "emoji": "🤼",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Jacó luta e ganha um nome novo",
    "reading": "Gênesis 31–32",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "emoji": "🤗",
+   "image": "img/kids/dias/familia.webp",
    "title": "Os irmãos se abraçam",
    "reading": "Gênesis 33",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "emoji": "⛰️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "De volta a Betel",
    "reading": "Gênesis 34–36",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "emoji": "🧥",
+   "image": "img/kids/dias/familia.webp",
    "title": "José, o menino da túnica colorida",
    "reading": "Gênesis 37; 39",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "emoji": "🌾",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Os sonhos do faraó",
    "reading": "Gênesis 40–41",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "emoji": "🎒",
+   "image": "img/kids/dias/familia.webp",
    "title": "Os irmãos vão ao Egito",
    "reading": "Gênesis 42–43",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "emoji": "🫂",
+   "image": "img/kids/dias/familia.webp",
    "title": "Judá toma o lugar do irmão",
    "reading": "Gênesis 44",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "emoji": "😭",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Eu sou José!",
    "reading": "Gênesis 45–47",
    "verse": {
@@ -560,7 +560,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 30,
-   "emoji": "🎁",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Deus transformou em bem",
    "reading": "Gênesis 48–50",
    "verse": {

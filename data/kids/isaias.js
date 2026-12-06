@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "❄️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Brancos como a neve",
    "reading": "Isaías 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🔥",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Eis-me aqui, envia-me!",
    "reading": "Isaías 6",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "👶",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Um menino nos nasceu",
    "reading": "Isaías 7–9",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🦁",
+   "image": "img/kids/dias/pastor.webp",
    "title": "O lobo e o cordeiro",
    "reading": "Isaías 11–12",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🕊️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Perfeita paz",
    "reading": "Isaías 25–26",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "⛰️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Ezequias e o anjo",
    "reading": "Isaías 36–39",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🦅",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Asas como águias",
    "reading": "Isaías 40",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "✋",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Gravado nas mãos de Deus",
    "reading": "Isaías 43; 49",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "✝️",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Ferido por nós",
    "reading": "Isaías 52–53",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "💧",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Venham beber de graça",
    "reading": "Isaías 54–55",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "📯",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Boas notícias para os pobres",
    "reading": "Isaías 58–61",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🌍",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Novos céus e nova terra",
    "reading": "Isaías 62–66",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🙏",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Ana pede um filho",
    "reading": "1 Samuel 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🎵",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "A canção de Ana",
    "reading": "1 Samuel 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "👂",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Fala, Senhor!",
    "reading": "1 Samuel 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "📦",
+   "image": "img/kids/dias/arca.webp",
    "title": "A arca e a estátua que caiu",
    "reading": "1 Samuel 4–6",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🪨",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Até aqui o Senhor nos ajudou",
    "reading": "1 Samuel 7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "👑",
+   "image": "img/kids/dias/familia.webp",
    "title": "O povo quer um rei",
    "reading": "1 Samuel 8–10",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "⚡",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Saul não espera",
    "reading": "1 Samuel 11–13",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🧗",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Jônatas e o escudeiro",
    "reading": "1 Samuel 14",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "🐑",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Obedecer é melhor",
    "reading": "1 Samuel 15",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "💚",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Deus vê o coração",
    "reading": "1 Samuel 16",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🪨",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Davi e o gigante Golias",
    "reading": "1 Samuel 17",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🤝",
+   "image": "img/kids/dias/familia.webp",
    "title": "Melhores amigos",
    "reading": "1 Samuel 18–19",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "🏹",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "O sinal das flechas",
    "reading": "1 Samuel 20",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "✂️",
+   "image": "img/kids/dias/reino.webp",
    "title": "Davi poupa o rei",
    "reading": "1 Samuel 21–24",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "emoji": "🍞",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Abigail, a mulher sábia",
    "reading": "1 Samuel 25",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "emoji": "💪",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Forte no Senhor",
    "reading": "1 Samuel 26–30",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "emoji": "🌄",
+   "image": "img/kids/dias/coragem.webp",
    "title": "O fim de Saul",
    "reading": "1 Samuel 31",
    "verse": {

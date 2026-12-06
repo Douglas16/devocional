@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "😊",
+   "image": "img/kids/dias/familia.webp",
    "title": "Deus vai terminar a obra",
    "reading": "Filipenses 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🙇",
+   "image": "img/kids/dias/reino.webp",
    "title": "O jeito humilde de Jesus",
    "reading": "Filipenses 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🏃",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Correndo para o prêmio",
    "reading": "Filipenses 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "💪",
+   "image": "img/kids/dias/familia.webp",
    "title": "Tudo posso naquele que me fortalece",
    "reading": "Filipenses 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "👑",
+   "image": "img/kids/dias/familia.webp",
    "title": "Jesus é o maior de todos",
    "reading": "Colossenses 1",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🌳",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Raízes bem fundas",
    "reading": "Colossenses 2",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "👕",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Vista-se de bondade",
    "reading": "Colossenses 3.1-17",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🧹",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Faça de todo o coração",
    "reading": "Colossenses 3.18 – 4",
    "verse": {

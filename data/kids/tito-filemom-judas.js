@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🏝️",
+   "image": "img/kids/dias/criacao.webp",
    "title": "A graça de Deus apareceu",
    "reading": "Tito 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🛁",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Lavados pela misericórdia",
    "reading": "Tito 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🤝",
+   "image": "img/kids/dias/familia.webp",
    "title": "Agora somos irmãos",
    "reading": "Filemom",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🛡️",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Deus guarda você",
    "reading": "Judas",
    "verse": {

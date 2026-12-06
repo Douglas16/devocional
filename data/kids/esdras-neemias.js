@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🎒",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A volta para casa",
    "reading": "Esdras 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🎺",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Choro e alegria juntos",
    "reading": "Esdras 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🏛️",
+   "image": "img/kids/dias/reino.webp",
    "title": "O templo fica pronto",
    "reading": "Esdras 5–6",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "📜",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Esdras ama a Palavra",
    "reading": "Esdras 7–10",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "😢",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Neemias chora e ora",
    "reading": "Neemias 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🧱",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Todo mundo ajudando",
    "reading": "Neemias 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🗡️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Uma mão na obra, outra na espada",
    "reading": "Neemias 4",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🎉",
+   "image": "img/kids/dias/coragem.webp",
    "title": "O muro fica pronto em 52 dias!",
    "reading": "Neemias 5–6",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "📖",
+   "image": "img/kids/dias/palavra.webp",
    "title": "A leitura da Palavra",
    "reading": "Neemias 8",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🙏",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Lembra-te de mim, ó Deus",
    "reading": "Neemias 9–13",
    "verse": {

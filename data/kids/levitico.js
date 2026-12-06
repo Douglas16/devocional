@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "🐑",
+   "image": "img/kids/dias/palavra.webp",
    "title": "No lugar de quem pecou",
    "reading": "Levítico 1–7",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🔥",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "O fogo que nunca apaga",
    "reading": "Levítico 8–10",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "✨",
+   "image": "img/kids/dias/palavra.webp",
    "title": "Sejam santos",
    "reading": "Levítico 11–15",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🐐",
+   "image": "img/kids/dias/oracao.webp",
    "title": "O grande dia do perdão",
    "reading": "Levítico 16",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "❤️",
+   "image": "img/kids/dias/familia.webp",
    "title": "Ame o seu próximo",
    "reading": "Levítico 17–20",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🎉",
+   "image": "img/kids/dias/oracao.webp",
    "title": "As festas de Deus",
    "reading": "Levítico 23",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🎺",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O ano da liberdade",
    "reading": "Levítico 24–25",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🚶",
+   "image": "img/kids/dias/familia.webp",
    "title": "Deus anda no meio do povo",
    "reading": "Levítico 26–27",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "👣",
+   "image": "img/kids/dias/reino.webp",
    "title": "Aonde você for, eu irei",
    "reading": "Rute 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🌾",
+   "image": "img/kids/dias/jardim.webp",
    "title": "Rute colhe no campo de Boaz",
    "reading": "Rute 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "💍",
+   "image": "img/kids/dias/oracao.webp",
    "title": "O resgatador",
    "reading": "Rute 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "👶",
+   "image": "img/kids/dias/reino.webp",
    "title": "O bisavô do rei Davi",
    "reading": "Rute 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "👸",
+   "image": "img/kids/dias/reino.webp",
    "title": "Ester vira rainha",
    "reading": "Ester 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "😠",
+   "image": "img/kids/dias/familia.webp",
    "title": "O plano malvado de Hamã",
    "reading": "Ester 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🙏",
+   "image": "img/kids/dias/familia.webp",
    "title": "Para um momento como este",
    "reading": "Ester 4",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🌟",
+   "image": "img/kids/dias/familia.webp",
    "title": "O cetro de ouro",
    "reading": "Ester 5",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "😴",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A noite em que o rei não dormiu",
    "reading": "Ester 6–7",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🎉",
+   "image": "img/kids/dias/oracao.webp",
    "title": "A tristeza vira festa",
    "reading": "Ester 8–10",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🕊️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "A bandeira do amor",
    "reading": "Cânticos 1–4",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🔥",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Um amor que nada apaga",
    "reading": "Cânticos 5–8",
    "verse": {

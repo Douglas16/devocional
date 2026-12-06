@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "☁️",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Jesus sobe ao céu",
    "reading": "Atos 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🔥",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Línguas de fogo!",
    "reading": "Atos 2.1-13",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🗣️",
+   "image": "img/kids/dias/reino.webp",
    "title": "Pedro conta sobre Jesus",
    "reading": "Atos 2.14-47",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🦵",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "O homem que pulou de alegria",
    "reading": "Atos 3",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "🦁",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Não podemos ficar calados",
    "reading": "Atos 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🗝️",
+   "image": "img/kids/dias/coragem.webp",
    "title": "O anjo abre a prisão",
    "reading": "Atos 5",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "🌟",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Estêvão, rosto de anjo",
    "reading": "Atos 6–7",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "emoji": "🛞",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Filipe e a carruagem",
    "reading": "Atos 8",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "emoji": "💡",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Uma luz na estrada",
    "reading": "Atos 9.1-19",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "emoji": "🧺",
+   "image": "img/kids/dias/arca.webp",
    "title": "A fuga no cesto",
    "reading": "Atos 9.20-31",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "emoji": "🧵",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Dorcas, a costureira",
    "reading": "Atos 9.32-43",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "emoji": "🍽️",
+   "image": "img/kids/dias/arca.webp",
    "title": "O sonho do lençol",
    "reading": "Atos 10",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "emoji": "✝️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Chamados de cristãos",
    "reading": "Atos 11",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "emoji": "🚪",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Pedro bate na porta",
    "reading": "Atos 12",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "emoji": "⛵",
+   "image": "img/kids/dias/jornada.webp",
    "title": "A primeira viagem missionária",
    "reading": "Atos 13",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "emoji": "🌾",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Deus mostra a sua bondade",
    "reading": "Atos 14",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "emoji": "🎁",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Salvos pela graça",
    "reading": "Atos 15",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "emoji": "💜",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Lídia abre o coração",
    "reading": "Atos 16.6-15",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "emoji": "🎵",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Cantando na prisão",
    "reading": "Atos 16.16-40",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "emoji": "🏛️",
+   "image": "img/kids/dias/jornada.webp",
    "title": "O Deus que ninguém conhecia",
    "reading": "Atos 17",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "emoji": "⛺",
+   "image": "img/kids/dias/coragem.webp",
    "title": "Não tenha medo, continue falando",
    "reading": "Atos 18",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "emoji": "🪟",
+   "image": "img/kids/dias/familia.webp",
    "title": "O menino que caiu da janela",
    "reading": "Atos 19–20",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "emoji": "👦",
+   "image": "img/kids/dias/jornada.webp",
    "title": "O sobrinho de Paulo",
    "reading": "Atos 21–23",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "emoji": "👑",
+   "image": "img/kids/dias/oracao.webp",
    "title": "Paulo fala aos reis",
    "reading": "Atos 24–26",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "emoji": "🌩️",
+   "image": "img/kids/dias/arca.webp",
    "title": "O naufrágio",
    "reading": "Atos 27",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "emoji": "🐍",
+   "image": "img/kids/dias/jornada.webp",
    "title": "Até chegar a Roma",
    "reading": "Atos 28",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "emoji": "✝️",
+   "image": "img/kids/dias/palavra.webp",
    "title": "A mensagem da cruz",
    "reading": "1 Coríntios 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "emoji": "🌱",
+   "image": "img/kids/dias/criacao.webp",
    "title": "Deus faz crescer",
    "reading": "1 Coríntios 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "emoji": "🏛️",
+   "image": "img/kids/dias/familia.webp",
    "title": "O corpo é casa do Espírito",
    "reading": "1 Coríntios 5–10",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "emoji": "🧩",
+   "image": "img/kids/dias/familia.webp",
    "title": "Um corpo, muitas partes",
    "reading": "1 Coríntios 11–12",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "emoji": "❤️",
+   "image": "img/kids/dias/promessa.webp",
    "title": "O amor é paciente",
    "reading": "1 Coríntios 13",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "emoji": "🌅",
+   "image": "img/kids/dias/celebracao.webp",
    "title": "Jesus ressuscitou!",
    "reading": "1 Coríntios 14–15",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "emoji": "💪",
+   "image": "img/kids/dias/promessa.webp",
    "title": "Façam tudo com amor",
    "reading": "1 Coríntios 16",
    "verse": {
