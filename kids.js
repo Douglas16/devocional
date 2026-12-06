@@ -71,7 +71,13 @@
     'index.html': ['aventura.html?livro=index', "Provérbios e Tiago: Sabedoria para cada dia", 'lectio-index-kids-v1', 13, '🦉', true],
     'eclesiastes.html': ['aventura.html?livro=eclesiastes', "Eclesiastes: O que vale a pena?", 'lectio-eclesiastes-kids-v1', 6, '⏳', true],
     'esdras-neemias.html': ['aventura.html?livro=esdras-neemias', "Esdras e Neemias: Reconstruindo com Deus", 'lectio-esdras-neemias-kids-v1', 10, '🧱', true],
-    'romanos.html': ['aventura.html?livro=romanos', "Romanos: A boa notícia de Jesus", 'lectio-romanos-kids-v1', 10, '📜', true]
+    'romanos.html': ['aventura.html?livro=romanos', "Romanos: A boa notícia de Jesus", 'lectio-romanos-kids-v1', 10, '📜', true],
+    'isaias.html': ['aventura.html?livro=isaias', "Isaías: O Salvador prometido", 'lectio-isaias-kids-v1', 12, '🕯️', true],
+    'jeremias-lamentacoes.html': ['aventura.html?livro=jeremias-lamentacoes', "Jeremias: O profeta que chorava", 'lectio-jeremias-lamentacoes-kids-v1', 9, '🏺', true],
+    'ezequiel.html': ['aventura.html?livro=ezequiel', "Ezequiel: Coração novo e ossos que vivem", 'lectio-ezequiel-kids-v1', 8, '🎡', true],
+    'oseias.html': ['aventura.html?livro=oseias', "Oseias: O amor que não desiste", 'lectio-oseias-kids-v1', 5, '🤝', true],
+    'joel-amos.html': ['aventura.html?livro=joel-amos', "Joel e Amós: Voltem para Deus", 'lectio-joel-amos-kids-v1', 6, '🌾', true],
+    'zacarias-malaquias.html': ['aventura.html?livro=zacarias-malaquias', "Zacarias e Malaquias: O Rei está chegando", 'lectio-zacarias-malaquias-kids-v1', 7, '🌟', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
