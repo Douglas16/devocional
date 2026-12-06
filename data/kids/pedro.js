@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-01.svg",
    "title": "Uma esperança viva",
    "reading": "1 Pedro 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-02.svg",
    "title": "Pedras vivas",
    "reading": "1 Pedro 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-03.svg",
    "title": "Prontos para responder",
    "reading": "1 Pedro 3–4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-04.svg",
    "title": "Ele cuida de você",
    "reading": "1 Pedro 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-05.svg",
    "title": "Uma escada de virtudes",
    "reading": "2 Pedro 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/pedro-06.svg",
    "title": "Deus é paciente",
    "reading": "2 Pedro 3",
    "verse": {

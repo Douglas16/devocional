@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-01.svg",
    "title": "Aonde você for, eu irei",
    "reading": "Rute 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-02.svg",
    "title": "Rute colhe no campo de Boaz",
    "reading": "Rute 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-03.svg",
    "title": "O resgatador",
    "reading": "Rute 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-04.svg",
    "title": "O bisavô do rei Davi",
    "reading": "Rute 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-05.svg",
    "title": "Ester vira rainha",
    "reading": "Ester 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-06.svg",
    "title": "O plano malvado de Hamã",
    "reading": "Ester 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-07.svg",
    "title": "Para um momento como este",
    "reading": "Ester 4",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-08.svg",
    "title": "O cetro de ouro",
    "reading": "Ester 5",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-09.svg",
    "title": "A noite em que o rei não dormiu",
    "reading": "Ester 6–7",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-10.svg",
    "title": "A tristeza vira festa",
    "reading": "Ester 8–10",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-11.svg",
    "title": "A bandeira do amor",
    "reading": "Cânticos 1–4",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/rute-ester-canticos-12.svg",
    "title": "Um amor que nada apaga",
    "reading": "Cânticos 5–8",
    "verse": {

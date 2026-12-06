@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-01.svg",
    "title": "Um anjo visita Maria",
    "reading": "Lucas 1.26-38",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/sinoticos-02.svg",
    "title": "O nome Jesus",
    "reading": "Mateus 1.18-25",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/sinoticos-03.svg",
    "title": "Nasceu o Salvador!",
    "reading": "Lucas 2.1-20",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-04.svg",
    "title": "Os magos seguem a estrela",
    "reading": "Mateus 2",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/sinoticos-05.svg",
    "title": "Jesus menino no templo",
    "reading": "Lucas 2.41-52",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-06.svg",
    "title": "O batismo de Jesus",
    "reading": "Mateus 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/sinoticos-07.svg",
    "title": "Jesus vence a tentação",
    "reading": "Mateus 4.1-11",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-08.svg",
    "title": "Pescadores de gente",
    "reading": "Lucas 5.1-11",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/sinoticos-09.svg",
    "title": "O amigo que desceu pelo teto",
    "reading": "Marcos 2.1-12",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-10.svg",
    "title": "Sal e luz",
    "reading": "Mateus 5.1-16",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-11.svg",
    "title": "Jesus ensina a orar",
    "reading": "Mateus 6.5-15",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/sinoticos-12.svg",
    "title": "Os passarinhos e as flores",
    "reading": "Mateus 6.25-34",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/sinoticos-13.svg",
    "title": "A casa na rocha",
    "reading": "Mateus 7.24-29",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-14.svg",
    "title": "Jesus acalma a tempestade",
    "reading": "Marcos 4.35-41",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/sinoticos-15.svg",
    "title": "Menina, levante-se!",
    "reading": "Marcos 5.21-43",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-16.svg",
    "title": "A história do semeador",
    "reading": "Mateus 13.1-23",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-17.svg",
    "title": "O bom samaritano",
    "reading": "Lucas 10.25-37",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-18.svg",
    "title": "Marta e Maria",
    "reading": "Lucas 10.38-42",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/sinoticos-19.svg",
    "title": "Pedro anda sobre as águas",
    "reading": "Mateus 14.22-33",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/sinoticos-20.svg",
    "title": "Deixem vir as crianças",
    "reading": "Marcos 10.13-16",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/sinoticos-21.svg",
    "title": "A ovelha perdida",
    "reading": "Lucas 15.1-7",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/sinoticos-22.svg",
    "title": "O pai que correu",
    "reading": "Lucas 15.11-32",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/sinoticos-23.svg",
    "title": "O único que voltou",
    "reading": "Lucas 17.11-19",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/sinoticos-24.svg",
    "title": "Zaqueu desce da árvore",
    "reading": "Lucas 19.1-10",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-25.svg",
    "title": "Bartimeu grita por Jesus",
    "reading": "Marcos 10.46-52",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/sinoticos-26.svg",
    "title": "Quem é Jesus?",
    "reading": "Mateus 16.13-20",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-27.svg",
    "title": "Jesus brilha no monte",
    "reading": "Mateus 17.1-8",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-28.svg",
    "title": "Perdoar quantas vezes?",
    "reading": "Mateus 18.21-35",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-29.svg",
    "title": "As duas moedinhas",
    "reading": "Marcos 12.41-44",
    "verse": {
@@ -560,7 +560,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 30,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-30.svg",
    "title": "Fizeram a mim",
    "reading": "Mateus 25.31-40",
    "verse": {
@@ -579,7 +579,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 31,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/sinoticos-31.svg",
    "title": "O publicano que pediu misericórdia",
    "reading": "Lucas 18.9-14",
    "verse": {
@@ -598,7 +598,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 32,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-32.svg",
    "title": "Hosana ao Rei!",
    "reading": "Mateus 21.1-11",
    "verse": {
@@ -617,7 +617,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 33,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/sinoticos-33.svg",
    "title": "A última ceia",
    "reading": "Mateus 26.17-30",
    "verse": {
@@ -636,7 +636,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 34,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/sinoticos-34.svg",
    "title": "Jesus ora no jardim",
    "reading": "Mateus 26.36-46",
    "verse": {
@@ -655,7 +655,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 35,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-35.svg",
    "title": "Pedro e o galo",
    "reading": "Lucas 22.54-62",
    "verse": {
@@ -674,7 +674,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 36,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/sinoticos-36.svg",
    "title": "Jesus no lugar de Barrabás",
    "reading": "Lucas 23.1-25",
    "verse": {
@@ -693,7 +693,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 37,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-37.svg",
    "title": "Hoje você estará comigo",
    "reading": "Lucas 23.26-49",
    "verse": {
@@ -712,7 +712,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 38,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/sinoticos-38.svg",
    "title": "Ele está vivo!",
    "reading": "Mateus 28.1-10",
    "verse": {
@@ -731,7 +731,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 39,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/sinoticos-39.svg",
    "title": "No caminho de Emaús",
    "reading": "Lucas 24.13-35",
    "verse": {
@@ -750,7 +750,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 40,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/sinoticos-40.svg",
    "title": "Vão e contem a todos!",
    "reading": "Mateus 28.16-20; Lucas 24.50-53",
    "verse": {

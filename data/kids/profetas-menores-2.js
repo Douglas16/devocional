@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-01.svg",
    "title": "Obadias: o orgulho cai",
    "reading": "Obadias",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-02.svg",
    "title": "Jonas foge de Deus",
    "reading": "Jonas 1",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-03.svg",
    "title": "Oração dentro do peixe",
    "reading": "Jonas 2",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-04.svg",
    "title": "Nínive se arrepende",
    "reading": "Jonas 3",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-05.svg",
    "title": "A plantinha de Jonas",
    "reading": "Jonas 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-06.svg",
    "title": "Um Rei nascerá em Belém",
    "reading": "Miqueias 1–5",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-07.svg",
    "title": "Pecados no fundo do mar",
    "reading": "Miqueias 6–7",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-08.svg",
    "title": "Naum: Deus é um refúgio",
    "reading": "Naum",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-09.svg",
    "title": "Habacuque pergunta a Deus",
    "reading": "Habacuque 1–2",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-10.svg",
    "title": "Alegre mesmo assim",
    "reading": "Habacuque 3",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-11.svg",
    "title": "Deus canta de alegria por você",
    "reading": "Sofonias",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/profetas-menores-2-12.svg",
    "title": "Ageu: Coragem, vamos construir!",
    "reading": "Ageu",
    "verse": {

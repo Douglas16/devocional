@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-01.svg",
    "title": "Não diga que é muito jovem",
    "reading": "Jeremias 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-02.svg",
    "title": "A fonte e o balde furado",
    "reading": "Jeremias 2–7",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-03.svg",
    "title": "A árvore perto do rio",
    "reading": "Jeremias 17",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-04.svg",
    "title": "O oleiro e o barro",
    "reading": "Jeremias 18–19",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-05.svg",
    "title": "Planos de esperança",
    "reading": "Jeremias 29",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-06.svg",
    "title": "Um amor que não acaba",
    "reading": "Jeremias 30–31",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-07.svg",
    "title": "Nada é difícil demais",
    "reading": "Jeremias 32–33",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-08.svg",
    "title": "Tirado do poço",
    "reading": "Jeremias 36–38",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jeremias-lamentacoes-09.svg",
    "title": "Novas a cada manhã",
    "reading": "Lamentações 3",
    "verse": {

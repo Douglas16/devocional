@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/josue-01.svg",
    "title": "Seja forte e corajoso!",
    "reading": "Josué 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/josue-02.svg",
    "title": "Raabe e o cordão vermelho",
    "reading": "Josué 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/josue-03.svg",
    "title": "O rio para e as pedras lembram",
    "reading": "Josué 3–4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/josue-04.svg",
    "title": "O comandante do exército de Deus",
    "reading": "Josué 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/josue-05.svg",
    "title": "Os muros de Jericó",
    "reading": "Josué 6",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/josue-06.svg",
    "title": "O pecado escondido",
    "reading": "Josué 7–8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/josue-07.svg",
    "title": "Os pães velhos",
    "reading": "Josué 9",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/josue-08.svg",
    "title": "O dia em que o sol parou",
    "reading": "Josué 10–12",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/josue-09.svg",
    "title": "Calebe quer a montanha",
    "reading": "Josué 13–19",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/josue-10.svg",
    "title": "Nenhuma promessa falhou",
    "reading": "Josué 20–22",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/josue-11.svg",
    "title": "Josué se despede",
    "reading": "Josué 23",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/josue-12.svg",
    "title": "Eu e a minha família",
    "reading": "Josué 24",
    "verse": {

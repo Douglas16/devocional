@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/daniel-01.svg",
    "title": "Daniel decide ser fiel",
    "reading": "Daniel 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/daniel-02.svg",
    "title": "O sonho da estátua gigante",
    "reading": "Daniel 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/daniel-03.svg",
    "title": "Os três amigos na fornalha",
    "reading": "Daniel 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/daniel-04.svg",
    "title": "O rei que comeu capim",
    "reading": "Daniel 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/daniel-05.svg",
    "title": "A mão que escreveu na parede",
    "reading": "Daniel 5",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/daniel-06.svg",
    "title": "Daniel na cova dos leões",
    "reading": "Daniel 6",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/daniel-07.svg",
    "title": "O Rei que vem do céu",
    "reading": "Daniel 7",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/daniel-08.svg",
    "title": "O carneiro e o bode",
    "reading": "Daniel 8",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/daniel-09.svg",
    "title": "Daniel pede perdão pelo povo",
    "reading": "Daniel 9",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/daniel-10.svg",
    "title": "Não tenha medo, muito amado",
    "reading": "Daniel 10",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/daniel-11.svg",
    "title": "O povo que conhece a Deus",
    "reading": "Daniel 11",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/daniel-12.svg",
    "title": "Brilhar como estrelas",
    "reading": "Daniel 12",
    "verse": {

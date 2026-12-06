@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-01.svg",
    "title": "Um homem bom",
    "reading": "Jó 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-02.svg",
    "title": "Amigos que ficaram em silêncio",
    "reading": "Jó 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-03.svg",
    "title": "Jó conta a sua dor",
    "reading": "Jó 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-04.svg",
    "title": "Amigos que falaram demais",
    "reading": "Jó 4–14",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/jo-05.svg",
    "title": "Alguém no céu me defende",
    "reading": "Jó 15–17",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/jo-06.svg",
    "title": "Eu sei que o meu Redentor vive!",
    "reading": "Jó 18–19",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-07.svg",
    "title": "Onde fica a sabedoria?",
    "reading": "Jó 20–31",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-08.svg",
    "title": "Eliú fala do sopro de Deus",
    "reading": "Jó 32–37",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/jo-09.svg",
    "title": "Deus fala na tempestade",
    "reading": "Jó 38–41",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/jo-10.svg",
    "title": "Agora os meus olhos te viram",
    "reading": "Jó 42",
    "verse": {

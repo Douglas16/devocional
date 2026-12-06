@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/tito-filemom-judas-01.svg",
    "title": "A graça de Deus apareceu",
    "reading": "Tito 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/tito-filemom-judas-02.svg",
    "title": "Lavados pela misericórdia",
    "reading": "Tito 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/tito-filemom-judas-03.svg",
    "title": "Agora somos irmãos",
    "reading": "Filemom",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/tito-filemom-judas-04.svg",
    "title": "Deus guarda você",
    "reading": "Judas",
    "verse": {

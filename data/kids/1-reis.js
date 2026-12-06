@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/1-reis-01.svg",
    "title": "Davi traz a arca cantando",
    "reading": "1 Crônicas 13–16",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-02.svg",
    "title": "Tudo vem de ti",
    "reading": "1 Crônicas 22–29",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-reis-03.svg",
    "title": "Salomão pede sabedoria",
    "reading": "1 Reis 1–3.15",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/1-reis-04.svg",
    "title": "As duas mães e o bebê",
    "reading": "1 Reis 3.16-28",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/1-reis-05.svg",
    "title": "O rei que sabia tudo dos bichos",
    "reading": "1 Reis 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-06.svg",
    "title": "O templo de Deus",
    "reading": "1 Reis 5–8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-07.svg",
    "title": "A rainha que veio de longe",
    "reading": "1 Reis 9–10",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-reis-08.svg",
    "title": "O coração dividido",
    "reading": "1 Reis 11",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-09.svg",
    "title": "O reino se divide",
    "reading": "1 Reis 12–16",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-10.svg",
    "title": "Elias, os corvos e a viúva",
    "reading": "1 Reis 17",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/1-reis-11.svg",
    "title": "Fogo do céu no monte Carmelo",
    "reading": "1 Reis 18",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-reis-12.svg",
    "title": "O sussurro suave",
    "reading": "1 Reis 19",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/1-reis-13.svg",
    "title": "A vinha de Nabote",
    "reading": "1 Reis 20–21",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-reis-14.svg",
    "title": "Micaías fala a verdade",
    "reading": "1 Reis 22",
    "verse": {

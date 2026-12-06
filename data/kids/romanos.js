@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/romanos-01.svg",
    "title": "Não me envergonho",
    "reading": "Romanos 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/romanos-02.svg",
    "title": "Todos erraram o alvo",
    "reading": "Romanos 2–3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/romanos-03.svg",
    "title": "Abraão creu",
    "reading": "Romanos 4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/romanos-04.svg",
    "title": "Amados quando ainda éramos pecadores",
    "reading": "Romanos 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/romanos-05.svg",
    "title": "O presente da vida eterna",
    "reading": "Romanos 6–7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/romanos-06.svg",
    "title": "Nada nos separa",
    "reading": "Romanos 8",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/romanos-07.svg",
    "title": "Quem invocar será salvo",
    "reading": "Romanos 9–11",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/romanos-08.svg",
    "title": "Não se molde ao mundo",
    "reading": "Romanos 12",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/romanos-09.svg",
    "title": "O amor cumpre a lei",
    "reading": "Romanos 13–14",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/romanos-10.svg",
    "title": "Cheios de esperança",
    "reading": "Romanos 15–16",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-samuel-01.svg",
    "title": "Ana pede um filho",
    "reading": "1 Samuel 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/1-samuel-02.svg",
    "title": "A canção de Ana",
    "reading": "1 Samuel 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-samuel-03.svg",
    "title": "Fala, Senhor!",
    "reading": "1 Samuel 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/1-samuel-04.svg",
    "title": "A arca e a estátua que caiu",
    "reading": "1 Samuel 4–6",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-05.svg",
    "title": "Até aqui o Senhor nos ajudou",
    "reading": "1 Samuel 7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/1-samuel-06.svg",
    "title": "O povo quer um rei",
    "reading": "1 Samuel 8–10",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-07.svg",
    "title": "Saul não espera",
    "reading": "1 Samuel 11–13",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-08.svg",
    "title": "Jônatas e o escudeiro",
    "reading": "1 Samuel 14",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-09.svg",
    "title": "Obedecer é melhor",
    "reading": "1 Samuel 15",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/1-samuel-10.svg",
    "title": "Deus vê o coração",
    "reading": "1 Samuel 16",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-11.svg",
    "title": "Davi e o gigante Golias",
    "reading": "1 Samuel 17",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/1-samuel-12.svg",
    "title": "Melhores amigos",
    "reading": "1 Samuel 18–19",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/1-samuel-13.svg",
    "title": "O sinal das flechas",
    "reading": "1 Samuel 20",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/1-samuel-14.svg",
    "title": "Davi poupa o rei",
    "reading": "1 Samuel 21–24",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-15.svg",
    "title": "Abigail, a mulher sábia",
    "reading": "1 Samuel 25",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-16.svg",
    "title": "Forte no Senhor",
    "reading": "1 Samuel 26–30",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/1-samuel-17.svg",
    "title": "O fim de Saul",
    "reading": "1 Samuel 31",
    "verse": {

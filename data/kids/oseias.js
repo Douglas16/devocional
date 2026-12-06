@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/oseias-01.svg",
    "title": "Um amor que foi embora",
    "reading": "Oseias 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/oseias-02.svg",
    "title": "Comprada de volta",
    "reading": "Oseias 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/oseias-03.svg",
    "title": "Conheçamos o Senhor",
    "reading": "Oseias 4–7",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/oseias-04.svg",
    "title": "Ensinando a andar",
    "reading": "Oseias 11",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/oseias-05.svg",
    "title": "Florescer de novo",
    "reading": "Oseias 12–14",
    "verse": {

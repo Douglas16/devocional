@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/apocalipse-01.svg",
    "title": "Jesus brilhando",
    "reading": "Apocalipse 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/apocalipse-02.svg",
    "title": "Jesus bate na porta",
    "reading": "Apocalipse 2–3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/apocalipse-03.svg",
    "title": "O trono no céu",
    "reading": "Apocalipse 4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/apocalipse-04.svg",
    "title": "O Cordeiro é digno",
    "reading": "Apocalipse 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/apocalipse-05.svg",
    "title": "Uma multidão de todos os povos",
    "reading": "Apocalipse 6–7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/apocalipse-06.svg",
    "title": "O dragão é derrotado",
    "reading": "Apocalipse 12–19",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/apocalipse-07.svg",
    "title": "Tudo novo!",
    "reading": "Apocalipse 21",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/apocalipse-08.svg",
    "title": "Vem, Senhor Jesus!",
    "reading": "Apocalipse 22",
    "verse": {

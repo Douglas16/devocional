@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/genesis-01.svg",
    "title": "Deus criou tudo!",
    "reading": "Gênesis 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-02.svg",
    "title": "O jardim do Éden",
    "reading": "Gênesis 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-03.svg",
    "title": "A primeira desobediência",
    "reading": "Gênesis 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-04.svg",
    "title": "Caim e Abel",
    "reading": "Gênesis 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/genesis-05.svg",
    "title": "Enoque andava com Deus",
    "reading": "Gênesis 5",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/genesis-06.svg",
    "title": "Noé constrói a arca",
    "reading": "Gênesis 6",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/genesis-07.svg",
    "title": "Dentro da arca",
    "reading": "Gênesis 7–8",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/genesis-08.svg",
    "title": "A promessa do arco-íris",
    "reading": "Gênesis 9",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/genesis-09.svg",
    "title": "A torre de Babel",
    "reading": "Gênesis 10–11",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/genesis-10.svg",
    "title": "Deus chama Abrão",
    "reading": "Gênesis 12",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-11.svg",
    "title": "Abrão escolhe a paz",
    "reading": "Gênesis 13–14",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/genesis-12.svg",
    "title": "Conte as estrelas",
    "reading": "Gênesis 15",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-13.svg",
    "title": "O Deus que me vê",
    "reading": "Gênesis 16",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-14.svg",
    "title": "Nada é impossível para Deus",
    "reading": "Gênesis 17–18.15",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/genesis-15.svg",
    "title": "Abraão ora pela cidade",
    "reading": "Gênesis 18.16 – 19",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/genesis-16.svg",
    "title": "Isaque, o filho da alegria",
    "reading": "Gênesis 20–21",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/genesis-17.svg",
    "title": "Deus vai providenciar",
    "reading": "Gênesis 22",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-18.svg",
    "title": "Uma noiva para Isaque",
    "reading": "Gênesis 23–24",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/genesis-19.svg",
    "title": "Gêmeos e poços",
    "reading": "Gênesis 25–26",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/genesis-20.svg",
    "title": "A escada até o céu",
    "reading": "Gênesis 27–28",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-21.svg",
    "title": "Jacó e Raquel",
    "reading": "Gênesis 29–30",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/genesis-22.svg",
    "title": "Jacó luta e ganha um nome novo",
    "reading": "Gênesis 31–32",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/genesis-23.svg",
    "title": "Os irmãos se abraçam",
    "reading": "Gênesis 33",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/genesis-24.svg",
    "title": "De volta a Betel",
    "reading": "Gênesis 34–36",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/genesis-25.svg",
    "title": "José, o menino da túnica colorida",
    "reading": "Gênesis 37; 39",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-26.svg",
    "title": "Os sonhos do faraó",
    "reading": "Gênesis 40–41",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/genesis-27.svg",
    "title": "Os irmãos vão ao Egito",
    "reading": "Gênesis 42–43",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/genesis-28.svg",
    "title": "Judá toma o lugar do irmão",
    "reading": "Gênesis 44",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/genesis-29.svg",
    "title": "Eu sou José!",
    "reading": "Gênesis 45–47",
    "verse": {
@@ -560,7 +560,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 30,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/genesis-30.svg",
    "title": "Deus transformou em bem",
    "reading": "Gênesis 48–50",
    "verse": {

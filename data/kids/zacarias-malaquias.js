@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-01.svg",
    "title": "Cavalos e anjos",
    "reading": "Zacarias 1–3",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-02.svg",
    "title": "Não por força, mas pelo Espírito",
    "reading": "Zacarias 4–8",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-03.svg",
    "title": "O Rei no jumentinho",
    "reading": "Zacarias 9–11",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-04.svg",
    "title": "O Senhor será Rei de toda a terra",
    "reading": "Zacarias 12–14",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-05.svg",
    "title": "Eu sempre amei vocês",
    "reading": "Malaquias 1–2",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-06.svg",
    "title": "Experimentem e vejam",
    "reading": "Malaquias 3",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/zacarias-malaquias-07.svg",
    "title": "O sol da justiça",
    "reading": "Malaquias 4",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/2-reis-01.svg",
    "title": "Se o meu povo orar",
    "reading": "2 Crônicas 6–7",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/2-reis-02.svg",
    "title": "O carro de fogo",
    "reading": "2 Reis 1–2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/2-reis-03.svg",
    "title": "O azeite que não parava",
    "reading": "2 Reis 4.1-7",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/2-reis-04.svg",
    "title": "O quartinho e o menino",
    "reading": "2 Reis 4.8-37",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/2-reis-05.svg",
    "title": "Naamã mergulha sete vezes",
    "reading": "2 Reis 5",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/2-reis-06.svg",
    "title": "O machado que boiou",
    "reading": "2 Reis 6.1-7",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/2-reis-07.svg",
    "title": "O exército invisível",
    "reading": "2 Reis 6.8-23",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/2-reis-08.svg",
    "title": "Joás, o rei de sete anos",
    "reading": "2 Reis 11–12",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/2-reis-09.svg",
    "title": "Cantando na frente do exército",
    "reading": "2 Crônicas 20",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/2-reis-10.svg",
    "title": "Ezequias leva a carta a Deus",
    "reading": "2 Reis 18–19",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/2-reis-11.svg",
    "title": "A sombra que voltou",
    "reading": "2 Reis 20",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/2-reis-12.svg",
    "title": "Josias encontra o livro perdido",
    "reading": "2 Reis 22–23",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/2-reis-13.svg",
    "title": "Jerusalém cai",
    "reading": "2 Reis 24–25",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/2-reis-14.svg",
    "title": "Voltem para casa!",
    "reading": "2 Crônicas 36",
    "verse": {

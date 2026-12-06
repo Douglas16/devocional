@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/timoteo-01.svg",
    "title": "Jesus veio salvar pecadores",
    "reading": "1 Timóteo 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/timoteo-02.svg",
    "title": "Seja exemplo",
    "reading": "1 Timóteo 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/timoteo-03.svg",
    "title": "Contentes com o que temos",
    "reading": "1 Timóteo 5–6",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/timoteo-04.svg",
    "title": "A fé da vovó e da mamãe",
    "reading": "2 Timóteo 1–2",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/timoteo-05.svg",
    "title": "Desde criança",
    "reading": "2 Timóteo 3",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/timoteo-06.svg",
    "title": "Terminei a corrida",
    "reading": "2 Timóteo 4",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/hebreus-01.svg",
    "title": "Jesus é maior que os anjos",
    "reading": "Hebreus 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/hebreus-02.svg",
    "title": "A Palavra viva",
    "reading": "Hebreus 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/hebreus-03.svg",
    "title": "Jesus ora por nós",
    "reading": "Hebreus 5–7",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/hebreus-04.svg",
    "title": "Um sacrifício de uma vez por todas",
    "reading": "Hebreus 8–10",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/hebreus-05.svg",
    "title": "Os heróis da fé",
    "reading": "Hebreus 11",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/hebreus-06.svg",
    "title": "Olhos em Jesus",
    "reading": "Hebreus 12",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/hebreus-07.svg",
    "title": "O mesmo ontem, hoje e sempre",
    "reading": "Hebreus 13",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/hebreus-08.svg",
    "title": "Deus nunca vai deixar você",
    "reading": "Hebreus 13.5-25",
    "verse": {

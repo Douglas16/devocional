@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/levitico-01.svg",
    "title": "No lugar de quem pecou",
    "reading": "Levítico 1–7",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/levitico-02.svg",
    "title": "O fogo que nunca apaga",
    "reading": "Levítico 8–10",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/levitico-03.svg",
    "title": "Sejam santos",
    "reading": "Levítico 11–15",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/levitico-04.svg",
    "title": "O grande dia do perdão",
    "reading": "Levítico 16",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/levitico-05.svg",
    "title": "Ame o seu próximo",
    "reading": "Levítico 17–20",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/levitico-06.svg",
    "title": "As festas de Deus",
    "reading": "Levítico 23",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/levitico-07.svg",
    "title": "O ano da liberdade",
    "reading": "Levítico 24–25",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/levitico-08.svg",
    "title": "Deus anda no meio do povo",
    "reading": "Levítico 26–27",
    "verse": {

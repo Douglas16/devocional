@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-01.svg",
    "title": "Deus vai terminar a obra",
    "reading": "Filipenses 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-02.svg",
    "title": "O jeito humilde de Jesus",
    "reading": "Filipenses 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-03.svg",
    "title": "Correndo para o prêmio",
    "reading": "Filipenses 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-04.svg",
    "title": "Tudo posso naquele que me fortalece",
    "reading": "Filipenses 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-05.svg",
    "title": "Jesus é o maior de todos",
    "reading": "Colossenses 1",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-06.svg",
    "title": "Raízes bem fundas",
    "reading": "Colossenses 2",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-07.svg",
    "title": "Vista-se de bondade",
    "reading": "Colossenses 3.1-17",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/filipenses-colossenses-08.svg",
    "title": "Faça de todo o coração",
    "reading": "Colossenses 3.18 – 4",
    "verse": {

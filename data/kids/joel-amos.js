@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/joel-amos-01.svg",
    "title": "A nuvem de gafanhotos",
    "reading": "Joel 1–2.11",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/joel-amos-02.svg",
    "title": "Deus devolve os anos",
    "reading": "Joel 2.12-27",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/joel-amos-03.svg",
    "title": "O Espírito para todos",
    "reading": "Joel 2.28 – 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joel-amos-04.svg",
    "title": "O pastor que virou profeta",
    "reading": "Amós 1–4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/joel-amos-05.svg",
    "title": "Justiça como um rio",
    "reading": "Amós 5–6",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/joel-amos-06.svg",
    "title": "A cabana de Davi levantada",
    "reading": "Amós 7–9",
    "verse": {

@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/juizes-01.svg",
    "title": "O povo esquece de Deus",
    "reading": "Juízes 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/juizes-02.svg",
    "title": "Os primeiros libertadores",
    "reading": "Juízes 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/juizes-03.svg",
    "title": "Débora, a juíza corajosa",
    "reading": "Juízes 4–5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/juizes-04.svg",
    "title": "Gideão, o guerreiro com medo",
    "reading": "Juízes 6",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/juizes-05.svg",
    "title": "Os 300 com jarros e tochas",
    "reading": "Juízes 7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/juizes-06.svg",
    "title": "Só Deus é o Rei",
    "reading": "Juízes 8–9",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/juizes-07.svg",
    "title": "Deus não suportou ver o povo sofrer",
    "reading": "Juízes 10–12",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/juizes-08.svg",
    "title": "Um bebê prometido",
    "reading": "Juízes 13",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/juizes-09.svg",
    "title": "Sansão e o leão",
    "reading": "Juízes 14",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/juizes-10.svg",
    "title": "A água que brotou",
    "reading": "Juízes 15",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/juizes-11.svg",
    "title": "Sansão e Dalila",
    "reading": "Juízes 16",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/juizes-12.svg",
    "title": "Precisamos de um Rei bom",
    "reading": "Juízes 17–21",
    "verse": {

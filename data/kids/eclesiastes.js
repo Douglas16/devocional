@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/eclesiastes-01.svg",
    "title": "Como correr atrás do vento",
    "reading": "Eclesiastes 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/eclesiastes-02.svg",
    "title": "Tempo para tudo",
    "reading": "Eclesiastes 3",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/eclesiastes-03.svg",
    "title": "Melhor dois do que um",
    "reading": "Eclesiastes 4–5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/eclesiastes-04.svg",
    "title": "O fim é melhor que o começo",
    "reading": "Eclesiastes 6–8",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/eclesiastes-05.svg",
    "title": "Lance o pão sobre as águas",
    "reading": "Eclesiastes 9–11",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/eclesiastes-06.svg",
    "title": "Lembre-se de Deus enquanto é jovem",
    "reading": "Eclesiastes 12",
    "verse": {

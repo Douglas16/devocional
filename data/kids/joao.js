@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-01.svg",
    "title": "Jesus veio morar com a gente",
    "reading": "João 1.1-18",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-02.svg",
    "title": "Venha ver!",
    "reading": "João 1.19-51",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-03.svg",
    "title": "A festa e o templo",
    "reading": "João 2",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/joao-04.svg",
    "title": "O maior amor do mundo",
    "reading": "João 3.1-21",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/joao-05.svg",
    "title": "A água que mata a sede",
    "reading": "João 4.1-42",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/joao-06.svg",
    "title": "Levante-se e ande!",
    "reading": "João 5",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-07.svg",
    "title": "Pão para todo mundo",
    "reading": "João 6.1-40",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/joao-08.svg",
    "title": "Eu vou ficar com Jesus",
    "reading": "João 6.41-71",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-09.svg",
    "title": "A luz do mundo",
    "reading": "João 7–8",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-10.svg",
    "title": "Agora eu vejo!",
    "reading": "João 9",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/joao-11.svg",
    "title": "O bom pastor",
    "reading": "João 10",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-12.svg",
    "title": "Lázaro, venha para fora!",
    "reading": "João 11",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/joao-13.svg",
    "title": "A sementinha",
    "reading": "João 12",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/joao-14.svg",
    "title": "O Rei que lava pés",
    "reading": "João 13",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/joao-15.svg",
    "title": "O caminho para a casa do Pai",
    "reading": "João 14",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/joao-16.svg",
    "title": "A árvore de uvas",
    "reading": "João 15",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-17.svg",
    "title": "O Ajudador e a oração de Jesus",
    "reading": "João 16–17",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-18.svg",
    "title": "Jesus deu a vida por nós",
    "reading": "João 18–19",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-19.svg",
    "title": "Jesus está vivo!",
    "reading": "João 20",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/joao-20.svg",
    "title": "Você me ama?",
    "reading": "João 21",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/joao-21.svg",
    "title": "Andando na luz",
    "reading": "1 João 1.1 – 2.6",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/joao-22.svg",
    "title": "Amar é ficar na luz",
    "reading": "1 João 2.7-27",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/joao-23.svg",
    "title": "Somos filhos de Deus",
    "reading": "1 João 2.28 – 3.24",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/joao-24.svg",
    "title": "Deus é amor",
    "reading": "1 João 4",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/joao-25.svg",
    "title": "A fé que vence",
    "reading": "1 João 5",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/joao-26.svg",
    "title": "Caminhando no amor",
    "reading": "2 João",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/joao-27.svg",
    "title": "Portas abertas",
    "reading": "3 João",
    "verse": {

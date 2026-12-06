@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-01.svg",
    "title": "Um povo que sofria",
    "reading": "Êxodo 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-02.svg",
    "title": "O bebê no cesto",
    "reading": "Êxodo 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-03.svg",
    "title": "A sarça que não queimava",
    "reading": "Êxodo 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-04.svg",
    "title": "Mas eu não sei falar!",
    "reading": "Êxodo 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-05.svg",
    "title": "O faraó diz não",
    "reading": "Êxodo 5–6",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-06.svg",
    "title": "As pragas do Egito",
    "reading": "Êxodo 7–10",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-07.svg",
    "title": "O sangue do cordeiro",
    "reading": "Êxodo 11–12",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-08.svg",
    "title": "O mar se abre!",
    "reading": "Êxodo 13–14",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-09.svg",
    "title": "A canção da vitória",
    "reading": "Êxodo 15",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-10.svg",
    "title": "Pão que cai do céu",
    "reading": "Êxodo 16",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-11.svg",
    "title": "As mãos levantadas",
    "reading": "Êxodo 17",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-12.svg",
    "title": "O conselho do sogro",
    "reading": "Êxodo 18",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-13.svg",
    "title": "No monte Sinai",
    "reading": "Êxodo 19",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/palavra.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-14.svg",
    "title": "Os Dez Mandamentos",
    "reading": "Êxodo 20",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-15.svg",
    "title": "A aliança com Deus",
    "reading": "Êxodo 21–24",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-16.svg",
    "title": "Uma casa para Deus",
    "reading": "Êxodo 25–31",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-17.svg",
    "title": "O bezerro de ouro",
    "reading": "Êxodo 32",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-18.svg",
    "title": "Deus mostra a sua bondade",
    "reading": "Êxodo 33–34",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-19.svg",
    "title": "A glória enche a tenda",
    "reading": "Êxodo 35–40",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-20.svg",
    "title": "Deus carregou vocês",
    "reading": "Deuteronômio 1–3",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-21.svg",
    "title": "Procure Deus de todo o coração",
    "reading": "Deuteronômio 4–5",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-22.svg",
    "title": "Ame a Deus de todo o coração",
    "reading": "Deuteronômio 6",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-23.svg",
    "title": "Escolhidos por amor",
    "reading": "Deuteronômio 7",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-24.svg",
    "title": "Não se esqueça de Deus",
    "reading": "Deuteronômio 8",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-25.svg",
    "title": "Abra o coração para quem precisa",
    "reading": "Deuteronômio 10; 15",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-26.svg",
    "title": "Um profeta como Moisés",
    "reading": "Deuteronômio 18",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-27.svg",
    "title": "Escolha a vida",
    "reading": "Deuteronômio 28–30",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-28.svg",
    "title": "Seja forte e corajoso",
    "reading": "Deuteronômio 31",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/exodo-deuteronomio-29.svg",
    "title": "Os braços eternos",
    "reading": "Deuteronômio 32–34",
    "verse": {

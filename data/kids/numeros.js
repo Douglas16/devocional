@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/numeros-01.svg",
    "title": "Contando o povo",
    "reading": "Números 1–4",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-02.svg",
    "title": "A bênção de Deus",
    "reading": "Números 5–8",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/numeros-03.svg",
    "title": "Codornas no acampamento",
    "reading": "Números 9–11",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-04.svg",
    "title": "Moisés, o homem humilde",
    "reading": "Números 12",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-05.svg",
    "title": "Os doze espiões",
    "reading": "Números 13",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-06.svg",
    "title": "Quarenta anos no deserto",
    "reading": "Números 14",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/numeros-07.svg",
    "title": "O cajado que floresceu",
    "reading": "Números 16–18",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/numeros-08.svg",
    "title": "Água da rocha",
    "reading": "Números 20",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-09.svg",
    "title": "Olhe e viva!",
    "reading": "Números 21",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-10.svg",
    "title": "A jumenta que falou",
    "reading": "Números 22–24",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/numeros-11.svg",
    "title": "As filhas corajosas",
    "reading": "Números 26–27",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/numeros-12.svg",
    "title": "Quase lá!",
    "reading": "Números 32–36",
    "verse": {

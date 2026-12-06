@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-01.svg",
    "title": "Só existe um evangelho",
    "reading": "Gálatas 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-02.svg",
    "title": "Cristo vive em mim",
    "reading": "Gálatas 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-03.svg",
    "title": "Todos um em Cristo",
    "reading": "Gálatas 3–4",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-04.svg",
    "title": "O fruto do Espírito",
    "reading": "Gálatas 5",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-05.svg",
    "title": "Carreguem os pesos uns dos outros",
    "reading": "Gálatas 6",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-06.svg",
    "title": "Escolhidos antes do mundo",
    "reading": "Efésios 1",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-07.svg",
    "title": "Salvos pela graça",
    "reading": "Efésios 2",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-08.svg",
    "title": "Muito mais do que pedimos",
    "reading": "Efésios 3",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-09.svg",
    "title": "Um só corpo",
    "reading": "Efésios 4",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-10.svg",
    "title": "Imitadores de Deus",
    "reading": "Efésios 5–6.9",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/galatas-efesios-11.svg",
    "title": "A armadura de Deus",
    "reading": "Efésios 6.10-24",
    "verse": {

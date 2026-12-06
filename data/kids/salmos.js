@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/jardim.webp",
+   "image": "img/kids/dias/individual/salmos-01.svg",
    "title": "A árvore feliz",
    "reading": "Salmo 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-02.svg",
    "title": "Dormir em paz",
    "reading": "Salmo 4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/salmos-03.svg",
    "title": "Que nome maravilhoso!",
    "reading": "Salmo 8",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/salmos-04.svg",
    "title": "O céu conta histórias",
    "reading": "Salmo 19",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/reino.webp",
+   "image": "img/kids/dias/individual/salmos-05.svg",
    "title": "Um salmo sobre a cruz",
    "reading": "Salmo 22",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/salmos-06.svg",
    "title": "O Senhor é o meu pastor",
    "reading": "Salmo 23",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/salmos-07.svg",
    "title": "Abram as portas para o Rei",
    "reading": "Salmo 24",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/salmos-08.svg",
    "title": "Minha luz, minha salvação",
    "reading": "Salmo 27",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-09.svg",
    "title": "Que alívio ser perdoado!",
    "reading": "Salmo 32",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-10.svg",
    "title": "Prove e veja!",
    "reading": "Salmo 34",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/jornada.webp",
+   "image": "img/kids/dias/individual/salmos-11.svg",
    "title": "Entregue o caminho",
    "reading": "Salmo 37",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-12.svg",
    "title": "Tirado da lama",
    "reading": "Salmo 40",
    "verse": {
@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/arca.webp",
+   "image": "img/kids/dias/individual/salmos-13.svg",
    "title": "Com sede de Deus",
    "reading": "Salmo 42",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/salmos-14.svg",
    "title": "Deus é o meu castelo",
    "reading": "Salmo 46",
    "verse": {
@@ -275,7 +275,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 15,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-15.svg",
    "title": "Um coração novo",
    "reading": "Salmo 51",
    "verse": {
@@ -294,7 +294,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 16,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/salmos-16.svg",
    "title": "Quando eu tiver medo",
    "reading": "Salmo 56",
    "verse": {
@@ -313,7 +313,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 17,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/salmos-17.svg",
    "title": "Um dia na casa de Deus",
    "reading": "Salmo 84",
    "verse": {
@@ -332,7 +332,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 18,
-   "image": "img/kids/dias/coragem.webp",
+   "image": "img/kids/dias/individual/salmos-18.svg",
    "title": "Protegido debaixo das asas",
    "reading": "Salmo 91",
    "verse": {
@@ -351,7 +351,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 19,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-19.svg",
    "title": "Venham adorar!",
    "reading": "Salmo 95",
    "verse": {
@@ -370,7 +370,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 20,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/salmos-20.svg",
    "title": "Gritem de alegria!",
    "reading": "Salmo 100",
    "verse": {
@@ -389,7 +389,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 21,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-21.svg",
    "title": "Não esqueça nenhuma bênção",
    "reading": "Salmo 103",
    "verse": {
@@ -408,7 +408,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 22,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-22.svg",
    "title": "Este é o dia!",
    "reading": "Salmo 118",
    "verse": {
@@ -427,7 +427,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 23,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-23.svg",
    "title": "Uma lanterna para os pés",
    "reading": "Salmo 119",
    "verse": {
@@ -446,7 +446,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 24,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-24.svg",
    "title": "De onde vem o meu socorro?",
    "reading": "Salmo 121",
    "verse": {
@@ -465,7 +465,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 25,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/salmos-25.svg",
    "title": "Como é bom viver unidos!",
    "reading": "Salmo 133",
    "verse": {
@@ -484,7 +484,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 26,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/salmos-26.svg",
    "title": "O amor dele dura para sempre",
    "reading": "Salmo 136",
    "verse": {
@@ -503,7 +503,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 27,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/salmos-27.svg",
    "title": "Feito de modo especial",
    "reading": "Salmo 139",
    "verse": {
@@ -522,7 +522,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 28,
-   "image": "img/kids/dias/familia.webp",
+   "image": "img/kids/dias/individual/salmos-28.svg",
    "title": "Deus é bom para todos",
    "reading": "Salmo 145",
    "verse": {
@@ -541,7 +541,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 29,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/salmos-29.svg",
    "title": "Toda a criação louva",
    "reading": "Salmo 148",
    "verse": {
@@ -560,7 +560,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 30,
-   "image": "img/kids/dias/celebracao.webp",
+   "image": "img/kids/dias/individual/salmos-30.svg",
    "title": "Tudo o que tem vida, louve!",
    "reading": "Salmo 150",
    "verse": {

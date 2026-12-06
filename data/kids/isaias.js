@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-01.svg",
    "title": "Brancos como a neve",
    "reading": "Isaías 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-02.svg",
    "title": "Eis-me aqui, envia-me!",
    "reading": "Isaías 6",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/isaias-03.svg",
    "title": "Um menino nos nasceu",
    "reading": "Isaías 7–9",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/pastor.webp",
+   "image": "img/kids/dias/individual/isaias-04.svg",
    "title": "O lobo e o cordeiro",
    "reading": "Isaías 11–12",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/isaias-05.svg",
    "title": "Perfeita paz",
    "reading": "Isaías 25–26",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-06.svg",
    "title": "Ezequias e o anjo",
    "reading": "Isaías 36–39",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-07.svg",
    "title": "Asas como águias",
    "reading": "Isaías 40",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-08.svg",
    "title": "Gravado nas mãos de Deus",
    "reading": "Isaías 43; 49",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/oracao.webp",
+   "image": "img/kids/dias/individual/isaias-09.svg",
    "title": "Ferido por nós",
    "reading": "Isaías 52–53",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-10.svg",
    "title": "Venham beber de graça",
    "reading": "Isaías 54–55",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/promessa.webp",
+   "image": "img/kids/dias/individual/isaias-11.svg",
    "title": "Boas notícias para os pobres",
    "reading": "Isaías 58–61",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/criacao.webp",
+   "image": "img/kids/dias/individual/isaias-12.svg",
    "title": "Novos céus e nova terra",
    "reading": "Isaías 62–66",
    "verse": {
