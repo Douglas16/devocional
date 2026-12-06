@@ -62,7 +62,12 @@
     'rute-ester-canticos.html': ['aventura.html?livro=rute-ester-canticos', 'Rute, Ester e a canção do amor', 'lectio-rute-ester-canticos-kids-v1', 12, '👑', true],
     '1-reis.html': ['aventura.html?livro=1-reis', 'Salomão e Elias: Reis e profetas', 'lectio-1-reis-kids-v1', 14, '🏛️', true],
     '2-reis.html': ['aventura.html?livro=2-reis', 'Eliseu e os reis: Deus nunca desiste', 'lectio-2-reis-kids-v1', 14, '🐎', true],
-    'profetas-menores-2.html': ['aventura.html?livro=profetas-menores-2', 'Jonas e os profetas: Deus perdoa', 'lectio-profetas-menores-2-kids-v1', 12, '🐳', true]
+    'profetas-menores-2.html': ['aventura.html?livro=profetas-menores-2', 'Jonas e os profetas: Deus perdoa', 'lectio-profetas-menores-2-kids-v1', 12, '🐳', true],
+    'levitico.html': ['aventura.html?livro=levitico', 'Levítico: Um Deus santo e perto', 'lectio-levitico-kids-v1', 8, '⛺', true],
+    'numeros.html': ['aventura.html?livro=numeros', 'Números: A viagem pelo deserto', 'lectio-numeros-kids-v1', 12, '🏜️', true],
+    'jo.html': ['aventura.html?livro=jo', 'Jó: Confiar quando dói', 'lectio-jo-kids-v1', 10, '🌪️', true],
+    'galatas-efesios.html': ['aventura.html?livro=galatas-efesios', 'Gálatas e Efésios: Livres e amados', 'lectio-galatas-efesios-kids-v1', 11, '🍇', true],
+    'filipenses-colossenses.html': ['aventura.html?livro=filipenses-colossenses', 'Filipenses e Colossenses: Alegria em Jesus', 'lectio-filipenses-colossenses-kids-v1', 8, '😄', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
