@@ -152,6 +152,42 @@
   --texture-blend: multiply;
 }
 
+/* Kids — só as cores do modo Kids (kids.css); fontes seguem o padrão */
+[data-theme="kids"] {
+  --bg: #fff8e7;
+  --bg-elev: #ffffff;
+  --bg-sunk: #ffefc7;
+  --ink: #2c2350;
+  --ink-2: #463c70;
+  --ink-3: #6f679a;
+  --ink-4: #b4aed0;
+  --line: #ffdf9a;
+  --line-strong: #ffc95c;
+  --accent: #e8518d;
+  --accent-2: #ff7aad;
+  --accent-soft: #ffe1ee;
+  --highlight: rgba(255, 214, 64, .55);
+  --shadow: 0 6px 0 rgba(44, 35, 80, .08);
+}
+
+/* Teen — só as cores do modo Teen (kids.css); fontes seguem o padrão */
+[data-theme="teen"] {
+  --bg: #0e0d1a;
+  --bg-elev: #19172b;
+  --bg-sunk: #121122;
+  --ink: #f2f0ff;
+  --ink-2: #cdc9e8;
+  --ink-3: #928db5;
+  --ink-4: #5d5880;
+  --line: #2c2947;
+  --line-strong: #443f6b;
+  --accent: #a98bff;
+  --accent-2: #5ee7d0;
+  --accent-soft: #2a2250;
+  --highlight: rgba(94, 231, 208, .28);
+  --shadow: 0 10px 30px rgba(0, 0, 0, .4);
+}
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
 
 html, body {

@@ -13,7 +13,9 @@
     { id: 'monastic', label: 'Monástica', desc: 'Pergaminho, iluminuras, serifas clássicas', swatch: '#7a2e2e' },
     { id: 'vintage', label: 'Vintage', desc: 'Diário de viagem · papel envelhecido, manuscrito', swatch: '#a35a3a' },
     { id: 'editorial', label: 'Editorial', desc: 'Revista contemporânea cristã', swatch: '#c81e3a' },
-    { id: 'nature', label: 'Natureza e Luz', desc: 'Tons terrosos e orgânicos', swatch: '#5c7a4e' }
+    { id: 'nature', label: 'Natureza e Luz', desc: 'Tons terrosos e orgânicos', swatch: '#5c7a4e' },
+    { id: 'kids', label: 'Kids', desc: 'Cores do modo Kids · alegre e claro', swatch: '#e8518d' },
+    { id: 'teen', label: 'Teen', desc: 'Cores do modo Teen · roxo e neon no escuro', swatch: '#a98bff' }
   ];
 
   function get() {
