@@ -281,7 +281,9 @@ for (const file of fs.readdirSync(dataDir).filter((name) => name.endsWith('.js')
   const filename = path.join(dataDir, file);
   const source = fs.readFileSync(filename, 'utf8');
   let replaced = 0;
-  const updated = source.replace(/(\n  \{\n   "day": (\d+),\n)   "image": "[^"]+",\n(   "title": "([^"]+)",)/g, (match, prefix, day, suffix, title) => {
+  const updated = source.replace(/(\n  \{\n   "day": (\d+),\n)   "image": "([^"]+)",\n(   "title": "([^"]+)",)/g, (match, prefix, day, current, suffix, title) => {
+    // Dias com ilustração própria (fora de individual/) não são regerados
+    if (!current.startsWith('img/kids/dias/individual/')) { replaced += 1; return match; }
     const stem = file.replace(/\.js$/, '');
     const name = `${stem}-${String(day).padStart(2, '0')}.svg`;
     const relativeImage = `img/kids/dias/individual/${name}`;

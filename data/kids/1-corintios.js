@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/1-corintios-01.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-01.webp",
    "title": "A mensagem da cruz",
    "reading": "1 Coríntios 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/1-corintios-02.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-02.webp",
    "title": "Deus faz crescer",
    "reading": "1 Coríntios 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/1-corintios-03.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-03.webp",
    "title": "O corpo é casa do Espírito",
    "reading": "1 Coríntios 5–10",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/1-corintios-04.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-04.webp",
    "title": "Um corpo, muitas partes",
    "reading": "1 Coríntios 11–12",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/1-corintios-05.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-05.webp",
    "title": "O amor é paciente",
    "reading": "1 Coríntios 13",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/1-corintios-06.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-06.webp",
    "title": "Jesus ressuscitou!",
    "reading": "1 Coríntios 14–15",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/individual/1-corintios-07.svg",
+   "image": "img/kids/dias/ilustradas/1-corintios-07.webp",
    "title": "Façam tudo com amor",
    "reading": "1 Coríntios 16",
    "verse": {
