@@ -77,7 +77,15 @@
     'ezequiel.html': ['aventura.html?livro=ezequiel', "Ezequiel: Coração novo e ossos que vivem", 'lectio-ezequiel-kids-v1', 8, '🎡', true],
     'oseias.html': ['aventura.html?livro=oseias', "Oseias: O amor que não desiste", 'lectio-oseias-kids-v1', 5, '🤝', true],
     'joel-amos.html': ['aventura.html?livro=joel-amos', "Joel e Amós: Voltem para Deus", 'lectio-joel-amos-kids-v1', 6, '🌾', true],
-    'zacarias-malaquias.html': ['aventura.html?livro=zacarias-malaquias', "Zacarias e Malaquias: O Rei está chegando", 'lectio-zacarias-malaquias-kids-v1', 7, '🌟', true]
+    'zacarias-malaquias.html': ['aventura.html?livro=zacarias-malaquias', "Zacarias e Malaquias: O Rei está chegando", 'lectio-zacarias-malaquias-kids-v1', 7, '🌟', true],
+    '1-corintios.html': ['aventura.html?livro=1-corintios', "1 Coríntios: O caminho do amor", 'lectio-1-corintios-kids-v1', 7, '🧩', true],
+    '2-corintios.html': ['aventura.html?livro=2-corintios', "2 Coríntios: Força na fraqueza", 'lectio-2-corintios-kids-v1', 6, '💌', true],
+    'tessalonicenses.html': ['aventura.html?livro=tessalonicenses', "Tessalonicenses: Jesus vai voltar", 'lectio-tessalonicenses-kids-v1', 5, '🌤️', true],
+    'timoteo.html': ['aventura.html?livro=timoteo', "Timóteo: Exemplo desde jovem", 'lectio-timoteo-kids-v1', 6, '🎒', true],
+    'tito-filemom-judas.html': ['aventura.html?livro=tito-filemom-judas', "Tito, Filemom e Judas: Cartas curtinhas", 'lectio-tito-filemom-judas-kids-v1', 4, '✉️', true],
+    'hebreus.html': ['aventura.html?livro=hebreus', "Hebreus: Jesus é melhor", 'lectio-hebreus-kids-v1', 8, '⚓', true],
+    'pedro.html': ['aventura.html?livro=pedro', "Pedro: Esperança viva", 'lectio-pedro-kids-v1', 6, '🎣', true],
+    'apocalipse.html': ['aventura.html?livro=apocalipse', "Apocalipse: Jesus vence!", 'lectio-apocalipse-kids-v1', 8, '🌈', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
