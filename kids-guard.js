@@ -48,7 +48,7 @@
 
   window.LectioKids = {
     // Jornadas com versão infantil em data/kids/<id>.js (id = nome da página).
-    BOOKS: ['joao', 'genesis', 'daniel', 'salmos', 'sinoticos', 'atos', 'exodo-deuteronomio', 'josue', 'juizes', '1-samuel', '2-samuel', 'rute-ester-canticos', '1-reis', '2-reis', 'profetas-menores-2', 'levitico', 'numeros', 'jo', 'galatas-efesios', 'filipenses-colossenses'],
+    BOOKS: ['joao', 'genesis', 'daniel', 'salmos', 'sinoticos', 'atos', 'exodo-deuteronomio', 'josue', 'juizes', '1-samuel', '2-samuel', 'rute-ester-canticos', '1-reis', '2-reis', 'profetas-menores-2', 'levitico', 'numeros', 'jo', 'galatas-efesios', 'filipenses-colossenses', 'index', 'eclesiastes', 'esdras-neemias', 'romanos'],
     profile: profile,
     // Cria ou edita o perfil. Sem senha nova, mantém a atual.
     saveProfile: function (name, age, password) {
@@ -129,6 +129,8 @@
   var aventura = /^aventura(\.html)?$/.test(page);
   if (ADULT.test(page) || (aventura && !isKid)) return leave('kids.html');
   // Jornadas que já têm versão infantil: o visual Kids nunca abre o texto adulto.
+  // Endereço do site sem página (/) vai para a tela inicial do Kids.
+  if (!location.pathname.split('/').pop()) return leave('kids.html');
   var kidsBook = page.replace(/\.html$/, '');
   if (isKid && window.LectioKids.BOOKS.indexOf(kidsBook) >= 0) return leave('aventura.html?livro=' + kidsBook);
 

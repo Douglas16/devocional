@@ -67,7 +67,11 @@
     'numeros.html': ['aventura.html?livro=numeros', 'Números: A viagem pelo deserto', 'lectio-numeros-kids-v1', 12, '🏜️', true],
     'jo.html': ['aventura.html?livro=jo', 'Jó: Confiar quando dói', 'lectio-jo-kids-v1', 10, '🌪️', true],
     'galatas-efesios.html': ['aventura.html?livro=galatas-efesios', 'Gálatas e Efésios: Livres e amados', 'lectio-galatas-efesios-kids-v1', 11, '🍇', true],
-    'filipenses-colossenses.html': ['aventura.html?livro=filipenses-colossenses', 'Filipenses e Colossenses: Alegria em Jesus', 'lectio-filipenses-colossenses-kids-v1', 8, '😄', true]
+    'filipenses-colossenses.html': ['aventura.html?livro=filipenses-colossenses', 'Filipenses e Colossenses: Alegria em Jesus', 'lectio-filipenses-colossenses-kids-v1', 8, '😄', true],
+    'index.html': ['aventura.html?livro=index', "Provérbios e Tiago: Sabedoria para cada dia", 'lectio-index-kids-v1', 13, '🦉', true],
+    'eclesiastes.html': ['aventura.html?livro=eclesiastes', "Eclesiastes: O que vale a pena?", 'lectio-eclesiastes-kids-v1', 6, '⏳', true],
+    'esdras-neemias.html': ['aventura.html?livro=esdras-neemias', "Esdras e Neemias: Reconstruindo com Deus", 'lectio-esdras-neemias-kids-v1', 10, '🧱', true],
+    'romanos.html': ['aventura.html?livro=romanos', "Romanos: A boa notícia de Jesus", 'lectio-romanos-kids-v1', 10, '📜', true]
   };
   if (Kids.style() === 'kids') JOURNEYS = JOURNEYS.map(function (j) { return AVENTURAS[j[0]] || j; });
   var FEATURED = {
