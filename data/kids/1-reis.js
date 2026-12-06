@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/1-reis-01.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-01.webp",
    "title": "Davi traz a arca cantando",
    "reading": "1 Crônicas 13–16",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/1-reis-02.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-02.webp",
    "title": "Tudo vem de ti",
    "reading": "1 Crônicas 22–29",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/1-reis-03.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-03.webp",
    "title": "Salomão pede sabedoria",
    "reading": "1 Reis 1–3.15",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/1-reis-04.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-04.webp",
    "title": "As duas mães e o bebê",
    "reading": "1 Reis 3.16-28",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/1-reis-05.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-05.webp",
    "title": "O rei que sabia tudo dos bichos",
    "reading": "1 Reis 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/1-reis-06.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-06.webp",
    "title": "O templo de Deus",
    "reading": "1 Reis 5–8",
    "verse": {
