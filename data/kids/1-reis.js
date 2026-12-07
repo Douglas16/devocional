@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/individual/1-reis-07.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-07.webp",
    "title": "A rainha que veio de longe",
    "reading": "1 Reis 9–10",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/individual/1-reis-08.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-08.webp",
    "title": "O coração dividido",
    "reading": "1 Reis 11",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/individual/1-reis-09.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-09.webp",
    "title": "O reino se divide",
    "reading": "1 Reis 12–16",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/individual/1-reis-10.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-10.webp",
    "title": "Elias, os corvos e a viúva",
    "reading": "1 Reis 17",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/individual/1-reis-11.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-11.webp",
    "title": "Fogo do céu no monte Carmelo",
    "reading": "1 Reis 18",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/individual/1-reis-12.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-12.webp",
    "title": "O sussurro suave",
    "reading": "1 Reis 19",
    "verse": {
