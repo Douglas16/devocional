@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/1-samuel-01.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-01.webp",
    "title": "Ana pede um filho",
    "reading": "1 Samuel 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/1-samuel-02.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-02.webp",
    "title": "A canção de Ana",
    "reading": "1 Samuel 2",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/1-samuel-03.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-03.webp",
    "title": "Fala, Senhor!",
    "reading": "1 Samuel 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/1-samuel-04.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-04.webp",
    "title": "A arca e a estátua que caiu",
    "reading": "1 Samuel 4–6",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/1-samuel-05.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-05.webp",
    "title": "Até aqui o Senhor nos ajudou",
    "reading": "1 Samuel 7",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/1-samuel-06.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-06.webp",
    "title": "O povo quer um rei",
    "reading": "1 Samuel 8–10",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/individual/1-samuel-10.svg",
+   "image": "img/kids/dias/ilustradas/1-samuel-10.webp",
    "title": "Deus vê o coração",
    "reading": "1 Samuel 16",
    "verse": {

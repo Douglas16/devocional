@@ -237,7 +237,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 13,
-   "image": "img/kids/dias/individual/1-reis-13.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-13.webp",
    "title": "A vinha de Nabote",
    "reading": "1 Reis 20–21",
    "verse": {
@@ -256,7 +256,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 14,
-   "image": "img/kids/dias/individual/1-reis-14.svg",
+   "image": "img/kids/dias/ilustradas/1-reis-14.webp",
    "title": "Micaías fala a verdade",
    "reading": "1 Reis 22",
    "verse": {
