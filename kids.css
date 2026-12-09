@@ -86,6 +86,7 @@ html[data-kids="teen"] .kids-body { background: radial-gradient(60rem 40rem at 9
 .kids-tabs button { flex: 1; font: 800 1.0625rem var(--font-display); padding: 14px 10px; border-radius: 20px; border: 2px solid var(--line); background: var(--bg-elev); color: var(--ink-2); cursor: pointer; }
 .kids-tabs button[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
 .kids-h2 { font: 800 1.25rem var(--font-display); margin: 24px 0 12px; }
+.kids-h3 { font: 800 1.0625rem var(--font-display); color: var(--ink-2); margin: 20px 0 10px; }
 
 .kids-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(190px, 100%), 1fr)); gap: 14px; }
 .kids-card { display: flex; flex-direction: column; gap: 6px; padding: 18px; text-decoration: none; color: var(--ink); border-radius: 24px; transition: transform .15s; overflow-wrap: anywhere; }

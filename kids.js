@@ -120,11 +120,33 @@
       '<span class="kids-bar"><span style="width:' + percent + '%"></span></span></a>';
   };
 
+  // Jornadas do Novo Testamento (pela página do livro); as demais ficam no Antigo.
+  // Provérbios + Tiago (index.html) fica no Antigo, pelo primeiro livro.
+  var NEW_TESTAMENT = ['sinoticos.html', 'joao.html', 'atos.html', 'romanos.html', '1-corintios.html',
+    '2-corintios.html', 'galatas-efesios.html', 'filipenses-colossenses.html', 'tessalonicenses.html',
+    'timoteo.html', 'tito-filemom-judas.html', 'hebreus.html', 'pedro.html', 'apocalipse.html'];
+  var bookPage = function (j) {
+    return j[0].indexOf('livro=') >= 0 ? j[0].split('livro=')[1] + '.html' : j[0];
+  };
+  var isNew = function (j) { return NEW_TESTAMENT.indexOf(bookPage(j)) >= 0; };
+  // Ordem alfabética pelo título; "1 Samuel" e "1 e 2 Pedro" entram pela letra do nome,
+  // e 1 vem antes de 2 quando o nome é o mesmo.
+  var titleParts = function (j) {
+    var m = j[1].match(/^(\d+)?(?:\s*e\s*\d+)?\s*(.*)$/);
+    return { num: Number(m[1] || 0), name: m[2].split(/[\s:,+]/)[0], rest: m[2] };
+  };
+  var byTitle = function (a, b) {
+    var pa = titleParts(a), pb = titleParts(b);
+    var opts = { sensitivity: 'base' };
+    return pa.name.localeCompare(pb.name, 'pt', opts) || pa.num - pb.num || pa.rest.localeCompare(pb.rest, 'pt', opts);
+  };
+
   var renderJourneys = function (style) {
     $('featuredGrid').innerHTML = FEATURED[style].map(function (href) {
       return card(JOURNEYS.filter(function (j) { return j[0] === href; })[0]);
     }).join('');
-    $('allGrid').innerHTML = JOURNEYS.map(card).join('');
+    $('otGrid').innerHTML = JOURNEYS.filter(function (j) { return !isNew(j); }).sort(byTitle).map(card).join('');
+    $('ntGrid').innerHTML = JOURNEYS.filter(isNew).sort(byTitle).map(card).join('');
   };
 
   var renderStats = function () {
