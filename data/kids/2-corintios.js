@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/2-corintios-01.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-01.webp",
    "title": "Consolados para consolar",
    "reading": "2 Coríntios 1–2",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/2-corintios-02.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-02.webp",
    "title": "Tesouro em vasos de barro",
    "reading": "2 Coríntios 3–4",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/2-corintios-03.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-03.webp",
    "title": "Nova criação",
    "reading": "2 Coríntios 5",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/2-corintios-04.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-04.webp",
    "title": "Deus ama quem dá com alegria",
    "reading": "2 Coríntios 8–9",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/2-corintios-05.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-05.webp",
    "title": "Armas de Deus",
    "reading": "2 Coríntios 10–11",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/2-corintios-06.svg",
+   "image": "img/kids/dias/ilustradas/2-corintios-06.webp",
    "title": "A minha graça basta",
    "reading": "2 Coríntios 12–13",
    "verse": {

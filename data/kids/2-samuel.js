@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/2-samuel-01.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-01.webp",
    "title": "Davi chora pelo amigo",
    "reading": "2 Samuel 1–4",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/2-samuel-02.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-02.webp",
    "title": "Davi, rei de todo Israel",
    "reading": "2 Samuel 5",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/2-samuel-03.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-03.webp",
    "title": "Davi dança para Deus",
    "reading": "2 Samuel 6",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/2-samuel-04.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-04.webp",
    "title": "Uma casa para sempre",
    "reading": "2 Samuel 7",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/2-samuel-05.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-05.webp",
    "title": "Um lugar na mesa do rei",
    "reading": "2 Samuel 8–9",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/2-samuel-06.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-06.webp",
    "title": "O grande erro de Davi",
    "reading": "2 Samuel 11–12",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/individual/2-samuel-07.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-07.webp",
    "title": "Deus traz de volta",
    "reading": "2 Samuel 13–14",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/individual/2-samuel-08.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-08.webp",
    "title": "O rei foge chorando",
    "reading": "2 Samuel 15–16",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/individual/2-samuel-09.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-09.webp",
    "title": "Meu filho, meu filho!",
    "reading": "2 Samuel 17–18",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/individual/2-samuel-10.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-10.webp",
    "title": "O rei volta para casa",
    "reading": "2 Samuel 19–21",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/individual/2-samuel-11.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-11.webp",
    "title": "A canção da rocha",
    "reading": "2 Samuel 22",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/individual/2-samuel-12.svg",
+   "image": "img/kids/dias/ilustradas/2-samuel-12.webp",
    "title": "Uma oferta que custa",
    "reading": "2 Samuel 23–24",
    "verse": {
