@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/daniel-01.svg",
+   "image": "img/kids/dias/ilustradas/daniel-01.webp",
    "title": "Daniel decide ser fiel",
    "reading": "Daniel 1",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/daniel-03.svg",
+   "image": "img/kids/dias/ilustradas/daniel-03.webp",
    "title": "Os três amigos na fornalha",
    "reading": "Daniel 3",
    "verse": {
@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/daniel-04.svg",
+   "image": "img/kids/dias/ilustradas/daniel-04.webp",
    "title": "O rei que comeu capim",
    "reading": "Daniel 4",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/daniel-05.svg",
+   "image": "img/kids/dias/ilustradas/daniel-05.webp",
    "title": "A mão que escreveu na parede",
    "reading": "Daniel 5",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/daniel-06.svg",
+   "image": "img/kids/dias/ilustradas/daniel-06.webp",
    "title": "Daniel na cova dos leões",
    "reading": "Daniel 6",
    "verse": {
