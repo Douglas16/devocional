@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/daniel-02.svg",
+   "image": "img/kids/dias/ilustradas/daniel-02.webp",
    "title": "O sonho da estátua gigante",
    "reading": "Daniel 2",
    "verse": {
@@ -123,7 +123,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 7,
-   "image": "img/kids/dias/individual/daniel-07.svg",
+   "image": "img/kids/dias/ilustradas/daniel-07.webp",
    "title": "O Rei que vem do céu",
    "reading": "Daniel 7",
    "verse": {
@@ -142,7 +142,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 8,
-   "image": "img/kids/dias/individual/daniel-08.svg",
+   "image": "img/kids/dias/ilustradas/daniel-08.webp",
    "title": "O carneiro e o bode",
    "reading": "Daniel 8",
    "verse": {
@@ -161,7 +161,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 9,
-   "image": "img/kids/dias/individual/daniel-09.svg",
+   "image": "img/kids/dias/ilustradas/daniel-09.webp",
    "title": "Daniel pede perdão pelo povo",
    "reading": "Daniel 9",
    "verse": {
@@ -180,7 +180,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 10,
-   "image": "img/kids/dias/individual/daniel-10.svg",
+   "image": "img/kids/dias/ilustradas/daniel-10.webp",
    "title": "Não tenha medo, muito amado",
    "reading": "Daniel 10",
    "verse": {
@@ -199,7 +199,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 11,
-   "image": "img/kids/dias/individual/daniel-11.svg",
+   "image": "img/kids/dias/ilustradas/daniel-11.webp",
    "title": "O povo que conhece a Deus",
    "reading": "Daniel 11",
    "verse": {
@@ -218,7 +218,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 12,
-   "image": "img/kids/dias/individual/daniel-12.svg",
+   "image": "img/kids/dias/ilustradas/daniel-12.webp",
    "title": "Brilhar como estrelas",
    "reading": "Daniel 12",
    "verse": {
