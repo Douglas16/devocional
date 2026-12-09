@@ -66,7 +66,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 4,
-   "image": "img/kids/dias/individual/atos-04.svg",
+   "image": "img/kids/dias/ilustradas/atos-04.webp",
    "title": "O homem que pulou de alegria",
    "reading": "Atos 3",
    "verse": {
@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/atos-05.svg",
+   "image": "img/kids/dias/ilustradas/atos-05.webp",
    "title": "Não podemos ficar calados",
    "reading": "Atos 4",
    "verse": {
@@ -104,7 +104,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 6,
-   "image": "img/kids/dias/individual/atos-06.svg",
+   "image": "img/kids/dias/ilustradas/atos-06.webp",
    "title": "O anjo abre a prisão",
    "reading": "Atos 5",
    "verse": {
