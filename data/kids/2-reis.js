@@ -85,7 +85,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 5,
-   "image": "img/kids/dias/individual/2-reis-05.svg",
+   "image": "img/kids/dias/ilustradas/2-reis-05.webp",
    "title": "Naamã mergulha sete vezes",
    "reading": "2 Reis 5",
    "verse": {
