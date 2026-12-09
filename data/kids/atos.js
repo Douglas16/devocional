@@ -9,7 +9,7 @@ window.KIDS_STUDY = {
  "days": [
   {
    "day": 1,
-   "image": "img/kids/dias/individual/atos-01.svg",
+   "image": "img/kids/dias/ilustradas/atos-01.webp",
    "title": "Jesus sobe ao céu",
    "reading": "Atos 1",
    "verse": {
@@ -28,7 +28,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 2,
-   "image": "img/kids/dias/individual/atos-02.svg",
+   "image": "img/kids/dias/ilustradas/atos-02.webp",
    "title": "Línguas de fogo!",
    "reading": "Atos 2.1-13",
    "verse": {
@@ -47,7 +47,7 @@ window.KIDS_STUDY = {
   },
   {
    "day": 3,
-   "image": "img/kids/dias/individual/atos-03.svg",
+   "image": "img/kids/dias/ilustradas/atos-03.webp",
    "title": "Pedro conta sobre Jesus",
    "reading": "Atos 2.14-47",
    "verse": {
